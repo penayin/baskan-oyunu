@@ -1,0 +1,59 @@
+{
+ "seasons": [
+  "1982-83",
+  "1983-84",
+  "1984-85",
+  "1985-86",
+  "1986-87"
+ ],
+ "competitions_drazovya": {
+  "league_1": {
+   "clubs": 18,
+   "relegation": "alt 2",
+   "promotion_from_league_2": "üst 2",
+   "europe_slots": {
+    "veyranta_champions_cup": "TBD",
+    "veyranta_federation_cup": "TBD"
+   }
+  },
+  "league_2": {
+   "clubs": 16
+  },
+  "drazovya_cup": {
+   "note": "Lig + kupa fikstüre eksiksiz işlenir; kupa şampiyonu Federasyon Kupası'na girer (öneri)"
+  }
+ },
+ "pressure_rules": {
+  "oppositionCity": {
+   "if": "cityGovSupport <= 35",
+   "government_relation_cap": 65,
+   "locked_endings": [
+    "yandas_hapis"
+   ]
+  },
+  "stateAligned": {
+   "if": "stateTie >= 70",
+   "mafia_relation_cap": 60
+  },
+  "note": "Eşikler öneridir, oyun testinde ayarlanır; yandas_hapis kilidi varsayılan karardır."
+ },
+ "transfers": {
+  "banned_with": [
+   "velkarya"
+  ],
+  "expensive": [
+   "valestran",
+   "ardevra"
+  ],
+  "free": [
+   "sarmovia",
+   "dachrenia"
+  ]
+ },
+ "fixed_top_players": 20,
+ "name_pools": {
+  "first_names_per_country": 40,
+  "surnames_per_country": 30,
+  "no_duplicates": true
+ }
+}

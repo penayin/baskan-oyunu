@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Başkan Oyunu – Test</title>
+<style>
+:root{--bg:#14110d;--card:#1e1912;--line:#4a3a22;--gold:#c9a24b;--txt:#e8dcc4;--dim:#9a8b70;--red:#b5482f;--grn:#5f8a4a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font-family:Georgia,serif;padding:12px;max-width:720px;margin:auto}
+h1{color:var(--gold);font-size:20px;margin:6px 0}.sub{color:var(--dim);font-size:13px;margin-bottom:10px}
+.tabs{display:flex;gap:6px;margin:8px 0}.tabs button{flex:1;padding:10px;background:var(--card);color:var(--txt);border:1px solid var(--line);font:inherit;border-radius:6px}
+.tabs button.on{background:var(--gold);color:#14110d}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;margin:8px 0}
+.top{display:flex;justify-content:space-between;align-items:center}.name{font-weight:bold;color:var(--gold)}
+.tag{font-size:11px;padding:2px 6px;border-radius:10px;margin-left:4px}.opp{background:var(--red)}.gov{background:var(--grn)}
+.bar{height:6px;background:#0c0a07;border-radius:3px;margin:3px 0 7px}.bar i{display:block;height:100%;background:var(--gold);border-radius:3px}
+.lab{font-size:12px;color:var(--dim);display:flex;justify-content:space-between}
+.det{display:none;font-size:13px;color:var(--dim);line-height:1.5;border-top:1px solid var(--line);margin-top:8px;padding-top:8px}.open .det{display:block}
+</style>
+</head>
+<body>
+<h1>Drazovya – Kulüp Seçimi (test)</h1>
+<div class="sub">Veri: drazovya_clubs.json · bir karta dokun, ayrıntılar açılsın</div>
+<div class="tabs"><button data-l="0" class="on">Tümü</button><button data-l="1">1. Lig</button><button data-l="2">2. Lig</button></div>
+<div id="list">Yükleniyor…</div>
+<script>
+let clubs=[],filter=0;
+const byId={};
+function bar(l,v){return `<div class="lab"><span>${l}</span><span>%${v}</span></div><div class="bar"><i style="width:${v}%"></i></div>`}
+function render(){
+  const el=document.getElementById('list');
+  el.innerHTML=clubs.filter(c=>!filter||c.league===filter).map(c=>{
+    const tags=(c.oppositionCity?'<span class="tag opp">Muhalif şehir</span>':'')+(c.stateAligned?'<span class="tag gov">Hükümet ağırlıklı</span>':'');
+    const caps=[];if(c.caps.government)caps.push('Hükümet ilişkisi en fazla %'+c.caps.government);if(c.caps.mafia)caps.push('Mafya ilişkisi en fazla %'+c.caps.mafia);
+    const riv=c.rivals.map(r=>(byId[r.id]||{}).name+' ('+r.note+')').join(', ');
+    return `<div class="card" onclick="this.classList.toggle('open')">
+      <div class="top"><div><span class="name">${c.name}</span>${tags}</div><span class="lab">${c.league}. Lig</span></div>
+      <div class="lab"><span>${c.city} · ${c.cityPop.toLocaleString('tr-TR')}</span></div>
+      ${bar('Mafya',c.mafia)}${bar('Devlet ilişkisi',c.stateTie)}${bar('Gelişmişlik',c.development)}${bar('Şehir hükümet desteği',c.cityGovSupport)}
+      <div class="det">Taraftar: ${c.fanGroup} (yükseköğrenim %${c.fanEducation})<br>Halk: ${c.cityEconomy}<br>Siyasi görüş: ${c.cityPolitics}<br>${caps.length?'Sınır: '+caps.join(' · ')+'<br>':''}${riv?'Rakipler: '+riv:''}</div></div>`}).join('');
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{filter=+b.dataset.l;document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));render()});
+fetch('drazovya_clubs.json?v='+Date.now()).then(r=>r.json()).then(d=>{clubs=d.clubs;clubs.forEach(c=>byId[c.id]=c);render()}).catch(e=>{document.getElementById('list').textContent='Veri yüklenemedi: '+e});
+</script>
+</body>
+</html>
