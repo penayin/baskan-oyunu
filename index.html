@@ -1,107 +1,128 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" translate="no">
 <head>
 <meta charset="utf-8">
+<meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Drazovya – Kulüp seçimi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#120c0a;--blood:#8f1d18;--brass:#c9a24b;--paper:#e9dcc0;--ash:#8d8274;--green:#4d7a3e}
+:root{--ink:#120c0a;--blood:#8f1d18;--brass:#c9a24b;--paper:#e9dcc0;--ash:#9a8f80;--green:#4d7a3e;--u:min(1vh,.9vw)}
 *{box-sizing:border-box}
-html{background:var(--ink)}
-body{margin:0;min-height:100vh;color:var(--paper);font-family:'PT Serif',Georgia,serif;
-  background:linear-gradient(rgba(10,6,5,.5),rgba(10,6,5,.88)),url(bg_landscape.jpg) center top/cover fixed;
-  padding:env(safe-area-inset-top) 12px 110px}
-@media (orientation:portrait){body{background-image:linear-gradient(rgba(10,6,5,.5),rgba(10,6,5,.88)),url(bg_portrait.jpg)}}
-.wrap{max-width:1040px;margin:auto}
-.banner{position:relative;width:min(520px,92%);margin:10px auto 0}
-.banner img{display:block;width:100%;filter:drop-shadow(0 6px 10px #000a)}
-.banner h1{position:absolute;left:0;right:0;top:36%;margin:0;text-align:center;font:700 clamp(26px,6vw,44px)/1 Oswald,sans-serif;letter-spacing:.14em;color:var(--paper);text-shadow:0 2px 0 #4a0d0a,0 0 14px #000}
-.banner p{position:absolute;left:0;right:0;top:66%;margin:0;text-align:center;font:500 clamp(11px,2.4vw,15px) Oswald,sans-serif;letter-spacing:.2em;color:var(--brass)}
-.tabs{display:flex;gap:4px;margin:14px auto 10px;max-width:640px}
-.tab{flex:1;border:0;cursor:pointer;color:var(--ash);font:500 16px Oswald,sans-serif;letter-spacing:.08em;padding:15px 6px;background:url(ui_bar_dark.png) center/100% 100% no-repeat}
+html,body{height:100%;margin:0;overflow:hidden;background:var(--ink)}
+body{color:var(--paper);font:400 calc(var(--u)*1.9)/1.35 'PT Serif',Georgia,serif;
+  background:linear-gradient(rgba(10,6,5,.55),rgba(10,6,5,.9)),url(bg_landscape.jpg) center/cover;
+  display:grid;grid-template-rows:auto 1fr;gap:calc(var(--u)*1.2);padding:calc(var(--u)*1.2) calc(var(--u)*1.6) calc(var(--u)*1.4);
+  padding-left:max(calc(var(--u)*1.6),env(safe-area-inset-left));padding-right:max(calc(var(--u)*1.6),env(safe-area-inset-right))}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.ttl{display:flex;align-items:center;gap:12px}
+.ttl img{height:calc(var(--u)*8);filter:drop-shadow(0 4px 6px #000a)}
+.ttl h1{margin:0;font:700 calc(var(--u)*3.4)/1 Oswald,sans-serif;letter-spacing:.14em}
+.ttl small{display:block;font:500 calc(var(--u)*1.6) Oswald,sans-serif;letter-spacing:.22em;color:var(--brass);margin-top:4px}
+.tabs{display:flex;gap:4px;width:min(46%,520px)}
+.tab{flex:1;border:0;cursor:pointer;color:var(--ash);font:500 calc(var(--u)*2) Oswald,sans-serif;letter-spacing:.08em;padding:calc(var(--u)*1.7) 4px;background:url(ui_bar_dark.png) center/100% 100% no-repeat}
 .tab[aria-pressed=true]{color:var(--paper);background-image:url(ui_bar_red.png)}
-.strip{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;padding:10px;margin-bottom:12px;background:#0b0706cc;border:1px solid #5a4520;border-radius:3px;box-shadow:inset 0 0 0 3px #0b0706,inset 0 0 0 4px #5a452066}
-.strip button{width:46px;height:46px;padding:2px;border:0;background:none;cursor:pointer;opacity:.78;transition:transform .15s,opacity .15s}
-.strip button img{width:100%;height:100%;object-fit:contain}
-.strip button:hover,.strip button.sel{opacity:1;transform:scale(1.18)}
-.grid{display:grid;gap:12px;grid-template-columns:1fr}
-@media (min-width:980px){.grid{grid-template-columns:1fr 1fr}}
-.card{position:relative;overflow:hidden;cursor:pointer;padding:14px 14px 12px;background:linear-gradient(135deg,#1d1511f2,#120c0af2);border:1px solid #6d5427;border-radius:3px;box-shadow:inset 0 0 0 3px #120c0a,inset 0 0 0 4px #6d542755,0 6px 16px #0008;transition:box-shadow .2s,border-color .2s}
-.card::before{content:"";position:absolute;inset:0;background:var(--sky) right center/cover no-repeat;opacity:.3;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 20%,#000);mask-image:linear-gradient(90deg,transparent 20%,#000)}
-.card>*{position:relative}
-.card.sel{border-color:var(--brass);box-shadow:inset 0 0 0 3px #120c0a,inset 0 0 0 4px var(--brass),0 0 22px #c9a24b66}
-.head{display:flex;gap:12px;align-items:center}
-.head img{width:78px;height:78px;object-fit:contain;filter:drop-shadow(0 3px 4px #000a)}
-.nm{font:700 22px/1.1 Oswald,sans-serif;letter-spacing:.04em;color:var(--brass)}
-.meta{font-size:13px;color:var(--ash);margin-top:3px}
-.tags{margin-top:6px;display:flex;gap:6px;flex-wrap:wrap}
-.tag{font:500 12px Oswald,sans-serif;letter-spacing:.05em;padding:2px 9px;border-radius:2px;border:1px solid}
-.gov{background:#1f3318;border-color:var(--green);color:#b9d8a8}.opp{background:#3a0f0c;border-color:var(--blood);color:#f0b2a8}
-.stats{margin-top:10px;display:grid;gap:6px}
-.row{display:grid;grid-template-columns:26px 112px 1fr 40px;gap:8px;align-items:center;font-size:13px}
-.row img{width:26px;height:26px;object-fit:contain}
-.bar{height:7px;background:#000a;border:1px solid #3d3020}.bar i{display:block;height:100%;background:var(--brass)}.bar i.red{background:var(--blood)}
-.row b{text-align:right;font-weight:700}
-.more{display:none;margin-top:10px;padding-top:10px;border-top:1px solid #5a4520;font-size:14px;line-height:1.55;color:#cfc2a6}
-.card.open .more{display:block}.more div{display:flex;gap:8px;align-items:flex-start;margin-bottom:5px}.more img{width:24px;height:24px;flex:none}
-.cap{color:#f0b2a8}
-.bar-sel{position:fixed;left:0;right:0;bottom:0;display:none;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:#0b0706f2;border-top:2px solid var(--brass);z-index:5}
-.bar-sel.on{display:flex}.bar-sel img{width:48px;height:48px;object-fit:contain}.bar-sel span{flex:1;font:700 18px Oswald,sans-serif;letter-spacing:.04em}
-.go{border:0;cursor:pointer;color:var(--paper);font:700 17px Oswald,sans-serif;letter-spacing:.08em;padding:16px 22px;background:url(ui_bar_red.png) center/100% 100% no-repeat}
-.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:#0b0706;border:1px solid var(--brass);padding:10px 16px;border-radius:3px;display:none;z-index:6;font-size:14px}
+main{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:calc(var(--u)*1.4);min-height:0}
+.panel{min-height:0;background:linear-gradient(135deg,#1d1511f0,#120c0af0);border:1px solid #6d5427;box-shadow:inset 0 0 0 3px #120c0a,inset 0 0 0 4px #6d542755,0 6px 16px #0008;border-radius:3px}
+#list{overflow-y:auto;padding:calc(var(--u)*1) calc(var(--u)*1.2);overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#6d5427 transparent}
+.item{display:flex;align-items:center;gap:calc(var(--u)*1.4);width:100%;padding:calc(var(--u)*.8) calc(var(--u)*1);margin:0 0 3px;background:none;border:1px solid transparent;border-radius:2px;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.item[hidden]{display:none}
+.item img{width:calc(var(--u)*5.6);height:calc(var(--u)*5.6);object-fit:contain;flex:none}
+.item b{display:block;font:700 calc(var(--u)*2.3)/1.1 Oswald,sans-serif;letter-spacing:.03em;color:var(--brass)}
+.item span{font-size:calc(var(--u)*1.55);color:var(--ash)}
+.item i{margin-left:auto;width:calc(var(--u)*1.1);height:calc(var(--u)*1.1);border-radius:50%;flex:none}
+.item i.gov{background:var(--green)}.item i.opp{background:var(--blood)}
+.item:hover{background:#ffffff0d}.item.sel{background:#c9a24b1f;border-color:var(--brass)}
+#detail{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:calc(var(--u)*2);gap:calc(var(--u)*1.4)}
+#detail::before{content:"";position:absolute;inset:0;background:var(--sky) right bottom/cover no-repeat;opacity:.26;pointer-events:none;-webkit-mask-image:linear-gradient(0deg,#000,transparent 85%);mask-image:linear-gradient(0deg,#000,transparent 85%)}
+#detail>*{position:relative}
+.top{display:flex;gap:calc(var(--u)*2);align-items:center}
+.top img{width:calc(var(--u)*13);height:calc(var(--u)*13);object-fit:contain;filter:drop-shadow(0 4px 6px #000b)}
+.nm{font:700 calc(var(--u)*4.4)/1 Oswald,sans-serif;letter-spacing:.04em;color:var(--brass)}
+.meta{color:var(--ash);margin-top:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tag{font:500 calc(var(--u)*1.6) Oswald,sans-serif;letter-spacing:.05em;padding:2px 10px;border-radius:2px;border:1px solid}
+.gov{background:#1f3318;border-color:var(--green);color:#b9d8a8}.opp{background:#3a0f0c;border-color:var(--blood);color:#f0b2a8}.neu{background:#2a2216;border-color:#6d5427;color:var(--paper)}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*.9) calc(var(--u)*2.4)}
+.row{display:grid;grid-template-columns:calc(var(--u)*3.4) 1fr auto;grid-template-areas:"i l v" "i b b";column-gap:8px;align-items:center}
+.row img{grid-area:i;width:calc(var(--u)*3.4);height:calc(var(--u)*3.4);object-fit:contain}
+.row span{grid-area:l;font-size:calc(var(--u)*1.7)}.row b{grid-area:v;font-size:calc(var(--u)*1.8)}
+.bar{grid-area:b;height:calc(var(--u)*.8);background:#000a;border:1px solid #3d3020}.bar i{display:block;height:100%;background:var(--brass)}.bar i.red{background:var(--blood)}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*.9) calc(var(--u)*2.4);padding-top:calc(var(--u)*1.2);border-top:1px solid #5a4520}
+.info div{display:flex;gap:8px;align-items:flex-start;font-size:calc(var(--u)*1.7);line-height:1.3}
+.info img{width:calc(var(--u)*3);height:calc(var(--u)*3);flex:none}
+.info small{display:block;font:500 calc(var(--u)*1.3) Oswald,sans-serif;letter-spacing:.14em;color:var(--brass);text-transform:uppercase}
+.riv{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:calc(var(--u)*1.6);color:var(--ash)}
+.riv button{display:flex;align-items:center;gap:6px;background:#0008;border:1px solid #5a4520;color:var(--paper);font:inherit;padding:3px 10px 3px 4px;border-radius:2px;cursor:pointer}
+.riv img{width:calc(var(--u)*3.6);height:calc(var(--u)*3.6);object-fit:contain}
+.cap{color:#f0b2a8;font-size:calc(var(--u)*1.7)}
+.go{margin-top:auto;align-self:flex-end;border:0;cursor:pointer;color:var(--paper);font:700 calc(var(--u)*2.4) Oswald,sans-serif;letter-spacing:.1em;padding:calc(var(--u)*2) calc(var(--u)*5);background:url(ui_bar_red.png) center/100% 100% no-repeat}
+.toast{position:fixed;left:50%;bottom:6%;transform:translateX(-50%);background:#0b0706;border:1px solid var(--brass);padding:10px 18px;border-radius:3px;display:none;z-index:6}
+@media (max-aspect-ratio:1/1){main{grid-template-columns:1fr;grid-template-rows:36fr 64fr}.ttl small{display:none}.tabs{width:55%}.stats,.info{grid-template-columns:1fr}}
 :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+#detail{transition:opacity .12s}#detail.sw{opacity:.0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div class="banner"><img src="ui_banner.png" alt=""><h1>DRAZOVYA</h1><p>Kulüp seçimi</p></div>
+<header>
+  <div class="ttl"><img src="ui_banner.png" alt=""><div><h1>DRAZOVYA</h1><small>KULÜP SEÇİMİ</small></div></div>
   <div class="tabs" role="group" aria-label="Lig">
     <button class="tab" data-l="0" aria-pressed="true">Tümü</button>
     <button class="tab" data-l="1" aria-pressed="false">1. Lig</button>
     <button class="tab" data-l="2" aria-pressed="false">2. Lig</button>
   </div>
-  <div class="strip" id="strip"></div>
-  <div class="grid" id="grid">Yükleniyor…</div>
-</div>
-<div class="bar-sel" id="bar"><img id="bimg" alt=""><span id="bname"></span><button class="go" id="go">Bu kulübü seç</button></div>
+</header>
+<main>
+  <section class="panel" id="list" aria-label="Kulüpler"></section>
+  <section class="panel" id="detail" aria-live="polite"></section>
+</main>
 <div class="toast" id="toast"></div>
 <script>
-let clubs=[],filter=0,selId=null;const byId={};
-const $=id=>document.getElementById(id);
-function sky(c){const e=c.cityEconomy.toLowerCase();
-  if(c.city==='Vezdaryn')return'baskent';
-  if(/liman/.test(e))return'liman';if(/maden/.test(e))return'maden';
-  if(/tarım|çiftçi|hayvancılık/.test(e))return'tarim';
+let clubs=[],filter=0,selId=null;const byId={};const $=id=>document.getElementById(id);
+function sky(c){const e=c.cityEconomy.toLowerCase();if(c.city==='Vezdaryn')return'baskent';
+  if(/liman/.test(e))return'liman';if(/maden/.test(e))return'maden';if(/tarım|çiftçi|hayvancılık/.test(e))return'tarim';
   if(/sanayi|fabrika|işçi|kooperatif|sendika/.test(e))return'sanayi';return'kasaba'}
-function row(ico,label,v,red){return `<div class="row"><img src="ico_${ico}.png" alt=""><span>${label}</span><div class="bar"><i class="${red?'red':''}" style="width:${v}%"></i></div><b>%${v}</b></div>`}
-function card(c){
-  const tags=(c.stateAligned?'<span class="tag gov">Hükümet ağırlıklı</span>':'')+(c.oppositionCity?'<span class="tag opp">Muhalif şehir</span>':'');
+const kasa=c=>c.development>=85?'Geniş kasa':c.development>=65?'Orta kasa':'Dar kasa';
+function stat(ico,label,v,red){return `<div class="row"><img src="ico_${ico}.png" alt=""><span>${label}</span><b>%${v}</b><div class="bar"><i class="${red?'red':''}" style="width:${v}%"></i></div></div>`}
+function tags(c){return (c.stateAligned?'<span class="tag gov">Hükümet ağırlıklı</span>':'')+(c.oppositionCity?'<span class="tag opp">Muhalif şehir</span>':'')+(!c.stateAligned&&!c.oppositionCity?'<span class="tag neu">Dengeli</span>':'')+`<span class="tag neu">${kasa(c)}</span>`}
+function buildList(){
+  $('list').innerHTML=clubs.map(c=>`<button class="item" data-id="${c.id}" data-l="${c.league}"><img src="logo_${c.id}.png" width="48" height="48" alt=""><div><b>${c.name}</b><span>${c.city} · ${c.league}. Lig</span></div>${c.oppositionCity?'<i class="opp" title="Muhalif şehir"></i>':c.stateAligned?'<i class="gov" title="Hükümet ağırlıklı"></i>':''}</button>`).join('')}
+function showDetail(){
+  const c=byId[selId];if(!c)return;const d=$('detail');
+  const gov=Math.min(c.stateTie,c.caps.government||100),maf=Math.min(c.mafia,c.caps.mafia||100);
   const caps=[];if(c.caps.government)caps.push('Hükümet ilişkisi en fazla %'+c.caps.government);if(c.caps.mafia)caps.push('Mafya ilişkisi en fazla %'+c.caps.mafia);
-  const riv=c.rivals.map(r=>byId[r.id].name+' ('+r.note+')').join(', ');
-  return `<div class="card${selId===c.id?' sel open':''}" id="c_${c.id}" data-id="${c.id}" tabindex="0" role="button" style="--sky:url(sky_${sky(c)}.jpg)">
-  <div class="head"><img src="logo_${c.id}.png" alt=""><div><div class="nm">${c.name}</div><div class="meta">${c.city}, ${c.cityPop.toLocaleString('tr-TR')} kişi · ${c.league}. Lig</div><div class="tags">${tags}</div></div></div>
-  <div class="stats">${row('mafya','Mafya',c.mafia,true)}${row('devlet','Devlet ilişkisi',c.stateTie)}${row('gelisme','Gelişmişlik',c.development)}${row('sehir','Şehir desteği',c.cityGovSupport)}</div>
-  <div class="more"><div><img src="ico_taraftar.png" alt=""><span>${c.fanGroup}</span></div><div><img src="ico_egitim.png" alt=""><span>Taraftarın yükseköğrenim oranı %${c.fanEducation}</span></div>
-  <div><span>${c.cityEconomy} · ${c.cityPolitics}</span></div>${caps.length?`<div class="cap"><span>${caps.join(' · ')}</span></div>`:''}${riv?`<div><span>Rakipler: ${riv}</span></div>`:''}</div></div>`}
-function render(){
-  const list=clubs.filter(c=>!filter||c.league===filter);
-  $('strip').innerHTML=list.map(c=>`<button data-id="${c.id}" title="${c.name}" class="${selId===c.id?'sel':''}"><img src="logo_${c.id}.png" alt="${c.name}"></button>`).join('');
-  $('grid').innerHTML=list.map(card).join('');}
+  const riv=c.rivals.map(r=>`<button data-go="${r.id}" title="${r.note}"><img src="logo_${r.id}.png" alt="">${byId[r.id].name}</button>`).join('');
+  d.style.setProperty('--sky',`url(sky_${sky(c)}.jpg)`);
+  d.innerHTML=`<div class="top"><img src="logo_${c.id}.png" alt=""><div><div class="nm">${c.name}</div><div class="meta">${c.city} · ${c.cityPop.toLocaleString('tr-TR')} kişi · ${c.league}. Lig</div><div class="tags">${tags(c)}</div></div></div>
+  <div class="stats">${stat('mafya','Mafya bağlantısı',c.mafia,true)}${stat('devlet','Devlet ilişkisi',c.stateTie)}${stat('gelisme','Gelişmişlik',c.development)}${stat('sehir','Şehir hükümet desteği',c.cityGovSupport)}</div>
+  <div class="info">
+   <div><img src="ico_taraftar.png" alt=""><span><small>Taraftar grubu</small>${c.fanGroup}</span></div>
+   <div><img src="ico_egitim.png" alt=""><span><small>Yükseköğrenim</small>Taraftarın %${c.fanEducation}'i</span></div>
+   <div><img src="ico_maliye.png" alt=""><span><small>Halkın durumu</small>${c.cityEconomy}</span></div>
+   <div><img src="ico_devlet.png" alt=""><span><small>Şehir görüşü</small>${c.cityPolitics}</span></div>
+   <div><img src="ico_polis.png" alt=""><span><small>Başlangıç ilişkileri</small>Hükümet %${gov} · Mafya %${maf}</span></div>
+   ${caps.length?`<div class="cap"><span><small>Sınırlar</small>${caps.join('<br>')}</span></div>`:'<div></div>'}
+  </div>
+  ${riv?`<div class="riv"><span>Rakipler:</span>${riv}</div>`:''}
+  <button class="go" id="go">BU KULÜBÜ SEÇ</button>`;
+  $('go').onclick=()=>{try{localStorage.setItem('baskan_kulup',selId)}catch(e){}const t=$('toast');t.textContent=c.name+' seçildi. Karakter ekranı yakında eklenecek.';t.style.display='block';setTimeout(()=>t.style.display='none',3000)};
+}
 function pick(id,scroll){
-  selId=id;const c=byId[id];render();
-  $('bimg').src='logo_'+id+'.png';$('bname').textContent=c.name;$('bar').classList.add('on');
-  if(scroll)$('c_'+id).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'center'})}
-$('grid').addEventListener('click',e=>{const k=e.target.closest('.card');if(k)pick(k.dataset.id)});
-$('grid').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){const k=e.target.closest('.card');if(k){e.preventDefault();pick(k.dataset.id)}}});
-$('strip').addEventListener('click',e=>{const b=e.target.closest('button');if(b)pick(b.dataset.id,true)});
-document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{filter=+t.dataset.l;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===t));render()});
-$('go').onclick=()=>{try{localStorage.setItem('baskan_kulup',selId)}catch(e){}
-  const t=$('toast');t.textContent=byId[selId].name+' seçildi. Karakter ekranı yakında eklenecek.';t.style.display='block';setTimeout(()=>t.style.display='none',3200)};
-fetch('drazovya_clubs.json?v='+Date.now()).then(r=>r.json()).then(d=>{clubs=d.clubs;clubs.forEach(c=>byId[c.id]=c);render()}).catch(e=>{$('grid').textContent='Veri yüklenemedi: '+e});
+  selId=id;document.querySelectorAll('.item').forEach(b=>b.classList.toggle('sel',b.dataset.id===id));
+  showDetail();if(scroll){const b=document.querySelector(`.item[data-id="${id}"]`);b&&b.scrollIntoView({block:'nearest'})}}
+function applyFilter(){
+  document.querySelectorAll('.item').forEach(b=>b.hidden=!!filter&&+b.dataset.l!==filter);
+  const cur=document.querySelector(`.item[data-id="${selId}"]`);
+  if(!cur||cur.hidden){const f=document.querySelector('.item:not([hidden])');f&&pick(f.dataset.id)}}
+$('list').addEventListener('click',e=>{const b=e.target.closest('.item');if(b)pick(b.dataset.id)});
+$('detail').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;const id=b.dataset.go;
+  if(filter&&byId[id].league!==filter){filter=0;document.querySelectorAll('.tab').forEach((x,i)=>x.setAttribute('aria-pressed',i===0));applyFilter()}pick(id,true)});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{filter=+t.dataset.l;document.querySelectorAll('.tab').forEach(x=>x.setAttribute('aria-pressed',x===t));applyFilter()});
+fetch('drazovya_clubs.json?v='+Date.now()).then(r=>r.json()).then(d=>{clubs=d.clubs;clubs.forEach(c=>byId[c.id]=c);buildList();pick(clubs[0].id);
+  setTimeout(()=>clubs.forEach(c=>{new Image().src='sky_'+sky(c)+'.jpg'}),400)}).catch(e=>{$('list').textContent='Veri yüklenemedi: '+e});
 </script>
 </body>
 </html>
