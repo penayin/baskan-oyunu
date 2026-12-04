@@ -108,7 +108,7 @@ function showDetail(){
   </div>
   ${riv?`<div class="riv"><span>Rakipler:</span>${riv}</div>`:''}
   <button class="go" id="go">BU KULÜBÜ SEÇ</button>`;
-  $('go').onclick=()=>{try{localStorage.setItem('baskan_kulup',selId)}catch(e){}const t=$('toast');t.textContent=c.name+' seçildi. Karakter ekranı yakında eklenecek.';t.style.display='block';setTimeout(()=>t.style.display='none',3000)};
+  $('go').onclick=()=>{try{const old=JSON.parse(localStorage.getItem('baskan_save_v1')||'null');if(old&&old.club!==selId)localStorage.removeItem('baskan_save_v1');localStorage.setItem('baskan_kulup',selId)}catch(e){}location.href='oyun.html'};
 }
 function pick(id,scroll){
   selId=id;document.querySelectorAll('.item').forEach(b=>b.classList.toggle('sel',b.dataset.id===id));
