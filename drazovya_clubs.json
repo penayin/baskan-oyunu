@@ -35,7 +35,16 @@
     "main": "#7f2315",
     "light": "#cc6556",
     "dark": "#391009"
-   }
+   },
+   "founded": 1919,
+   "stadium": "Merkez Halk Stadı",
+   "capacity": 62000,
+   "titles": {
+    "league": 12,
+    "cup": 9
+   },
+   "history": "Başkentin devlet destekli devi. Kızıl Muhafızlar tribünüyle tanınır; 1979’da şampiyon, 1981’de ikinci oldu. Kulüp binasının kapısı bakanlıklara hep açıktır.",
+   "continental": "Şampiyonluk Kupası’nda üç kez finale çıktı (1973, 1976, 1979); üçünü de kaybetti."
   },
   {
    "name": "Orzavik Narven",
@@ -66,7 +75,16 @@
     "main": "#7f3021",
     "light": "#cc7869",
     "dark": "#39150f"
-   }
+   },
+   "founded": 1927,
+   "stadium": "Narven İşçi Stadı",
+   "capacity": 38000,
+   "titles": {
+    "league": 1,
+    "cup": 3
+   },
+   "history": "İşçi sınıfının ve güçlü sendikaların takımı. Uzun yıllar Avren’in gölgesinde kaldı; 1981’de ilk büyük şampiyonluğunu kazandı.",
+   "continental": "Şampiyonluk Kupası’nda üç final oynadı (1975, 1978, 1981); kupa henüz yok."
   },
   {
    "name": "Zarevna Karsen",
@@ -97,7 +115,16 @@
     "main": "#21567f",
     "light": "#67a0cc",
     "dark": "#0e2639"
-   }
+   },
+   "founded": 1931,
+   "stadium": "Karsen Atlı Stadı",
+   "capacity": 30000,
+   "titles": {
+    "league": 1,
+    "cup": 2
+   },
+   "history": "Muhalif şehrin gururu. 1980’de ligin en büyük sürprizini yaptı; kulübün finansmanı ve şehirdeki karanlık ilişkiler hâlâ tartışılır.",
+   "continental": "1979’da Veyranta Federasyon Kupası’nı kazandı, 1974’te finali kaybetti."
   },
   {
    "name": "Drovess Vostren",
@@ -128,7 +155,16 @@
     "main": "#8e2d18",
     "light": "#da725c",
     "dark": "#40140a"
-   }
+   },
+   "founded": 1936,
+   "stadium": "Kurt Çukuru Stadı",
+   "capacity": 21000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "İşsizliğin sert mahallelerinin takımı. Kurt başlı arması ve gürültülü tribünü ile korkulan bir deplasman. Mirovane Iskren ile derbisi ülke çapında bilinir.",
+   "continental": ""
   },
   {
    "name": "Velkar Dinamo",
@@ -159,7 +195,16 @@
     "main": "#275b7f",
     "light": "#71a7cc",
     "dark": "#112939"
-   }
+   },
+   "founded": 1923,
+   "stadium": "Velkar Dinamo Stadı",
+   "capacity": 41000,
+   "titles": {
+    "league": 4,
+    "cup": 5
+   },
+   "history": "Orta sınıfın ve kamu çalışanlarının köklü kulübü. 1980’de ikinci olurken kıtada da parladı. Korzava Dinamo ile “iki Dinamo” derbisi yılların rekabetidir.",
+   "continental": "Federasyon Kupası’nı iki kez kazandı (1973, 1980); 1972 Şampiyonluk Kupası finalinde Dravograd Vitez’e yenildi."
   },
   {
    "name": "Mirovane Iskren",
@@ -190,7 +235,16 @@
     "main": "#8c2b19",
     "light": "#d8705d",
     "dark": "#3f130b"
-   }
+   },
+   "founded": 1946,
+   "stadium": "Doğan Güneş Stadı",
+   "capacity": 18000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "Kayıt dışı ekonominin ve yoksulluğun şehrinin takımı. Mafyayla en iç içe geçmiş kulüp olarak anılır; tribünü radikal ve öfkelidir.",
+   "continental": ""
   },
   {
    "name": "Sorevna Trud",
@@ -216,7 +270,16 @@
     "main": "#4c7f3f",
     "light": "#a4d897",
     "dark": "#21381c"
-   }
+   },
+   "founded": 1938,
+   "stadium": "Trud Ağaç Stadı",
+   "capacity": 24000,
+   "titles": {
+    "league": 1,
+    "cup": 2
+   },
+   "history": "Eğitimli ve orta gelirli bir şehrin sakin, düzenli takımı. Emekçiler tribünü sloganı yerine çoğu zaman sessiz bir takdirle destek verir.",
+   "continental": ""
   },
   {
    "name": "Kaldren Varosk",
@@ -245,7 +308,16 @@
     "main": "#345e7f",
     "light": "#87adcc",
     "dark": "#172a39"
-   }
+   },
+   "founded": 1929,
+   "stadium": "Maden Çukuru Stadı",
+   "capacity": 17000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "Maden işçilerinin takımı. Çapraz çekiç arması her vardiya çıkışında tribüne taşınır. Selnica Trud ile maden havzası derbisi sert geçer.",
+   "continental": ""
   },
   {
    "name": "Varnesk Odran",
@@ -274,7 +346,16 @@
     "main": "#22597f",
     "light": "#6aa3cc",
     "dark": "#0f2839"
-   }
+   },
+   "founded": 1924,
+   "stadium": "Liman Meydanı Stadı",
+   "capacity": 33000,
+   "titles": {
+    "league": 2,
+    "cup": 3
+   },
+   "history": "Liman şehrinin eski ve reformcu yüzü. Gemicilerin ve liman işçilerinin kulübü; şehrin öbür takımı Serevan ile aralarındaki rekabet nesilden nesile geçer.",
+   "continental": ""
   },
   {
    "name": "Belzora Orsaven",
@@ -298,7 +379,16 @@
     "main": "#7f3125",
     "light": "#cc7b6e",
     "dark": "#391610"
-   }
+   },
+   "founded": 1932,
+   "stadium": "Orsaven Kartal Stadı",
+   "capacity": 29000,
+   "titles": {
+    "league": 1,
+    "cup": 2
+   },
+   "history": "Fabrika çalışanları ve memurların devletçi çizgideki takımı. Düzenli, disiplinli ve kasasına dikkat eden bir kulüp.",
+   "continental": ""
   },
   {
    "name": "Ruzdava Spartak",
@@ -329,7 +419,16 @@
     "main": "#4b7f3f",
     "light": "#99cc8e",
     "dark": "#21391c"
-   }
+   },
+   "founded": 1925,
+   "stadium": "Spartak Arena",
+   "capacity": 34000,
+   "titles": {
+    "league": 3,
+    "cup": 4
+   },
+   "history": "Sendikaların ve işçi geleneğinin kalesi. Spartak Kızılları tribünü Velegrad Emsar ile olan “işçi mi, reformcu mu” derbisini sezonun en büyük gecesi sayar.",
+   "continental": ""
   },
   {
    "name": "Tavorsk Merdan",
@@ -355,7 +454,16 @@
     "main": "#7f2719",
     "light": "#cc6b5b",
     "dark": "#39110b"
-   }
+   },
+   "founded": 1908,
+   "stadium": "Merdan Bacası Stadı",
+   "capacity": 19000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "Ülkenin en eski kulüplerinden biri. Yerel milliyetçi tribünü ve ekonomik eşitsizliğe karşı öfkesiyle bilinir; fabrika bacalı arması şehrin simgesidir.",
+   "continental": ""
   },
   {
    "name": "Velegrad Emsar",
@@ -386,7 +494,16 @@
     "main": "#1f557f",
     "light": "#659fcc",
     "dark": "#0e2639"
-   }
+   },
+   "founded": 1934,
+   "stadium": "Emsar Köprüsü Stadı",
+   "capacity": 27000,
+   "titles": {
+    "league": 1,
+    "cup": 2
+   },
+   "history": "Eğitimli ve refah düzeyi yüksek bir şehrin reformcu takımı. Emsar Kolektifi tribünü kulüp yönetiminde de söz sahibi olmak ister.",
+   "continental": ""
   },
   {
    "name": "Narev Soreth",
@@ -410,7 +527,16 @@
     "main": "#882a19",
     "light": "#d46f5d",
     "dark": "#3d130b"
-   }
+   },
+   "founded": 1940,
+   "stadium": "Soreth Başak Stadı",
+   "capacity": 14000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Tarım ve hayvancılık bölgesinin küçük ama inatçı takımı. Büyük kulüpler karşısında “köy takımı” denmesine her sezon sahada cevap verir.",
+   "continental": ""
   },
   {
    "name": "Korzava Dinamo",
@@ -441,7 +567,16 @@
     "main": "#20587f",
     "light": "#67a2cc",
     "dark": "#0e2739"
-   }
+   },
+   "founded": 1926,
+   "stadium": "Korzava Fener Stadı",
+   "capacity": 28000,
+   "titles": {
+    "league": 3,
+    "cup": 2
+   },
+   "history": "Kamu çalışanları ve asker ailelerinin merkeziyetçi takımı. Deniz feneri arması şehrin siluetidir. Velkar Dinamo derbisi her yıl gergin geçer.",
+   "continental": ""
   },
   {
    "name": "Estovar Novaren",
@@ -465,7 +600,16 @@
     "main": "#822315",
     "light": "#cf6555",
     "dark": "#3a1009"
-   }
+   },
+   "founded": 1952,
+   "stadium": "Novaren Gençlik Stadı",
+   "capacity": 22000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "Genç profesyonellerin ve öğrencilerin takımı. Tribününde en çok üniversiteli bulunur; kulüp altyapıya yatırımıyla tanınır.",
+   "continental": ""
   },
   {
    "name": "Zdravik Kresnar",
@@ -491,7 +635,16 @@
     "main": "#1f537f",
     "light": "#659dcc",
     "dark": "#0e2539"
-   }
+   },
+   "founded": 1937,
+   "stadium": "Kresnar Liman Stadı",
+   "capacity": 16000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Liman işçilerinin ve yoksulluğun takımı. Beyaz kartal arması şehirde direnişin işareti sayılır; devletle ilişkisi hep soğuk kalmıştır.",
+   "continental": ""
   },
   {
    "name": "Morzalen Tervak",
@@ -515,7 +668,16 @@
     "main": "#891419",
     "light": "#d6555b",
     "dark": "#3d090b"
-   }
+   },
+   "founded": 1930,
+   "stadium": "Tervak Atlı Stadı",
+   "capacity": 18000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "Tarım ve sanayinin buluştuğu orta gelirli şehrin ılımlı takımı. Atlı figür arması bölgenin eski kahramanından gelir.",
+   "continental": ""
   },
   {
    "name": "Vezdaryn Radom",
@@ -546,7 +708,16 @@
     "main": "#8f2918",
     "light": "#dc6e5c",
     "dark": "#40120b"
-   }
+   },
+   "founded": 1928,
+   "stadium": "Radom Kule Stadı",
+   "capacity": 20000,
+   "titles": {
+    "league": 1,
+    "cup": 1
+   },
+   "history": "Başkentin eski işçi mahallelerinin kulübü. Avren’in gölgesinde, ama halkın gönlünde. Radom Halk Birliği tribünü başkent derbisini hiç kaçırmaz.",
+   "continental": ""
   },
   {
    "name": "Zarevna Volnar",
@@ -577,7 +748,16 @@
     "main": "#1d537f",
     "light": "#629ccc",
     "dark": "#0d2539"
-   }
+   },
+   "founded": 1947,
+   "stadium": "Volnar Meydan Stadı",
+   "capacity": 15000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Göç ve işsizliğin şehrinin hükümet karşıtı takımı. Karsen ile derbi şehir meydanlarını ikiye böler; tribünün sloganları sık sık soruşturma konusu olur.",
+   "continental": ""
   },
   {
    "name": "Varnesk Serevan",
@@ -606,7 +786,16 @@
     "main": "#7f3528",
     "light": "#cc8073",
     "dark": "#391812"
-   }
+   },
+   "founded": 1927,
+   "stadium": "Serevan Çarşı Stadı",
+   "capacity": 18000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "Liman işçileri ve esnafın merkez solcu takımı. Serevan 1927 tribünü Odran ile rekabeti şehrin ikiye bölünmesi sayar.",
+   "continental": ""
   },
   {
    "name": "FK Arelgrad",
@@ -632,7 +821,16 @@
     "main": "#4c7f3f",
     "light": "#a4d897",
     "dark": "#21381c"
-   }
+   },
+   "founded": 1935,
+   "stadium": "Arelgrad Ağaç Stadı",
+   "capacity": 14000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Kamu istihdamının güçlü olduğu şehrin geleneksel sosyalist takımı. Arelgrad Gençliği tribünü disiplinli ve düzenlidir.",
+   "continental": ""
   },
   {
    "name": "Lestovar Roven",
@@ -656,7 +854,16 @@
     "main": "#7f2d22",
     "light": "#cc7569",
     "dark": "#39140f"
-   }
+   },
+   "founded": 1949,
+   "stadium": "Roven Tribünü",
+   "capacity": 11000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Tarım işçilerinin takımı. Fabrika ve kale arması şehrin iki yüzünü birlikte taşır. Mafyayla ilişkileri ölçülü ama sürekli konuşulur.",
+   "continental": ""
   },
   {
    "name": "Ostrel 1911",
@@ -680,7 +887,16 @@
     "main": "#1d537f",
     "light": "#629ccc",
     "dark": "#0d2539"
-   }
+   },
+   "founded": 1911,
+   "stadium": "Ostrel Fener Stadı",
+   "capacity": 13000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Ülkenin en eski kulüplerinden biri. Eğitimli işçi ailelerinin ve küçük sanayinin takımı; Ostrel Emekçileri her sezon aynı yerde, aynı tribünde durur.",
+   "continental": ""
   },
   {
    "name": "Bravena Narod",
@@ -706,7 +922,16 @@
     "main": "#902c18",
     "light": "#dd715c",
     "dark": "#41130a"
-   }
+   },
+   "founded": 1905,
+   "stadium": "Narod Meydanı",
+   "capacity": 17000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Adı “halk” demektir ve ülkenin en eski kulübüdür. Gelir eşitsizliği ve kayıt dışı ekonominin ortasında muhalif kimliğiyle öne çıkar.",
+   "continental": ""
   },
   {
    "name": "FK Yarveth",
@@ -730,7 +955,16 @@
     "main": "#4a7f3f",
     "light": "#98cc8e",
     "dark": "#21391c"
-   }
+   },
+   "founded": 1938,
+   "stadium": "Yarveth Geyik Stadı",
+   "capacity": 10000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Küçük işletmeler ve tarımın şehrinin merkezci takımı. Sakin, ama deplasmanda kolay yenilmeyen bir kulüp.",
+   "continental": ""
   },
   {
    "name": "Meldor Union",
@@ -756,7 +990,16 @@
     "main": "#16507f",
     "light": "#5698cc",
     "dark": "#0a2439"
-   }
+   },
+   "founded": 1946,
+   "stadium": "Union Kampüs Stadı",
+   "capacity": 16000,
+   "titles": {
+    "league": 0,
+    "cup": 1
+   },
+   "history": "Kamu çalışanları ve eğitimli orta sınıfın devletçi takımı. Kitap arması kulübün üniversiteyle yakın bağını anlatır.",
+   "continental": ""
   },
   {
    "name": "Selnica Trud",
@@ -785,7 +1028,16 @@
     "main": "#882817",
     "light": "#d46b59",
     "dark": "#3d120a"
-   }
+   },
+   "founded": 1931,
+   "stadium": "Selnica Meşale Stadı",
+   "capacity": 12000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Maden işçilerinin radikal işçi sosyalizmi çizgisindeki takımı. Meşale arması grevlerin simgesidir; Kaldren Varosk ile derbisi sertliğiyle bilinir.",
+   "continental": ""
   },
   {
    "name": "Goraven Vardar",
@@ -809,7 +1061,16 @@
     "main": "#497f3f",
     "light": "#97cc8e",
     "dark": "#20391c"
-   }
+   },
+   "founded": 1941,
+   "stadium": "Vardar Köprüsü",
+   "capacity": 15000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Taşımacılık ve ticaretin şehrinin sosyal demokrat takımı. Vardar Ultras her deplasmanda en kalabalık gruplardan biridir.",
+   "continental": ""
   },
   {
    "name": "Tazrin FK",
@@ -835,7 +1096,16 @@
     "main": "#8f221a",
     "light": "#dc685f",
     "dark": "#400f0b"
-   }
+   },
+   "founded": 1950,
+   "stadium": "Tazrin Yıldızı Stadı",
+   "capacity": 9000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Çok yüksek işsizliğin şehrinin hükümet karşıtı takımı. Siyah-kırmızı çizgileri mahallede bir kimlik belgesi gibi taşınır. Mafya bağlantısı bilinen bir sır.",
+   "continental": ""
   },
   {
    "name": "Erdova Sokol",
@@ -861,7 +1131,16 @@
     "main": "#21557f",
     "light": "#679fcc",
     "dark": "#0e2639"
-   }
+   },
+   "founded": 1943,
+   "stadium": "Sokol Kalesi",
+   "capacity": 14000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Eğitim ve sağlık hizmetlerinin geliştiği ılımlı sosyalist şehrin takımı. Kale arması stadyumun tarihî surlarından gelir.",
+   "continental": ""
   },
   {
    "name": "Nerovan Avesta",
@@ -885,7 +1164,16 @@
     "main": "#83331f",
     "light": "#d07a65",
     "dark": "#3b170d"
-   }
+   },
+   "founded": 1939,
+   "stadium": "Avesta Güneşi Stadı",
+   "capacity": 11000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Küçük çiftçilerin ve esnafın muhafazakâr solcu takımı. Avesta Kızılları tribünü sadakatiyle bilinir.",
+   "continental": ""
   },
   {
    "name": "Kelmora Radnik",
@@ -911,7 +1199,16 @@
     "main": "#1d547f",
     "light": "#629dcc",
     "dark": "#0d2539"
-   }
+   },
+   "founded": 1936,
+   "stadium": "Radnik Çark Stadı",
+   "capacity": 13000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "İşçi kooperatiflerinin güçlü olduğu şehrin devletle iyi geçinen takımı. Çark arması kolektif üretimin simgesidir.",
+   "continental": ""
   },
   {
    "name": "FK Valdren",
@@ -937,7 +1234,16 @@
     "main": "#4a7f3f",
     "light": "#99cc8e",
     "dark": "#21391c"
-   }
+   },
+   "founded": 1947,
+   "stadium": "Valdren Dağ Stadı",
+   "capacity": 8000,
+   "titles": {
+    "league": 0,
+    "cup": 0
+   },
+   "history": "Yoksulluk, göç ve mevsimlik işçiliğin şehrinin direnişçi takımı. Dağ ve nehir arması taşrada hayatta kalmayı anlatır.",
+   "continental": ""
   }
  ]
 }
