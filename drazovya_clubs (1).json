@@ -1,0 +1,943 @@
+{
+ "country": "drazovya",
+ "note": "Kaynak: evren notları. Güç (rating) alanları henüz yok.",
+ "clubs": [
+  {
+   "name": "Vezdaryn Avren",
+   "league": 1,
+   "city": "Vezdaryn",
+   "cityPop": 3200000,
+   "mafia": 8,
+   "stateTie": 100,
+   "development": 96,
+   "cityGovSupport": 91,
+   "cityEconomy": "Orta-üst, kamu hizmetleri güçlü",
+   "cityPolitics": "Merkeziyetçi sosyalist",
+   "fanGroup": "Kızıl Muhafızlar",
+   "fanEducation": 38,
+   "id": "vezdaryn_avren",
+   "rivals": [
+    {
+     "id": "vezdaryn_radom",
+     "note": "şehir derbisi"
+    },
+    {
+     "id": "orzavik_narven",
+     "note": "devletin iki gözdesi"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#7f2315",
+    "light": "#cc6556",
+    "dark": "#391009"
+   }
+  },
+  {
+   "name": "Orzavik Narven",
+   "league": 1,
+   "city": "Orzavik",
+   "cityPop": 1850000,
+   "mafia": 14,
+   "stateTie": 97,
+   "development": 89,
+   "cityGovSupport": 87,
+   "cityEconomy": "İşçi sınıfı, sendikalar güçlü",
+   "cityPolitics": "İşçi sosyalizmi",
+   "fanGroup": "Narven Cephesi",
+   "fanEducation": 24,
+   "id": "orzavik_narven",
+   "rivals": [
+    {
+     "id": "vezdaryn_avren",
+     "note": "devletin iki gözdesi"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#7f3021",
+    "light": "#cc7869",
+    "dark": "#39150f"
+   }
+  },
+  {
+   "name": "Zarevna Karsen",
+   "league": 1,
+   "city": "Zarevna",
+   "cityPop": 1120000,
+   "mafia": 76,
+   "stateTie": 39,
+   "development": 63,
+   "cityGovSupport": 32,
+   "cityEconomy": "Gelir eşitsizliği yüksek",
+   "cityPolitics": "Muhalif sol",
+   "fanGroup": "Kara Kızıl",
+   "fanEducation": 19,
+   "id": "zarevna_karsen",
+   "rivals": [
+    {
+     "id": "zarevna_volnar",
+     "note": "şehir derbisi"
+    }
+   ],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#21567f",
+    "light": "#67a0cc",
+    "dark": "#0e2639"
+   }
+  },
+  {
+   "name": "Drovess Vostren",
+   "league": 1,
+   "city": "Drovess",
+   "cityPop": 890000,
+   "mafia": 82,
+   "stateTie": 28,
+   "development": 52,
+   "cityGovSupport": 24,
+   "cityEconomy": "İşsizlik ve düşük ücret",
+   "cityPolitics": "Muhafazakâr muhalif",
+   "fanGroup": "Vostren Birliği",
+   "fanEducation": 13,
+   "id": "drovess_vostren",
+   "rivals": [
+    {
+     "id": "mirovane_iskren",
+     "note": "sert muhalif tribün"
+    }
+   ],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#8e2d18",
+    "light": "#da725c",
+    "dark": "#40140a"
+   }
+  },
+  {
+   "name": "Velkar Dinamo",
+   "league": 1,
+   "city": "Velkar",
+   "cityPop": 1450000,
+   "mafia": 19,
+   "stateTie": 85,
+   "development": 86,
+   "cityGovSupport": 78,
+   "cityEconomy": "Orta sınıf, kamu çalışanları",
+   "cityPolitics": "Geleneksel sosyalist",
+   "fanGroup": "Mavi Tabur",
+   "fanEducation": 31,
+   "id": "velkar_dinamo",
+   "rivals": [
+    {
+     "id": "korzava_dinamo",
+     "note": "iki Dinamo"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#275b7f",
+    "light": "#71a7cc",
+    "dark": "#112939"
+   }
+  },
+  {
+   "name": "Mirovane Iskren",
+   "league": 1,
+   "city": "Mirovane",
+   "cityPop": 740000,
+   "mafia": 91,
+   "stateTie": 22,
+   "development": 44,
+   "cityGovSupport": 16,
+   "cityEconomy": "Yoksulluk ve kayıt dışı ekonomi",
+   "cityPolitics": "Radikal muhalif sol",
+   "fanGroup": "Iskren 91",
+   "fanEducation": 12,
+   "id": "mirovane_iskren",
+   "rivals": [
+    {
+     "id": "drovess_vostren",
+     "note": "sert muhalif tribün"
+    }
+   ],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#8c2b19",
+    "light": "#d8705d",
+    "dark": "#3f130b"
+   }
+  },
+  {
+   "name": "Sorevna Trud",
+   "league": 1,
+   "city": "Sorevna",
+   "cityPop": 980000,
+   "mafia": 31,
+   "stateTie": 73,
+   "development": 84,
+   "cityGovSupport": 64,
+   "cityEconomy": "Orta gelir, eğitimli nüfus",
+   "cityPolitics": "Sosyal demokrat",
+   "fanGroup": "Emekçiler",
+   "fanEducation": 35,
+   "id": "sorevna_trud",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#4c7f3f",
+    "light": "#a4d897",
+    "dark": "#21381c"
+   }
+  },
+  {
+   "name": "Kaldren Varosk",
+   "league": 1,
+   "city": "Kaldren",
+   "cityPop": 670000,
+   "mafia": 68,
+   "stateTie": 48,
+   "development": 57,
+   "cityGovSupport": 43,
+   "cityEconomy": "Maden işçileri, düşük gelir",
+   "cityPolitics": "İşçi sosyalizmi",
+   "fanGroup": "Varosk Ultras",
+   "fanEducation": 16,
+   "id": "kaldren_varosk",
+   "rivals": [
+    {
+     "id": "selnica_trud",
+     "note": "maden işçileri"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#345e7f",
+    "light": "#87adcc",
+    "dark": "#172a39"
+   }
+  },
+  {
+   "name": "Varnesk Odran",
+   "league": 1,
+   "city": "Varnesk",
+   "cityPop": 1280000,
+   "mafia": 43,
+   "stateTie": 61,
+   "development": 79,
+   "cityGovSupport": 56,
+   "cityEconomy": "Ticaret ve liman ekonomisi",
+   "cityPolitics": "Reformcu sol",
+   "fanGroup": "Odran 1924",
+   "fanEducation": 29,
+   "id": "varnesk_odran",
+   "rivals": [
+    {
+     "id": "varnesk_serevan",
+     "note": "şehir derbisi"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#22597f",
+    "light": "#6aa3cc",
+    "dark": "#0f2839"
+   }
+  },
+  {
+   "name": "Belzora Orsaven",
+   "league": 1,
+   "city": "Belzora",
+   "cityPop": 1060000,
+   "mafia": 57,
+   "stateTie": 66,
+   "development": 76,
+   "cityGovSupport": 72,
+   "cityEconomy": "Fabrika çalışanları ve memurlar",
+   "cityPolitics": "Devletçi sosyalizm",
+   "fanGroup": "Orsaven Halk Cephesi",
+   "fanEducation": 21,
+   "id": "belzora_orsaven",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#7f3125",
+    "light": "#cc7b6e",
+    "dark": "#391610"
+   }
+  },
+  {
+   "name": "Ruzdava Spartak",
+   "league": 1,
+   "city": "Ruzdava",
+   "cityPop": 1340000,
+   "mafia": 25,
+   "stateTie": 70,
+   "development": 81,
+   "cityGovSupport": 62,
+   "cityEconomy": "Dengeli gelir, sendikalar",
+   "cityPolitics": "İşçi sosyalizmi",
+   "fanGroup": "Spartak Kızılları",
+   "fanEducation": 27,
+   "id": "ruzdava_spartak",
+   "rivals": [
+    {
+     "id": "velegrad_emsar",
+     "note": "işçi geleneği - reformcu sosyalizm"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#4b7f3f",
+    "light": "#99cc8e",
+    "dark": "#21391c"
+   }
+  },
+  {
+   "name": "Tavorsk Merdan",
+   "league": 1,
+   "city": "Tavorsk",
+   "cityPop": 620000,
+   "mafia": 87,
+   "stateTie": 34,
+   "development": 48,
+   "cityGovSupport": 21,
+   "cityEconomy": "İşsizlik ve ekonomik eşitsizlik",
+   "cityPolitics": "Yerel milliyetçi",
+   "fanGroup": "Merdan 1908",
+   "fanEducation": 11,
+   "id": "tavorsk_merdan",
+   "rivals": [],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#7f2719",
+    "light": "#cc6b5b",
+    "dark": "#39110b"
+   }
+  },
+  {
+   "name": "Velegrad Emsar",
+   "league": 1,
+   "city": "Velegrad",
+   "cityPop": 1570000,
+   "mafia": 11,
+   "stateTie": 78,
+   "development": 92,
+   "cityGovSupport": 69,
+   "cityEconomy": "Eğitimli, refah seviyesi yüksek",
+   "cityPolitics": "Reformcu sosyalizm",
+   "fanGroup": "Emsar Kolektifi",
+   "fanEducation": 46,
+   "id": "velegrad_emsar",
+   "rivals": [
+    {
+     "id": "ruzdava_spartak",
+     "note": "işçi geleneği - reformcu sosyalizm"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#1f557f",
+    "light": "#659fcc",
+    "dark": "#0e2639"
+   }
+  },
+  {
+   "name": "Narev Soreth",
+   "league": 1,
+   "city": "Narev",
+   "cityPop": 580000,
+   "mafia": 72,
+   "stateTie": 41,
+   "development": 59,
+   "cityGovSupport": 53,
+   "cityEconomy": "Tarım ve hayvancılık",
+   "cityPolitics": "Gelenekçi sol",
+   "fanGroup": "Soreth Halkı",
+   "fanEducation": 15,
+   "id": "narev_soreth",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#882a19",
+    "light": "#d46f5d",
+    "dark": "#3d130b"
+   }
+  },
+  {
+   "name": "Korzava Dinamo",
+   "league": 1,
+   "city": "Korzava",
+   "cityPop": 1190000,
+   "mafia": 36,
+   "stateTie": 88,
+   "development": 83,
+   "cityGovSupport": 82,
+   "cityEconomy": "Kamu çalışanları ve asker aileleri",
+   "cityPolitics": "Merkeziyetçi sosyalizm",
+   "fanGroup": "Korzava Alayı",
+   "fanEducation": 32,
+   "id": "korzava_dinamo",
+   "rivals": [
+    {
+     "id": "velkar_dinamo",
+     "note": "iki Dinamo"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#20587f",
+    "light": "#67a2cc",
+    "dark": "#0e2739"
+   }
+  },
+  {
+   "name": "Estovar Novaren",
+   "league": 1,
+   "city": "Estovar",
+   "cityPop": 1410000,
+   "mafia": 15,
+   "stateTie": 64,
+   "development": 90,
+   "cityGovSupport": 57,
+   "cityEconomy": "Genç profesyoneller ve öğrenciler",
+   "cityPolitics": "İlerici sol",
+   "fanGroup": "Novaren Gençliği",
+   "fanEducation": 51,
+   "id": "estovar_novaren",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#822315",
+    "light": "#cf6555",
+    "dark": "#3a1009"
+   }
+  },
+  {
+   "name": "Zdravik Kresnar",
+   "league": 1,
+   "city": "Zdravik",
+   "cityPop": 830000,
+   "mafia": 79,
+   "stateTie": 31,
+   "development": 55,
+   "cityGovSupport": 29,
+   "cityEconomy": "Liman işçileri ve yoksulluk",
+   "cityPolitics": "Muhalif yerelci sol",
+   "fanGroup": "Kresnarlar",
+   "fanEducation": 17,
+   "id": "zdravik_kresnar",
+   "rivals": [],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#1f537f",
+    "light": "#659dcc",
+    "dark": "#0e2539"
+   }
+  },
+  {
+   "name": "Morzalen Tervak",
+   "league": 1,
+   "city": "Morzalen",
+   "cityPop": 760000,
+   "mafia": 49,
+   "stateTie": 57,
+   "development": 70,
+   "cityGovSupport": 55,
+   "cityEconomy": "Orta gelir, tarım ve sanayi",
+   "cityPolitics": "Ilımlı sosyalist",
+   "fanGroup": "Tervak Birliği",
+   "fanEducation": 23,
+   "id": "morzalen_tervak",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#891419",
+    "light": "#d6555b",
+    "dark": "#3d090b"
+   }
+  },
+  {
+   "name": "Vezdaryn Radom",
+   "league": 2,
+   "city": "Vezdaryn",
+   "cityPop": 3200000,
+   "mafia": 5,
+   "stateTie": 82,
+   "cityEconomy": "Başkentin eski işçi mahalleleri, orta gelir",
+   "cityPolitics": "Sosyalist ve reformcu",
+   "development": 96,
+   "cityGovSupport": 91,
+   "fanGroup": "Radom Halk Birliği",
+   "fanEducation": 22,
+   "id": "vezdaryn_radom",
+   "rivals": [
+    {
+     "id": "vezdaryn_avren",
+     "note": "şehir derbisi"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#8f2918",
+    "light": "#dc6e5c",
+    "dark": "#40120b"
+   }
+  },
+  {
+   "name": "Zarevna Volnar",
+   "league": 2,
+   "city": "Zarevna",
+   "cityPop": 1120000,
+   "mafia": 84,
+   "stateTie": 25,
+   "cityEconomy": "İşsizlik, yoksulluk ve göç",
+   "cityPolitics": "Hükümet karşıtı, yerel sol",
+   "development": 63,
+   "cityGovSupport": 32,
+   "fanGroup": "Volnar Kardeşliği",
+   "fanEducation": 14,
+   "id": "zarevna_volnar",
+   "rivals": [
+    {
+     "id": "zarevna_karsen",
+     "note": "şehir derbisi"
+    }
+   ],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#1d537f",
+    "light": "#629ccc",
+    "dark": "#0d2539"
+   }
+  },
+  {
+   "name": "Varnesk Serevan",
+   "league": 2,
+   "city": "Varnesk",
+   "cityPop": 1280000,
+   "mafia": 38,
+   "stateTie": 57,
+   "cityEconomy": "Liman işçileri ve küçük esnaf ağırlıklı",
+   "cityPolitics": "Merkez sol",
+   "development": 79,
+   "cityGovSupport": 56,
+   "fanGroup": "Serevan 1927",
+   "fanEducation": 28,
+   "id": "varnesk_serevan",
+   "rivals": [
+    {
+     "id": "varnesk_odran",
+     "note": "şehir derbisi"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#7f3528",
+    "light": "#cc8073",
+    "dark": "#391812"
+   }
+  },
+  {
+   "name": "FK Arelgrad",
+   "league": 2,
+   "city": "Arelgrad",
+   "cityPop": 610000,
+   "mafia": 29,
+   "stateTie": 76,
+   "cityEconomy": "Orta gelir, güçlü kamu istihdamı",
+   "cityPolitics": "Geleneksel sosyalist",
+   "development": 77,
+   "cityGovSupport": 74,
+   "fanGroup": "Arelgrad Gençliği",
+   "fanEducation": 34,
+   "id": "fk_arelgrad",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#4c7f3f",
+    "light": "#a4d897",
+    "dark": "#21381c"
+   }
+  },
+  {
+   "name": "Lestovar Roven",
+   "league": 2,
+   "city": "Lestovar",
+   "cityPop": 480000,
+   "mafia": 61,
+   "stateTie": 43,
+   "cityEconomy": "Tarım işçileri, düşük-orta gelir",
+   "cityPolitics": "Gelenekçi sol",
+   "development": 58,
+   "cityGovSupport": 47,
+   "fanGroup": "Roven Tribünü",
+   "fanEducation": 16,
+   "id": "lestovar_roven",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#7f2d22",
+    "light": "#cc7569",
+    "dark": "#39140f"
+   }
+  },
+  {
+   "name": "Ostrel 1911",
+   "league": 2,
+   "city": "Ostrel",
+   "cityPop": 390000,
+   "mafia": 18,
+   "stateTie": 69,
+   "cityEconomy": "Eğitimli işçi aileleri, küçük sanayi",
+   "cityPolitics": "İşçi sosyalizmi",
+   "development": 73,
+   "cityGovSupport": 65,
+   "fanGroup": "Ostrel Emekçileri",
+   "fanEducation": 29,
+   "id": "ostrel_1911",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#1d537f",
+    "light": "#629ccc",
+    "dark": "#0d2539"
+   }
+  },
+  {
+   "name": "Bravena Narod",
+   "league": 2,
+   "city": "Bravena",
+   "cityPop": 720000,
+   "mafia": 73,
+   "stateTie": 33,
+   "cityEconomy": "Gelir eşitsizliği, kayıt dışı ekonomi",
+   "cityPolitics": "Muhalif sol",
+   "development": 54,
+   "cityGovSupport": 27,
+   "fanGroup": "Narod 05",
+   "fanEducation": 18,
+   "id": "bravena_narod",
+   "rivals": [],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#902c18",
+    "light": "#dd715c",
+    "dark": "#41130a"
+   }
+  },
+  {
+   "name": "FK Yarveth",
+   "league": 2,
+   "city": "Yarveth",
+   "cityPop": 350000,
+   "mafia": 45,
+   "stateTie": 52,
+   "cityEconomy": "Orta gelir, küçük işletmeler ve tarım",
+   "cityPolitics": "Merkezci",
+   "development": 66,
+   "cityGovSupport": 51,
+   "fanGroup": "Yarveth Birliği",
+   "fanEducation": 21,
+   "id": "fk_yarveth",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#4a7f3f",
+    "light": "#98cc8e",
+    "dark": "#21391c"
+   }
+  },
+  {
+   "name": "Meldor Union",
+   "league": 2,
+   "city": "Meldor",
+   "cityPop": 560000,
+   "mafia": 22,
+   "stateTie": 81,
+   "cityEconomy": "Kamu çalışanları, eğitimli orta sınıf",
+   "cityPolitics": "Devletçi sosyalizm",
+   "development": 82,
+   "cityGovSupport": 84,
+   "fanGroup": "Union 1946",
+   "fanEducation": 37,
+   "id": "meldor_union",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#16507f",
+    "light": "#5698cc",
+    "dark": "#0a2439"
+   }
+  },
+  {
+   "name": "Selnica Trud",
+   "league": 2,
+   "city": "Selnica",
+   "cityPop": 430000,
+   "mafia": 67,
+   "stateTie": 46,
+   "cityEconomy": "Maden işçileri ve düşük gelirli aileler",
+   "cityPolitics": "Radikal işçi sosyalizmi",
+   "development": 51,
+   "cityGovSupport": 39,
+   "fanGroup": "Trud Selnica",
+   "fanEducation": 13,
+   "id": "selnica_trud",
+   "rivals": [
+    {
+     "id": "kaldren_varosk",
+     "note": "maden işçileri"
+    }
+   ],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#882817",
+    "light": "#d46b59",
+    "dark": "#3d120a"
+   }
+  },
+  {
+   "name": "Goraven Vardar",
+   "league": 2,
+   "city": "Goraven",
+   "cityPop": 510000,
+   "mafia": 32,
+   "stateTie": 62,
+   "cityEconomy": "Orta gelir, taşımacılık ve ticaret",
+   "cityPolitics": "Sosyal demokrat",
+   "development": 71,
+   "cityGovSupport": 59,
+   "fanGroup": "Vardar Ultras",
+   "fanEducation": 26,
+   "id": "goraven_vardar",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#497f3f",
+    "light": "#97cc8e",
+    "dark": "#20391c"
+   }
+  },
+  {
+   "name": "Tazrin FK",
+   "league": 2,
+   "city": "Tazrin",
+   "cityPop": 290000,
+   "mafia": 88,
+   "stateTie": 17,
+   "cityEconomy": "Çok yüksek işsizlik, ekonomik sıkıntı",
+   "cityPolitics": "Hükümet karşıtı yerelci",
+   "development": 39,
+   "cityGovSupport": 14,
+   "fanGroup": "Tazrin 1986",
+   "fanEducation": 9,
+   "id": "tazrin_fk",
+   "rivals": [],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#8f221a",
+    "light": "#dc685f",
+    "dark": "#400f0b"
+   }
+  },
+  {
+   "name": "Erdova Sokol",
+   "league": 2,
+   "city": "Erdova",
+   "cityPop": 640000,
+   "mafia": 26,
+   "stateTie": 72,
+   "cityEconomy": "Orta gelir, gelişen eğitim ve sağlık hizmetleri",
+   "cityPolitics": "Ilımlı sosyalist",
+   "development": 80,
+   "cityGovSupport": 70,
+   "fanGroup": "Sokol Erdova",
+   "fanEducation": 33,
+   "id": "erdova_sokol",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#21557f",
+    "light": "#679fcc",
+    "dark": "#0e2639"
+   }
+  },
+  {
+   "name": "Nerovan Avesta",
+   "league": 2,
+   "city": "Nerovan",
+   "cityPop": 375000,
+   "mafia": 54,
+   "stateTie": 40,
+   "cityEconomy": "Küçük çiftçiler ve düşük gelirli esnaf",
+   "cityPolitics": "Gelenekçi muhafazakâr sol",
+   "development": 56,
+   "cityGovSupport": 43,
+   "fanGroup": "Avesta Kızılları",
+   "fanEducation": 17,
+   "id": "nerovan_avesta",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": false,
+   "caps": {},
+   "color": {
+    "main": "#83331f",
+    "light": "#d07a65",
+    "dark": "#3b170d"
+   }
+  },
+  {
+   "name": "Kelmora Radnik",
+   "league": 2,
+   "city": "Kelmora",
+   "cityPop": 455000,
+   "mafia": 16,
+   "stateTie": 86,
+   "cityEconomy": "İşçi kooperatifleri, dengeli gelir dağılımı",
+   "cityPolitics": "Güçlü işçi sosyalizmi",
+   "development": 75,
+   "cityGovSupport": 79,
+   "fanGroup": "Radnik Kolektifi",
+   "fanEducation": 25,
+   "id": "kelmora_radnik",
+   "rivals": [],
+   "oppositionCity": false,
+   "stateAligned": true,
+   "caps": {
+    "mafia": 60
+   },
+   "color": {
+    "main": "#1d547f",
+    "light": "#629dcc",
+    "dark": "#0d2539"
+   }
+  },
+  {
+   "name": "FK Valdren",
+   "league": 2,
+   "city": "Valdren",
+   "cityPop": 320000,
+   "mafia": 70,
+   "stateTie": 29,
+   "cityEconomy": "Yoksulluk, göç ve mevsimlik işçilik",
+   "cityPolitics": "Muhalif ve yerelci",
+   "development": 46,
+   "cityGovSupport": 23,
+   "fanGroup": "Valdren Direnişi",
+   "fanEducation": 12,
+   "id": "fk_valdren",
+   "rivals": [],
+   "oppositionCity": true,
+   "stateAligned": false,
+   "caps": {
+    "government": 65
+   },
+   "color": {
+    "main": "#4a7f3f",
+    "light": "#99cc8e",
+    "dark": "#21391c"
+   }
+  }
+ ]
+}
