@@ -35,7 +35,7 @@ main{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:calc(v
 .item i{margin-left:auto;width:calc(var(--u)*1.1);height:calc(var(--u)*1.1);border-radius:50%;flex:none}
 .item i.gov{background:var(--green)}.item i.opp{background:var(--blood)}
 .item:hover{background:#ffffff0d}.item.sel{background:#c9a24b1f;border-color:var(--brass)}
-#detail{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:calc(var(--u)*2);gap:calc(var(--u)*1.4)}
+#detail{position:relative;overflow-x:hidden;overflow-y:auto;display:flex;flex-direction:column;padding:calc(var(--u)*2);gap:calc(var(--u)*1.4)}
 #detail::before{content:"";position:absolute;inset:0;background:var(--sky) right bottom/cover no-repeat;opacity:.26;pointer-events:none;-webkit-mask-image:linear-gradient(0deg,#000,transparent 85%);mask-image:linear-gradient(0deg,#000,transparent 85%)}
 #detail>*{position:relative}
 .top{display:flex;gap:calc(var(--u)*2);align-items:center}
@@ -58,6 +58,15 @@ main{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:calc(v
 .riv button{display:flex;align-items:center;gap:6px;background:#0008;border:1px solid #5a4520;color:var(--paper);font:inherit;padding:3px 10px 3px 4px;border-radius:2px;cursor:pointer}
 .riv img{width:calc(var(--u)*3.6);height:calc(var(--u)*3.6);object-fit:contain}
 .cap{color:#f0b2a8;font-size:calc(var(--u)*1.7)}
+.hist{background:#0a0605b8;border-left:3px solid var(--brass);padding:calc(var(--u)*1.4) calc(var(--u)*1.8);display:grid;gap:calc(var(--u)*1.1)}
+.facts{display:grid;grid-template-columns:1fr 1.6fr .8fr .8fr;gap:calc(var(--u)*1.6)}
+.facts small{display:block;font:500 calc(var(--u)*1.3) Oswald,sans-serif;letter-spacing:.14em;color:var(--brass)}
+.facts b{display:block;font:700 calc(var(--u)*2.3)/1.15 Oswald,sans-serif}.facts i{font-style:normal;font-size:calc(var(--u)*1.4);color:var(--ash)}
+.hist p{margin:0;font-size:calc(var(--u)*1.75);line-height:1.45;color:#d9ccb0}.hist .kita{color:var(--brass);font-size:calc(var(--u)*1.6)}
+@media (max-aspect-ratio:1/1){.facts{grid-template-columns:1fr 1fr}}
+.notes{background:#0a0605b8;border-left:3px solid var(--blood);padding:calc(var(--u)*1.2) calc(var(--u)*1.8)}
+.notes small{display:block;font:500 calc(var(--u)*1.3) Oswald,sans-serif;letter-spacing:.14em;color:var(--brass);margin-bottom:4px}
+.notes ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}.notes li{font-size:calc(var(--u)*1.7);line-height:1.35;padding-left:calc(var(--u)*1.8);position:relative}.notes li::before{content:"";position:absolute;left:0;top:.55em;width:calc(var(--u)*.9);height:calc(var(--u)*.9);background:var(--blood)}
 .go{margin-top:auto;align-self:flex-end;border:0;cursor:pointer;color:var(--paper);font:700 calc(var(--u)*2.4) Oswald,sans-serif;letter-spacing:.1em;padding:calc(var(--u)*2) calc(var(--u)*5);background:url(ui_bar_red.png) center/100% 100% no-repeat}
 .toast{position:fixed;left:50%;bottom:6%;transform:translateX(-50%);background:#0b0706;border:1px solid var(--brass);padding:10px 18px;border-radius:3px;display:none;z-index:6}
 @media (max-aspect-ratio:1/1){main{grid-template-columns:1fr;grid-template-rows:36fr 64fr}.ttl small{display:none}.tabs{width:55%}.stats,.info{grid-template-columns:1fr}}
@@ -90,6 +99,15 @@ function stat(ico,label,v,red){return `<div class="row"><img src="ico_${ico}.png
 function tags(c){return (c.stateAligned?'<span class="tag gov">Hükümet ağırlıklı</span>':'')+(c.oppositionCity?'<span class="tag opp">Muhalif şehir</span>':'')+(!c.stateAligned&&!c.oppositionCity?'<span class="tag neu">Dengeli</span>':'')+`<span class="tag neu">${kasa(c)}</span>`}
 function buildList(){
   $('list').innerHTML=clubs.map(c=>`<button class="item" data-id="${c.id}" data-l="${c.league}"><img src="logo_${c.id}.png" width="48" height="48" alt=""><div><b>${c.name}</b><span>${c.city} · ${c.league}. Lig</span></div>${c.oppositionCity?'<i class="opp" title="Muhalif şehir"></i>':c.stateAligned?'<i class="gov" title="Hükümet ağırlıklı"></i>':''}</button>`).join('')}
+function notes(c){const L=clubs.filter(x=>x.league===c.league).sort((a,b)=>b.development-a.development),r=L.findIndex(x=>x.id===c.id)+1,n=L.length;
+  const goal=r<=2?'Şampiyonluk':r<=n*.3?'İlk 5’te bitirmek':r<=n*.65?'Üst sıralarda yer almak':'Ligde kalmak';
+  const a=['Yönetim kurulunun sezon hedefi: '+goal+'.'];
+  if(c.oppositionCity)a.push('Muhalif şehir: hükümet ilişkisi en fazla %65 olabilir; yandaş sonu kapalı.');
+  if(c.stateAligned)a.push('Hükümet ağırlıklı kulüp: mafya ilişkisi en fazla %60 olabilir.');
+  if(c.mafia>=70)a.push('Mafya bu şehirde güçlü: borç ve baskı olayları sık yaşanır.');
+  if(c.development<50)a.push('Dar kasa: sponsor ilişkileri kulüp için hayati.');
+  if(c.cityGovSupport>=80)a.push('Şehir hükümete çok yakın: taraftar ve basın seni yakından izler.');
+  return a}
 function showDetail(){
   const c=byId[selId];if(!c)return;const d=$('detail');
   const gov=Math.min(c.stateTie,c.caps.government||100),maf=Math.min(c.mafia,c.caps.mafia||100);
@@ -106,6 +124,8 @@ function showDetail(){
    <div><img src="ico_polis.png" alt=""><span><small>Başlangıç ilişkileri</small>Hükümet %${gov} · Mafya %${maf}</span></div>
    ${caps.length?`<div class="cap"><span><small>Sınırlar</small>${caps.join('<br>')}</span></div>`:'<div></div>'}
   </div>
+  <div class="hist"><div class="facts"><div><small>KURULUŞ</small><b>${c.founded}</b></div><div><small>STADYUM</small><b>${c.stadium}</b><i>${c.capacity.toLocaleString('tr-TR')} kişilik</i></div><div><small>LİG TACI</small><b>${c.titles.league}</b></div><div><small>DRAZOVYA KUPASI</small><b>${c.titles.cup}</b></div></div><p>${c.history}</p>${c.continental?`<p class="kita">${c.continental}</p>`:''}</div>
+  <div class="notes"><small>BAŞKANA NOTLAR</small><ul>${notes(c).map(x=>`<li>${x}</li>`).join('')}</ul></div>
   ${riv?`<div class="riv"><span>Rakipler:</span>${riv}</div>`:''}
   <button class="go" id="go">BU KULÜBÜ SEÇ</button>`;
   $('go').onclick=()=>{try{const old=JSON.parse(localStorage.getItem('baskan_save_v1')||'null');if(old&&old.club!==selId)localStorage.removeItem('baskan_save_v1');localStorage.setItem('baskan_kulup',selId)}catch(e){}location.href='oyun.html'};
