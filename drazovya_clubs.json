@@ -44,7 +44,16 @@
     "cup": 9
    },
    "history": "Başkentin devlet destekli devi. Kızıl Muhafızlar tribünüyle tanınır; 1979’da şampiyon, 1981’de ikinci oldu. Kulüp binasının kapısı bakanlıklara hep açıktır.",
-   "continental": "Şampiyonluk Kupası’nda üç kez finale çıktı (1973, 1976, 1979); üçünü de kaybetti."
+   "continental": "Şampiyonluk Kupası’nda üç kez finale çıktı (1973, 1976, 1979); üçünü de kaybetti.",
+   "president": {
+    "name": "Vladan Mirkov",
+    "age": 45,
+    "type": "Parti sadığı",
+    "trait": "Disiplinli, resmî, her sözünü hükümete rapor eder. Rüşvete kapalı, protokole düşkün.",
+    "bargain": 2,
+    "trust": 4,
+    "risk": 1
+   }
   },
   {
    "name": "Orzavik Narven",
@@ -84,7 +93,16 @@
     "cup": 3
    },
    "history": "İşçi sınıfının ve güçlü sendikaların takımı. Uzun yıllar Avren’in gölgesinde kaldı; 1981’de ilk büyük şampiyonluğunu kazandı.",
-   "continental": "Şampiyonluk Kupası’nda üç final oynadı (1975, 1978, 1981); kupa henüz yok."
+   "continental": "Şampiyonluk Kupası’nda üç final oynadı (1975, 1978, 1981); kupa henüz yok.",
+   "president": {
+    "name": "Nikola Rudnik",
+    "age": 52,
+    "type": "Parti sadığı",
+    "trait": "Disiplinli, resmî, her sözünü hükümete rapor eder. Rüşvete kapalı, protokole düşkün.",
+    "bargain": 2,
+    "trust": 4,
+    "risk": 1
+   }
   },
   {
    "name": "Zarevna Karsen",
@@ -124,7 +142,16 @@
     "cup": 2
    },
    "history": "Muhalif şehrin gururu. 1980’de ligin en büyük sürprizini yaptı; kulübün finansmanı ve şehirdeki karanlık ilişkiler hâlâ tartışılır.",
-   "continental": "1979’da Veyranta Federasyon Kupası’nı kazandı, 1974’te finali kaybetti."
+   "continental": "1979’da Veyranta Federasyon Kupası’nı kazandı, 1974’te finali kaybetti.",
+   "president": {
+    "name": "Jaromir Mazur",
+    "age": 67,
+    "type": "Muhalif",
+    "trait": "Devleti sevmez, gazetecilerle yakındır. Temkinli ve sert bakışlı.",
+    "bargain": 3,
+    "trust": 3,
+    "risk": 3
+   }
   },
   {
    "name": "Drovess Vostren",
@@ -164,7 +191,16 @@
     "cup": 1
    },
    "history": "İşsizliğin sert mahallelerinin takımı. Kurt başlı arması ve gürültülü tribünü ile korkulan bir deplasman. Mirovane Iskren ile derbisi ülke çapında bilinir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Vasil Turek",
+    "age": 47,
+    "type": "Yeraltı adamı",
+    "trait": "Kirli işlere açık, sözü tutar gibi görünür. Dostluğu pahalı, düşmanlığı daha pahalı.",
+    "bargain": 3,
+    "trust": 2,
+    "risk": 5
+   }
   },
   {
    "name": "Velkar Dinamo",
@@ -204,7 +240,16 @@
     "cup": 5
    },
    "history": "Orta sınıfın ve kamu çalışanlarının köklü kulübü. 1980’de ikinci olurken kıtada da parladı. Korzava Dinamo ile “iki Dinamo” derbisi yılların rekabetidir.",
-   "continental": "Federasyon Kupası’nı iki kez kazandı (1973, 1980); 1972 Şampiyonluk Kupası finalinde Dravograd Vitez’e yenildi."
+   "continental": "Federasyon Kupası’nı iki kez kazandı (1973, 1980); 1972 Şampiyonluk Kupası finalinde Dravograd Vitez’e yenildi.",
+   "president": {
+    "name": "Ilya Marsek",
+    "age": 56,
+    "type": "Parti sadığı",
+    "trait": "Disiplinli, resmî, her sözünü hükümete rapor eder. Rüşvete kapalı, protokole düşkün.",
+    "bargain": 2,
+    "trust": 4,
+    "risk": 1
+   }
   },
   {
    "name": "Mirovane Iskren",
@@ -244,7 +289,16 @@
     "cup": 1
    },
    "history": "Kayıt dışı ekonominin ve yoksulluğun şehrinin takımı. Mafyayla en iç içe geçmiş kulüp olarak anılır; tribünü radikal ve öfkelidir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Jaromir Drozd",
+    "age": 50,
+    "type": "Yeraltı adamı",
+    "trait": "Kirli işlere açık, sözü tutar gibi görünür. Dostluğu pahalı, düşmanlığı daha pahalı.",
+    "bargain": 3,
+    "trust": 2,
+    "risk": 5
+   }
   },
   {
    "name": "Sorevna Trud",
@@ -279,7 +333,16 @@
     "cup": 2
    },
    "history": "Eğitimli ve orta gelirli bir şehrin sakin, düzenli takımı. Emekçiler tribünü sloganı yerine çoğu zaman sessiz bir takdirle destek verir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Aleksan Fenik",
+    "age": 44,
+    "type": "Akademisyen",
+    "trait": "Ölçülü, kuralcı. Rakamlarla konuşur, duygusal pazarlığa gelmez.",
+    "bargain": 4,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Kaldren Varosk",
@@ -317,7 +380,16 @@
     "cup": 1
    },
    "history": "Maden işçilerinin takımı. Çapraz çekiç arması her vardiya çıkışında tribüne taşınır. Selnica Trud ile maden havzası derbisi sert geçer.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Aleksan Drozd",
+    "age": 45,
+    "type": "Eski sendikacı",
+    "trait": "Halkçı ve inatçı. Pazarlıkta işçiyi öne sürer, kolay vazgeçmez.",
+    "bargain": 4,
+    "trust": 4,
+    "risk": 2
+   }
   },
   {
    "name": "Varnesk Odran",
@@ -355,7 +427,16 @@
     "cup": 3
    },
    "history": "Liman şehrinin eski ve reformcu yüzü. Gemicilerin ve liman işçilerinin kulübü; şehrin öbür takımı Serevan ile aralarındaki rekabet nesilden nesile geçer.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Leon Korval",
+    "age": 52,
+    "type": "Tüccar",
+    "trait": "Para konuşur. Pazarlıkta esnek, ama her şeyin bir fiyatı olduğuna inanır.",
+    "bargain": 2,
+    "trust": 3,
+    "risk": 3
+   }
   },
   {
    "name": "Belzora Orsaven",
@@ -388,7 +469,16 @@
     "cup": 2
    },
    "history": "Fabrika çalışanları ve memurların devletçi çizgideki takımı. Düzenli, disiplinli ve kasasına dikkat eden bir kulüp.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Hristo Dimek",
+    "age": 51,
+    "type": "Eski sendikacı",
+    "trait": "Halkçı ve inatçı. Pazarlıkta işçiyi öne sürer, kolay vazgeçmez.",
+    "bargain": 4,
+    "trust": 4,
+    "risk": 2
+   }
   },
   {
    "name": "Ruzdava Spartak",
@@ -428,7 +518,16 @@
     "cup": 4
    },
    "history": "Sendikaların ve işçi geleneğinin kalesi. Spartak Kızılları tribünü Velegrad Emsar ile olan “işçi mi, reformcu mu” derbisini sezonun en büyük gecesi sayar.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Teodor Zajic",
+    "age": 51,
+    "type": "Eski sendikacı",
+    "trait": "Halkçı ve inatçı. Pazarlıkta işçiyi öne sürer, kolay vazgeçmez.",
+    "bargain": 4,
+    "trust": 4,
+    "risk": 2
+   }
   },
   {
    "name": "Tavorsk Merdan",
@@ -463,7 +562,16 @@
     "cup": 1
    },
    "history": "Ülkenin en eski kulüplerinden biri. Yerel milliyetçi tribünü ve ekonomik eşitsizliğe karşı öfkesiyle bilinir; fabrika bacalı arması şehrin simgesidir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Karel Padrin",
+    "age": 47,
+    "type": "Yeraltı adamı",
+    "trait": "Kirli işlere açık, sözü tutar gibi görünür. Dostluğu pahalı, düşmanlığı daha pahalı.",
+    "bargain": 3,
+    "trust": 2,
+    "risk": 5
+   }
   },
   {
    "name": "Velegrad Emsar",
@@ -503,7 +611,16 @@
     "cup": 2
    },
    "history": "Eğitimli ve refah düzeyi yüksek bir şehrin reformcu takımı. Emsar Kolektifi tribünü kulüp yönetiminde de söz sahibi olmak ister.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Gregor Zelen",
+    "age": 52,
+    "type": "Akademisyen",
+    "trait": "Ölçülü, kuralcı. Rakamlarla konuşur, duygusal pazarlığa gelmez.",
+    "bargain": 4,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Narev Soreth",
@@ -536,7 +653,16 @@
     "cup": 0
    },
    "history": "Tarım ve hayvancılık bölgesinin küçük ama inatçı takımı. Büyük kulüpler karşısında “köy takımı” denmesine her sezon sahada cevap verir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Goran Vesko",
+    "age": 46,
+    "type": "Köy bilgesi",
+    "trait": "Sakin, sabırlı. Acele etmez, ama verdiği söz kayadır.",
+    "bargain": 3,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Korzava Dinamo",
@@ -576,7 +702,16 @@
     "cup": 2
    },
    "history": "Kamu çalışanları ve asker ailelerinin merkeziyetçi takımı. Deniz feneri arması şehrin siluetidir. Velkar Dinamo derbisi her yıl gergin geçer.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Karel Bukar",
+    "age": 57,
+    "type": "Parti sadığı",
+    "trait": "Disiplinli, resmî, her sözünü hükümete rapor eder. Rüşvete kapalı, protokole düşkün.",
+    "bargain": 2,
+    "trust": 4,
+    "risk": 1
+   }
   },
   {
    "name": "Estovar Novaren",
@@ -609,7 +744,16 @@
     "cup": 1
    },
    "history": "Genç profesyonellerin ve öğrencilerin takımı. Tribününde en çok üniversiteli bulunur; kulüp altyapıya yatırımıyla tanınır.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Bogdan Jelen",
+    "age": 58,
+    "type": "Akademisyen",
+    "trait": "Ölçülü, kuralcı. Rakamlarla konuşur, duygusal pazarlığa gelmez.",
+    "bargain": 4,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Zdravik Kresnar",
@@ -644,7 +788,16 @@
     "cup": 0
    },
    "history": "Liman işçilerinin ve yoksulluğun takımı. Beyaz kartal arması şehirde direnişin işareti sayılır; devletle ilişkisi hep soğuk kalmıştır.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Dimitar Gavrin",
+    "age": 66,
+    "type": "Muhalif",
+    "trait": "Devleti sevmez, gazetecilerle yakındır. Temkinli ve sert bakışlı.",
+    "bargain": 3,
+    "trust": 3,
+    "risk": 3
+   }
   },
   {
    "name": "Morzalen Tervak",
@@ -677,7 +830,16 @@
     "cup": 1
    },
    "history": "Tarım ve sanayinin buluştuğu orta gelirli şehrin ılımlı takımı. Atlı figür arması bölgenin eski kahramanından gelir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Franjo Sedlak",
+    "age": 55,
+    "type": "Köy bilgesi",
+    "trait": "Sakin, sabırlı. Acele etmez, ama verdiği söz kayadır.",
+    "bargain": 3,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Vezdaryn Radom",
@@ -717,7 +879,16 @@
     "cup": 1
    },
    "history": "Başkentin eski işçi mahallelerinin kulübü. Avren’in gölgesinde, ama halkın gönlünde. Radom Halk Birliği tribünü başkent derbisini hiç kaçırmaz.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Damir Hadek",
+    "age": 54,
+    "type": "Parti sadığı",
+    "trait": "Disiplinli, resmî, her sözünü hükümete rapor eder. Rüşvete kapalı, protokole düşkün.",
+    "bargain": 2,
+    "trust": 4,
+    "risk": 1
+   }
   },
   {
    "name": "Zarevna Volnar",
@@ -757,7 +928,16 @@
     "cup": 0
    },
    "history": "Göç ve işsizliğin şehrinin hükümet karşıtı takımı. Karsen ile derbi şehir meydanlarını ikiye böler; tribünün sloganları sık sık soruşturma konusu olur.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Fedor Cerven",
+    "age": 49,
+    "type": "Yeraltı adamı",
+    "trait": "Kirli işlere açık, sözü tutar gibi görünür. Dostluğu pahalı, düşmanlığı daha pahalı.",
+    "bargain": 3,
+    "trust": 2,
+    "risk": 5
+   }
   },
   {
    "name": "Varnesk Serevan",
@@ -795,7 +975,16 @@
     "cup": 1
    },
    "history": "Liman işçileri ve esnafın merkez solcu takımı. Serevan 1927 tribünü Odran ile rekabeti şehrin ikiye bölünmesi sayar.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Marek Dravin",
+    "age": 67,
+    "type": "Tüccar",
+    "trait": "Para konuşur. Pazarlıkta esnek, ama her şeyin bir fiyatı olduğuna inanır.",
+    "bargain": 2,
+    "trust": 3,
+    "risk": 3
+   }
   },
   {
    "name": "FK Arelgrad",
@@ -830,7 +1019,16 @@
     "cup": 0
    },
    "history": "Kamu istihdamının güçlü olduğu şehrin geleneksel sosyalist takımı. Arelgrad Gençliği tribünü disiplinli ve düzenlidir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Damir Nemec",
+    "age": 67,
+    "type": "Akademisyen",
+    "trait": "Ölçülü, kuralcı. Rakamlarla konuşur, duygusal pazarlığa gelmez.",
+    "bargain": 4,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Lestovar Roven",
@@ -863,7 +1061,16 @@
     "cup": 0
    },
    "history": "Tarım işçilerinin takımı. Fabrika ve kale arması şehrin iki yüzünü birlikte taşır. Mafyayla ilişkileri ölçülü ama sürekli konuşulur.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Marek Orlen",
+    "age": 48,
+    "type": "Eski sendikacı",
+    "trait": "Halkçı ve inatçı. Pazarlıkta işçiyi öne sürer, kolay vazgeçmez.",
+    "bargain": 4,
+    "trust": 4,
+    "risk": 2
+   }
   },
   {
    "name": "Ostrel 1911",
@@ -896,7 +1103,16 @@
     "cup": 0
    },
    "history": "Ülkenin en eski kulüplerinden biri. Eğitimli işçi ailelerinin ve küçük sanayinin takımı; Ostrel Emekçileri her sezon aynı yerde, aynı tribünde durur.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Goran Dravin",
+    "age": 47,
+    "type": "Eski sendikacı",
+    "trait": "Halkçı ve inatçı. Pazarlıkta işçiyi öne sürer, kolay vazgeçmez.",
+    "bargain": 4,
+    "trust": 4,
+    "risk": 2
+   }
   },
   {
    "name": "Bravena Narod",
@@ -931,7 +1147,16 @@
     "cup": 0
    },
    "history": "Adı “halk” demektir ve ülkenin en eski kulübüdür. Gelir eşitsizliği ve kayıt dışı ekonominin ortasında muhalif kimliğiyle öne çıkar.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Dimitar Cerven",
+    "age": 47,
+    "type": "Muhalif",
+    "trait": "Devleti sevmez, gazetecilerle yakındır. Temkinli ve sert bakışlı.",
+    "bargain": 3,
+    "trust": 3,
+    "risk": 3
+   }
   },
   {
    "name": "FK Yarveth",
@@ -964,7 +1189,16 @@
     "cup": 0
    },
    "history": "Küçük işletmeler ve tarımın şehrinin merkezci takımı. Sakin, ama deplasmanda kolay yenilmeyen bir kulüp.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Dimitar Padrin",
+    "age": 66,
+    "type": "Köy bilgesi",
+    "trait": "Sakin, sabırlı. Acele etmez, ama verdiği söz kayadır.",
+    "bargain": 3,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Meldor Union",
@@ -999,7 +1233,16 @@
     "cup": 1
    },
    "history": "Kamu çalışanları ve eğitimli orta sınıfın devletçi takımı. Kitap arması kulübün üniversiteyle yakın bağını anlatır.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Kazimir Dravin",
+    "age": 65,
+    "type": "Parti sadığı",
+    "trait": "Disiplinli, resmî, her sözünü hükümete rapor eder. Rüşvete kapalı, protokole düşkün.",
+    "bargain": 2,
+    "trust": 4,
+    "risk": 1
+   }
   },
   {
    "name": "Selnica Trud",
@@ -1037,7 +1280,16 @@
     "cup": 0
    },
    "history": "Maden işçilerinin radikal işçi sosyalizmi çizgisindeki takımı. Meşale arması grevlerin simgesidir; Kaldren Varosk ile derbisi sertliğiyle bilinir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Pavel Orlen",
+    "age": 53,
+    "type": "Eski sendikacı",
+    "trait": "Halkçı ve inatçı. Pazarlıkta işçiyi öne sürer, kolay vazgeçmez.",
+    "bargain": 4,
+    "trust": 4,
+    "risk": 2
+   }
   },
   {
    "name": "Goraven Vardar",
@@ -1070,7 +1322,16 @@
     "cup": 0
    },
    "history": "Taşımacılık ve ticaretin şehrinin sosyal demokrat takımı. Vardar Ultras her deplasmanda en kalabalık gruplardan biridir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Petar Holub",
+    "age": 64,
+    "type": "Tüccar",
+    "trait": "Para konuşur. Pazarlıkta esnek, ama her şeyin bir fiyatı olduğuna inanır.",
+    "bargain": 2,
+    "trust": 3,
+    "risk": 3
+   }
   },
   {
    "name": "Tazrin FK",
@@ -1105,7 +1366,16 @@
     "cup": 0
    },
    "history": "Çok yüksek işsizliğin şehrinin hükümet karşıtı takımı. Siyah-kırmızı çizgileri mahallede bir kimlik belgesi gibi taşınır. Mafya bağlantısı bilinen bir sır.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Ivan Rudnik",
+    "age": 57,
+    "type": "Yeraltı adamı",
+    "trait": "Kirli işlere açık, sözü tutar gibi görünür. Dostluğu pahalı, düşmanlığı daha pahalı.",
+    "bargain": 3,
+    "trust": 2,
+    "risk": 5
+   }
   },
   {
    "name": "Erdova Sokol",
@@ -1140,7 +1410,16 @@
     "cup": 0
    },
    "history": "Eğitim ve sağlık hizmetlerinin geliştiği ılımlı sosyalist şehrin takımı. Kale arması stadyumun tarihî surlarından gelir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Kazimir Bukar",
+    "age": 58,
+    "type": "Akademisyen",
+    "trait": "Ölçülü, kuralcı. Rakamlarla konuşur, duygusal pazarlığa gelmez.",
+    "bargain": 4,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Nerovan Avesta",
@@ -1173,7 +1452,16 @@
     "cup": 0
    },
    "history": "Küçük çiftçilerin ve esnafın muhafazakâr solcu takımı. Avesta Kızılları tribünü sadakatiyle bilinir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Emil Lorvat",
+    "age": 68,
+    "type": "Köy bilgesi",
+    "trait": "Sakin, sabırlı. Acele etmez, ama verdiği söz kayadır.",
+    "bargain": 3,
+    "trust": 5,
+    "risk": 1
+   }
   },
   {
    "name": "Kelmora Radnik",
@@ -1208,7 +1496,16 @@
     "cup": 0
    },
    "history": "İşçi kooperatiflerinin güçlü olduğu şehrin devletle iyi geçinen takımı. Çark arması kolektif üretimin simgesidir.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Nikola Jelen",
+    "age": 69,
+    "type": "Parti sadığı",
+    "trait": "Disiplinli, resmî, her sözünü hükümete rapor eder. Rüşvete kapalı, protokole düşkün.",
+    "bargain": 2,
+    "trust": 4,
+    "risk": 1
+   }
   },
   {
    "name": "FK Valdren",
@@ -1243,7 +1540,16 @@
     "cup": 0
    },
    "history": "Yoksulluk, göç ve mevsimlik işçiliğin şehrinin direnişçi takımı. Dağ ve nehir arması taşrada hayatta kalmayı anlatır.",
-   "continental": ""
+   "continental": "",
+   "president": {
+    "name": "Goran Fenik",
+    "age": 63,
+    "type": "Muhalif",
+    "trait": "Devleti sevmez, gazetecilerle yakındır. Temkinli ve sert bakışlı.",
+    "bargain": 3,
+    "trust": 3,
+    "risk": 3
+   }
   }
  ]
-}
+  }
