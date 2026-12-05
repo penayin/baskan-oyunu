@@ -7,7 +7,7 @@
 <title>Başkan – Makam</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=PT+Serif:wght@400;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
 :root{--ink:#120c0a;--panel:#1a1411;--brass:#c9a24b;--paper:#e9dcc0;--ash:#9a8f80;--accent:#8f1d18;--accent-l:#e8a89c;--accent-d:#3a0f0c;--u:min(1vh,.9vw)}
 *{box-sizing:border-box}
@@ -77,6 +77,63 @@ table.t img{width:calc(var(--u)*3);height:calc(var(--u)*3);vertical-align:middle
 .thr button.un b::after{content:" ●";color:#e8b84a}
 .chat{display:flex;flex-direction:column;gap:8px}.bub{max-width:82%;padding:calc(var(--u)*1.1) calc(var(--u)*1.5);border-radius:6px;font-size:calc(var(--u)*1.8)}.bub.them{background:#2a2016;align-self:flex-start}.bub.me{background:var(--accent);align-self:flex-end;color:#fff}
 :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+
+#mbox.bare{background:none;border:0;box-shadow:none;padding:0;overflow:visible;width:auto;max-height:none}
+@keyframes ring{0%{box-shadow:0 0 0 0 #e8b84a99}70%{box-shadow:0 0 0 calc(var(--u)*2.4) #e8b84a00}100%{box-shadow:0 0 0 0 #e8b84a00}}
+@keyframes breathe{0%,100%{opacity:.78}50%{opacity:1}}
+@keyframes ledb{0%,45%{opacity:1}55%,100%{opacity:.12}}
+.hot.alert{animation:ring 2.6s ease-out infinite}
+.hot em.alert{background:#2b1d08;border-color:#e8b84a;color:#f6d994;animation:breathe 2.6s ease-in-out infinite}
+.led{position:absolute;width:calc(var(--u)*1);height:calc(var(--u)*1);border-radius:50%;background:#8dff8d;box-shadow:0 0 12px #8dff8d;animation:ledb 1.8s linear infinite;pointer-events:none}
+#nav .dot{animation:breathe 2.2s ease-in-out infinite}
+/* gazete */
+.np{width:min(1200px,96vw);max-height:92vh;overflow:auto;background:#d9cba9;background-image:radial-gradient(ellipse at 20% 10%,#e9ddc0,transparent 60%),repeating-linear-gradient(90deg,#0000 0 3px,#6b552218 3px 4px);color:#241a10;padding:calc(var(--u)*2.6) calc(var(--u)*3.2);box-shadow:0 0 0 1px #6d5427,0 30px 80px #000,inset 0 0 70px #8a7345cc;font-family:'PT Serif',Georgia,serif;position:relative}
+.np-mast{display:grid;grid-template-columns:1fr auto 1fr;align-items:end;border-bottom:4px double #241a10;padding-bottom:6px;margin-bottom:calc(var(--u)*1.4);gap:12px}
+.np-mast b{font:700 calc(var(--u)*5.2) Oswald,sans-serif;letter-spacing:.14em;white-space:nowrap;line-height:1}
+.np-mast span{font-size:calc(var(--u)*1.55)}.np-mast span:last-child{text-align:right;white-space:nowrap}
+.np-grid{display:grid;grid-template-columns:1.7fr 1fr;gap:calc(var(--u)*2.4)}
+.np h1{margin:0 0 6px;font:700 calc(var(--u)*5.6)/1.02 Oswald,sans-serif;text-transform:uppercase}
+.np-sub{font-style:italic;font-size:calc(var(--u)*2);margin-bottom:calc(var(--u)*1.2)}
+.np p{margin:0 0 calc(var(--u)*1.2);font-size:calc(var(--u)*1.85);line-height:1.5;text-align:justify;hyphens:auto}
+.np-box{border-top:2px solid #241a10;padding-top:calc(var(--u)*1);margin-bottom:calc(var(--u)*1.6)}
+.np-box small,.np-foot small{display:block;font:700 calc(var(--u)*1.4) Oswald,sans-serif;letter-spacing:.16em;color:#7a1d16;margin-bottom:3px}
+.np-box h4{margin:0 0 calc(var(--u)*1);font:700 calc(var(--u)*2.15)/1.2 Oswald,sans-serif}
+.np-box ul{margin:0;padding:0;list-style:none;font-size:calc(var(--u)*1.75)}.np-box li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dotted #241a1066;padding:2px 0}
+.np-kur{font:500 calc(var(--u)*1.5) 'Share Tech Mono',monospace;background:#241a1014;border:1px solid #241a1055;padding:4px 8px;margin-top:4px}
+.np-side{border-left:1px solid #241a1066;padding-left:calc(var(--u)*2.2)}
+.np-box.war small{color:#7a1d16}.np-box.war{background:#7a1d1612;padding:calc(var(--u)*1) calc(var(--u)*1.2)}
+.np-foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:calc(var(--u)*2.2);border-top:3px double #241a10;padding-top:calc(var(--u)*1.2);font-size:calc(var(--u)*1.7)}
+.np-foot div+div{border-left:1px solid #241a1066;padding-left:calc(var(--u)*2)}
+.np-x{position:absolute;right:calc(var(--u)*1.2);top:calc(var(--u)*1);background:#241a10;color:#d9cba9;border:0;width:calc(var(--u)*4);height:calc(var(--u)*4);border-radius:50%;font-size:calc(var(--u)*2)}
+/* telefon */
+.ptabs{display:flex;gap:6px;justify-content:center;margin-bottom:calc(var(--u)*1.4)}
+.ptabs button{background:linear-gradient(#4b4944,#2a2825);color:#cfc7b2;border:1px solid #0d0d0c;border-radius:4px;padding:calc(var(--u)*1.1) calc(var(--u)*2.4);font:500 calc(var(--u)*1.8) 'Share Tech Mono',monospace;letter-spacing:.08em;box-shadow:0 3px 0 #0b0b0a}
+.ptabs button.on{background:linear-gradient(#c9a24b,#8d6d28);color:#1a1208}
+.radio{position:relative;width:calc(var(--u)*50);max-width:94vw;margin:0 auto;padding-top:calc(var(--u)*6)}
+.radio .ant{position:absolute;top:0;right:14%;width:calc(var(--u)*1.3);height:calc(var(--u)*7.5);background:linear-gradient(90deg,#0e0e0d,#4a4a46,#0e0e0d);border-radius:4px 4px 0 0}
+.radio .ant::after{content:"";position:absolute;top:-4px;left:-2px;right:-2px;height:8px;background:#1a1a18;border-radius:4px}
+.radio .bd{background:linear-gradient(160deg,#42413d,#1e1e1c);border-radius:calc(var(--u)*2.6);padding:calc(var(--u)*2.4);box-shadow:0 24px 60px #000,inset 0 2px 0 #66635b,inset 0 -4px 0 #0e0e0d}
+.radio .brand{display:flex;justify-content:space-between;color:#9a9486;font:500 calc(var(--u)*1.35) 'Share Tech Mono',monospace;letter-spacing:.22em;margin-bottom:calc(var(--u)*1)}
+.lcd{position:relative;height:calc(var(--u)*29);background:#a9ba8b;border:calc(var(--u)*.7) solid #0f110e;border-radius:6px;box-shadow:inset 0 0 22px #3f4f2a;color:#1c2813;font:400 calc(var(--u)*2.15)/1.25 'Share Tech Mono','Courier New',monospace;padding:calc(var(--u)*1) calc(var(--u)*1.4);display:flex;flex-direction:column;overflow:hidden;text-transform:uppercase}
+.lcd::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,#0000 0 2px,#00000014 2px 3px);pointer-events:none}
+.lcd-h{display:flex;justify-content:space-between;border-bottom:2px solid #1c2813;padding-bottom:3px;margin-bottom:5px;font-size:calc(var(--u)*1.7)}
+.lcd-b{flex:1;overflow:hidden}.lcd-b .r{padding:0 4px;cursor:pointer;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lcd-b .r.s{background:#1c2813;color:#a9ba8b}
+.lcd-b .me{text-align:right;opacity:.85}.lcd-b .ch{cursor:pointer;padding:0 4px}.lcd-b .ch:hover{background:#1c281322}
+.lcd-f{display:flex;justify-content:space-between;border-top:2px solid #1c2813;padding-top:3px;font-size:calc(var(--u)*1.7)}
+.pad{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(var(--u)*1.1);margin-top:calc(var(--u)*1.8)}
+.num{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*1.1);margin:calc(var(--u)*1.1) 22% 0}
+.pad button,.num button{height:calc(var(--u)*4.6);background:linear-gradient(#5a574f,#2e2c28);border:1px solid #0d0d0c;border-radius:7px;color:#e1d9c4;font:500 calc(var(--u)*2) 'Share Tech Mono',monospace;box-shadow:0 3px 0 #0b0b0a,inset 0 1px 0 #7d796d}
+.pad button:active,.num button:active{transform:translateY(2px);box-shadow:0 1px 0 #0b0b0a}
+.pad .ok{background:linear-gradient(#4f6b3a,#2c4020)}.pad .cc{background:linear-gradient(#7a2c22,#44160f)}
+.dialwrap{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*3);width:min(1000px,96vw);align-items:center}
+.book{background:#d9cba9;color:#241a10;padding:calc(var(--u)*2.2);box-shadow:0 20px 50px #000,inset 0 0 40px #8a7345aa;font-family:'Share Tech Mono',monospace;transform:rotate(-1deg)}
+.book h3{margin:0 0 calc(var(--u)*1);font:700 calc(var(--u)*2.4) Oswald,sans-serif;letter-spacing:.14em;border-bottom:2px solid #241a10}
+.book button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px dotted #241a1088;padding:calc(var(--u)*1.1) 4px;color:#241a10;font:inherit;font-size:calc(var(--u)*1.9);text-align:left}
+.book button:hover{background:#7a1d1620}
+.rot{text-align:center}.rot svg{width:calc(var(--u)*38);max-width:44vw;filter:drop-shadow(0 18px 30px #000)}
+.dstat{margin-top:calc(var(--u)*1.2);min-height:calc(var(--u)*6);background:#a9ba8b;color:#1c2813;border:3px solid #0f110e;font:400 calc(var(--u)*1.9) 'Share Tech Mono',monospace;padding:calc(var(--u)*1) calc(var(--u)*1.4);text-transform:uppercase;box-shadow:inset 0 0 14px #3f4f2a}
+@media (max-aspect-ratio:1/1){.np-grid,.np-foot{grid-template-columns:1fr}.dialwrap{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.hot.alert,.hot em.alert,.led,#nav .dot{animation:none!important}}
 @media (max-aspect-ratio:1/1){.makam{grid-template-columns:1fr;grid-template-rows:3fr 2fr}.stats{grid-template-columns:repeat(2,1fr)}#hud{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -98,6 +155,7 @@ const matchDay=r=>3+7*r;
 function hash(s){let h=2166136261;for(const ch of String(s)){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}return h>>>0}
 function rng(seed){let a=seed>>>0;return()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 const pick=(a,r)=>a[Math.floor(r()*a.length)];
+const pickN=(a,n,r)=>{const b=a.slice(),o=[];while(o.length<n&&b.length)o.push(b.splice(Math.floor(r()*b.length),1)[0]);return o};
 const money=n=>Math.round(n).toLocaleString('tr-TR');
 const KEY='baskan_save_v1';
 let clubs=[],byId={},C,S,FX,LG,tab='makam',phoneTab='msg',thread=0;
@@ -115,10 +173,17 @@ const MSG=[
  {from:'Tanımadığım numara',text:'Dostlarımız seni izliyor. Cumartesiden sonra görüşelim.',ch:[{t:'Görüşürüz.',fx:{mafya:4,hukumet:-2},re:'Güzel.',mem:'Meçhul numaraya olumlu döndün.'},{t:'Beni arama.',fx:{mafya:-5},re:'Bunu unutmayacağız.',mem:'Meçhul numarayı reddettin.'}]},
  {from:'Hoca Boris Hanek',text:'Başkan, idmanlarda yorgunluk var. İki gün izin versek?',ch:[{t:'Ver.',fx:{taraftar:1,yonetim:-1},re:'Sağ olun.',mem:'Hocaya izin verdin.'},{t:'Olmaz, maç yaklaşıyor.',fx:{yonetim:1},re:'Emredersiniz.',mem:'Hocanın izin isteğini reddettin.'}]},
  {from:'Rakip başkan',text:'Maçtan önce bir kahve içelim mi? Kulüp lokalinde.',ch:[{t:'Olur.',fx:{yonetim:1},re:'Cuma akşamı o zaman.',mem:'Rakip başkanla kahveye söz verdin.'},{t:'Gerek yok.',fx:{},re:'Peki, sahada görüşürüz.',mem:'Rakip başkanın davetini reddettin.'}]}];
-const POOL={gundem:['Merkez Komitesi yeni beş yıllık kalkınma planını açıkladı.','Bakanlık, tribünlerde düzen için yeni yönetmelik hazırlıyor.','Federasyon hakem atamalarında yeni sisteme geçiyor.','Kulüplere “mali disiplin” denetimi başlıyor.','Sınır kapılarında yeni düzenleme: geçişler kısıtlandı.','“Futbol halkın birliğidir” kampanyası sürüyor.'],
- eko:['Draz karşısında Velkar değer kaybetti, ithal kahve pahalandı.','Fabrikalarda vardiya düzenlemesi: çalışma süresi sabit kaldı.','Kooperatif mağazalarında ekmek kuyrukları kısaldı, et pahalandı.','Kamu bankası spor kulüplerine düşük faizli kredi sundu.','Liman işçileri yüzde dört zam talep etti.','Kış öncesi kömür stokları için seferberlik ilan edildi.'],
+const POOL={
+ gundem:[['Merkez Komitesi yeni beş yıllık kalkınma planını açıkladı','Plan, ağır sanayi ve spor tesislerine ayrılan payı artırıyor. Kulüp başkanlarının da kendi bölgelerinde “örnek yatırım” göstermesi bekleniyor.'],
+  ['Bakanlık, tribünlerde düzen için yeni yönetmelik hazırlıyor','Taslağa göre pankart ve bayraklar önceden onaya sunulacak. Taraftar grupları tepkili; bazı kulüpler itiraz dilekçesi hazırlıyor.'],
+  ['Federasyon hakem atamalarında yeni sisteme geçiyor','Atamalar artık merkezden kura ile yapılacak. Kulüp yöneticileri uygulamanın şeffaflık getireceğini mi, yoksa yeni kapılar mı açacağını tartışıyor.'],
+  ['Kulüplere “mali disiplin” denetimi başlıyor','Maliye müfettişleri bu hafta başkent kulüplerinden başlayarak defterleri inceleyecek. Borç faizi ve sponsor gelirleri özellikle mercek altında.'],
+  ['“Futbol halkın birliğidir” kampanyası sürüyor','Fabrikalarda ve kooperatiflerde toplu maç bileti dağıtımı yapılıyor. Kampanyanın maliyetini kulüplerin üstlenmesi isteniyor.']],
+ eko:['Draz karşısında Velkar değer kaybetti, ithal kahve pahalandı.','Fabrikalarda vardiya düzenlemesi: çalışma süresi sabit kaldı.','Kooperatif mağazalarında ekmek kuyrukları kısaldı, et pahalandı.','Kamu bankası spor kulüplerine düşük faizli kredi sundu.','Liman işçileri yüzde dört zam talep etti.','Kış öncesi kömür stokları için seferberlik ilan edildi.','Kıta ticaret anlaşması: Ardevra’dan makine ithalatı artıyor.','Velkarya ile ticaret kotası bir kez daha düşürüldü.','Maden ocaklarında üretim hedefi yüzde iki aşıldı.','Dış borç taksiti bu ay da zamanında ödendi.'],
+ sinir:['Velkarya sınırında devriye çatışması iddiası: iki taraf da suçu üstlendi.','Savunma Bakanlığı: Sınır birlikleri tatbikatı yarın başlıyor.','Velkarya Dışişleri, Drazovya büyükelçisini bakanlığa çağırdı.','Sarmovia sınırında yabancı keşif uçağı görüldü, hava savunma alarma geçti.','Ortak sınır istasyonunda iki casus yakalandı.','Dacrenya ile gümrük anlaşması imzalandı; Velkarya itiraz etti.','Kıta hükümetleri gerginliği azaltmak için gizli toplantıda buluştu.','Sınır köylerinde askerî yasak bölge genişletildi.','Velkarya ile futbolcu transferi yasağı sürüyor; federasyon uyardı.','Radyoda sınır ötesi yayınlara karıştırıcı devreye girdi.'],
  mag:['Ünlü kaleci kulüp lokalinde görüldü: “Antrenmanlar zor.”','Eski kaptan anılarını anlattı: “Bizim zamanımızda tribün susmazdı.”','Başkentte yeni sinema açıldı, ilk gösterim futbol belgeseli.','Radyoda spor programı sunucusu değişti.','Kadınlar Birliği futbol kupası düzenliyor.','Lokallerde dedikodu: bir başkan “kararını verdi”.'],
- dis:['Velkarya basını Drazovya liglerini “devlet kontrollü” diye eleştirdi.','Ardevra yetenek avcıları genç futbolcuları izliyor.','Valestran Krallığı kıta kupası için yeni kural önerdi.','Velkarya ile oyuncu transferi yasağı yeniden hatırlatıldı.','Ardevra–Valestran kupa finali için bilet kuyruğu oluştu.'],
+ ilan:['Kooperatif mağazasında yeni sezon atkıları satışta.','Başkent Gençlik Sineması bu hafta: “Son Penaltı”.','Kayıp: kahverengi deri evrak çantası. Bulana ödül.','Maç günü tren seferleri yarım saat erken kalkacak.'],
+ hava:['Parçalı bulutlu, 14°. Akşam yağmur.','Sisli, 11°. Stat çevresinde yoğun trafik.','Açık, 17°. Rüzgâr hafif.','Yağmurlu, 9°. Sahalar ağır.'],
  pre:['{club}, cumartesi günü {opp} ile karşılaşıyor; idmanlar kapalı gişe.','Taraftar grupları {opp} maçı için hazırlık yapıyor.','{opp} cephesinde sakatlık endişesi; {club} fırsat kolluyor.']};
 /* ---------- fikstür ---------- */
 function fixtures(ids){const n=ids.length,a=ids.slice(),R=[];for(let r=0;r<n-1;r++){const m=[];for(let i=0;i<n/2;i++){const x=a[i],y=a[n-1-i];m.push(r%2?[y,x]:[x,y])}R.push(m);a.splice(1,0,a.pop())}return R.concat(R.map(rd=>rd.map(([x,y])=>[y,x])))}
@@ -142,23 +207,65 @@ const END={yonetim:['Yönetim kurulu seni azletti','Kurul olağanüstü topland�
 function checkEnd(){for(const k in END)if(S.stats[k]<=0){modal(`<h2>${END[k][0]}</h2><p>${END[k][1]}</p><div class="btns"><button class="btn pri" onclick="localStorage.removeItem('${KEY}');location.href='index.html'">Yeniden başla</button></div>`);return true}}
 /* ---------- gazete ---------- */
 function paper(){const R=rng(hash('g'+S.day+S.club)),nm=C.name,nx=nextMatch(),fill=s=>s.replace('{club}',nm).replace('{opp}',nx?nx.opp.name:'rakip');
- let h,sub;const lastR=S.played-1;
+ let h,sub,body;const lastR=S.played-1,g=pick(POOL.gundem,R);
  if(lastR>=0&&S.day-matchDay(lastR)<=2){const m=S.results[lastR].find(x=>x.includes(S.club)),mine=m[0]===S.club,gf=mine?m[2]:m[3],ga=mine?m[3]:m[2],op=byId[mine?m[1]:m[0]].name;
-  h=gf>ga?`${nm} ${gf}-${ga} ile ${op}’i devirdi`:gf<ga?`${nm}, ${op} karşısında ${gf}-${ga} yenildi`:`${nm} ile ${op} ${gf}-${ga} berabere`;sub=pick(POOL.gundem,R)}
- else{h=pick(POOL.gundem,R);sub=nx?fill(pick(POOL.pre,R)):''}
- const tb=table(),lead=tb[0];
- return{mast:'DRAZOVYA POSTASI',date:full(S.day),h,sub,cols:[['SPOR',S.played?`Puan durumunda lider ${lead.c.name} (${lead.p} puan)`:'Sezon başlıyor, ilk hafta fikstürü açıklandı'],['EKONOMİ',pick(POOL.eko,R)],['MAGAZİN',pick(POOL.mag,R)]],dis:pick(POOL.dis,R)}}
-function openNews(){const p=paper();modal(`<div class="paper"><div class="mast"><b>${p.mast}</b><span>${p.date} · Fiyatı 5 Draz</span></div><h1>${p.h}</h1><div class="sub">${p.sub}</div><div class="cols">${p.cols.map(c=>`<div><small>${c[0]}</small><h4>${c[1]}</h4></div>`).join('')}</div><div class="dis"><b>DIŞ HABER:</b> ${p.dis}</div></div><div class="btns"><button class="btn" onclick="closeModal()">Gazeteyi bırak</button></div>`,true)}
+  h=gf>ga?`${nm} ${gf}-${ga} ile ${op}’i devirdi`:gf<ga?`${nm}, ${op} karşısında ${gf}-${ga} yenildi`:`${nm} ile ${op} ${gf}-${ga} berabere`;
+  sub=g[0]+'.';body=gf>ga?`Taraftar grupları maç sonrası uzun süre tribünde kaldı. Yönetim kurulu galibiyetin ardından kasada ve moralde olumlu etki bekliyor.`:gf<ga?`Tribünde bazı gruplar yönetimi protesto etti. Kulüp lokalinde akşam geç saatlere kadar süren bir toplantı yapıldığı öğrenildi.`:`İki takım da ilk yarıdan sonra tempoyu düşürdü. Taraftarlar sonuçtan memnun ayrılmadı.`}
+ else{h=g[0];body=g[1];sub=nx?fill(pick(POOL.pre,R)):''}
+ const tb=table(),lead=tb[0],kur=(3.1+((hash('k'+Math.floor(S.day/3))%60)/100)).toFixed(2).replace('.',','),ekmek=(2.4+((hash('e'+Math.floor(S.day/5))%12)/10)).toFixed(1).replace('.',',');
+ let spor;if(S.played){const rd=S.results[S.played-1].slice(0,6);spor={t:'SON HAFTANIN SONUÇLARI',l:rd.map(m=>[byId[m[0]].name+' – '+byId[m[1]].name,m[2]+'-'+m[3]])}}
+ else{const rd=FX[0].slice(0,6);spor={t:'İLK HAFTA FİKSTÜRÜ',l:rd.map(m=>[byId[m[0]].name+' – '+byId[m[1]].name,'—'])}}
+ spor.lead=S.played?`Lider: ${lead.c.name} (${lead.p} puan).`:'Sezon başlıyor.';
+ return{no:4200+S.day,date:full(S.day),h,sub,body,spor,eko:pickN(POOL.eko,2,R),kur,ekmek,sinir:pickN(POOL.sinir,3,R),mag:pickN(POOL.mag,2,R),ilan:pick(POOL.ilan,R),hava:pick(POOL.hava,R)}}
+function openNews(){S.newsDay=S.day;save();const p=paper();
+ modal(`<div class="np"><button class="np-x" onclick="closeModal();render()" aria-label="Kapat">✕</button>
+ <div class="np-mast"><span>Sayı ${p.no.toLocaleString('tr-TR')}</span><b>DRAZOVYA POSTASI</b><span>${p.date} · 5 Draz</span></div>
+ <div class="np-grid"><div><h1>${p.h}</h1><div class="np-sub">${p.sub}</div><p>${p.body}</p>
+  <div class="np-box"><small>${p.spor.t}</small><ul>${p.spor.l.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul><p style="margin-top:6px"><b>${p.spor.lead}</b></p></div></div>
+  <div class="np-side"><div class="np-box"><small>EKONOMİ</small>${p.eko.map(x=>`<h4>${x}</h4>`).join('')}<div class="np-kur">1 VELKAR = ${p.kur} DRAZ · EKMEK ${p.ekmek} DRAZ</div></div>
+  <div class="np-box war"><small>SINIR VE GÜVENLİK</small>${p.sinir.map(x=>`<h4>${x}</h4>`).join('')}</div></div></div>
+ <div class="np-foot"><div><small>MAGAZİN</small>${p.mag.join(' ')}</div><div><small>İLAN</small>${p.ilan}</div><div><small>HAVA</small>${p.hava}</div></div></div>`,'bare')}
 /* ---------- telefon ---------- */
-function openPhone(t){phoneTab=t||phoneTab;renderPhone()}
-function renderPhone(){let body='';if(phoneTab==='msg'&&S.inbox[thread]){S.inbox[thread].un=false;save()}
- if(phoneTab==='msg'){const th=S.inbox[thread]||S.inbox[0];
-  body=S.inbox.length?`<div class="ph"><div class="thr">${S.inbox.map((x,i)=>`<button class="${i===thread?'on':''} ${x.un?'un':''}" onclick="thread=${i};S.inbox[${i}].un=false;save();renderPhone();hud()"><b>${x.from}</b><small>${fmt(x.day)}</small></button>`).join('')}</div>
-  <div><div class="chat">${th.msgs.map(m=>`<div class="bub ${m.w==='t'?'them':'me'}">${m.x}</div>`).join('')}</div>${th.ch?`<div class="btns col">${th.ch.map((c,i)=>`<button class="btn" onclick="answer(${S.inbox.indexOf(th)},${i})">${c.t}</button>`).join('')}</div>`:''}</div></div>`:'<p>Mesaj yok.</p>'}
- else{const nx=nextMatch();body=`<div class="btns col" style="justify-content:flex-start">${[nx?`Rakip başkan (${nx.opp.name})`:'Rakip başkan','Bakan yardımcısı','Mafya bağlantısı','Gazeteci Irena Malek','Hoca Boris Hanek'].map(n=>`<button class="btn" onclick="call('${n.replace(/'/g,'’')}')">☎ ${n}</button>`).join('')}</div>`}
- modal(`<h2>Telefon</h2><div class="tabsm"><button class="btn ${phoneTab==='msg'?'on':''}" onclick="phoneTab='msg';renderPhone()">Telsiz mesajlar</button><button class="btn ${phoneTab==='call'?'on':''}" onclick="phoneTab='call';renderPhone()">Ahizeli telefon</button></div>${body}<div class="btns"><button class="btn" onclick="closeModal();render()">Kapat</button></div>`,true)}
-function answer(ti,ci){const th=S.inbox[ti],c=th.ch[ci];th.msgs.push({w:'m',x:c.t});th.msgs.push({w:'t',x:c.re});th.ch=null;fx(c.fx,c.mem);renderPhone()}
-function call(n){modal(`<h2>${n}</h2><p>Hat çalıyor… Ahizeli görüşme sistemi bir sonraki adımda eklenecek. Şimdilik telsiz mesajlarını kullan.</p><div class="btns"><button class="btn" onclick="openPhone('call')">Geri</button></div>`)}
+let AC,LV={m:'list',i:0,t:0},dialBusy=false;
+function tone(f,d,ty,v){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=ty||'square';o.frequency.value=f;g.gain.value=v||.03;o.connect(g);g.connect(AC.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.stop(AC.currentTime+d)}catch(e){}}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms)),UP=s=>String(s).toLocaleUpperCase('tr');
+function openPhone(t){phoneTab=t||'msg';LV={m:'list',i:0,t:0};phoneUI()}
+function phoneUI(){const tabs=`<div class="ptabs"><button class="${phoneTab==='msg'?'on':''}" onclick="phoneTab='msg';LV={m:'list',i:0,t:0};phoneUI()">TELSİZ MESAJ</button><button class="${phoneTab==='call'?'on':''}" onclick="phoneTab='call';phoneUI()">AHİZELİ TELEFON</button><button onclick="closeModal();render()">KAPAT ✕</button></div>`;
+ modal(tabs+(phoneTab==='msg'?radioHTML():dialHTML()),'bare')}
+function radioHTML(){const n=S.inbox.length;let head,body,foot;
+ if(LV.m==='list'||!S.inbox[LV.t]){head=`<span>GELEN KUTUSU</span><span>${n} MESAJ</span>`;
+  body=n?S.inbox.slice(0,7).map((x,i)=>`<div class="r ${i===LV.i?'s':''}" onclick="LV.i=${i};key('ok')">${x.un?'● ':'  '}${UP(x.from)}</div>`).join(''):'<div class="r">KUTU BOŞ</div>';foot='<span>▲▼ SEÇ</span><span>OK AÇ</span>'}
+ else{const th=S.inbox[LV.t];head=`<span>${UP(th.from)}</span><span>${UP(fmt(th.day).slice(0,6))}</span>`;
+  body=th.msgs.map(m=>`<div class="${m.w==='m'?'me':''}">${m.w==='m'?'':'> '}${UP(m.x)}</div>`).join('')+(th.ch?'<div style="height:6px"></div>'+th.ch.map((c,i)=>`<div class="ch" onclick="key('${i+1}')">${i+1}. ${UP(c.t)}</div>`).join(''):'');
+  foot=`<span>${th.ch?'1-'+th.ch.length+' CEVAP':'—'}</span><span>C GERİ</span>`}
+ const pad=['up','down','ok','c'].map(k=>`<button class="${k==='ok'?'ok':k==='c'?'cc':''}" onclick="key('${k}')">${{up:'▲',down:'▼',ok:'OK',c:'C'}[k]}</button>`).join('');
+ const num=['1','2','3','4','5','6','7','8','9','*','0','#'].map(k=>`<button onclick="key('${k}')">${k}</button>`).join('');
+ return`<div class="radio"><div class="ant"></div><div class="bd"><div class="brand"><span>DRAZ-TEL R82</span><span>● TELSİZ</span></div><div class="lcd"><div class="lcd-h">${head}</div><div class="lcd-b">${body}</div><div class="lcd-f">${foot}</div></div><div class="pad">${pad}</div><div class="num">${num}</div></div></div>`}
+function key(k){tone(900,.04);const n=S.inbox.length;
+ if(k==='up')LV.i=Math.max(0,LV.i-1);else if(k==='down')LV.i=Math.min(Math.min(n,7)-1,LV.i+1);
+ else if(k==='ok'&&LV.m==='list'&&n){LV.t=LV.i;LV.m='read';S.inbox[LV.t].un=false;save();hud()}
+ else if(k==='c'){if(LV.m==='read')LV.m='list';else{closeModal();render();return}}
+ else if(/^[1-3]$/.test(k)&&LV.m==='read'){const th=S.inbox[LV.t];if(th&&th.ch&&th.ch[k-1])return answer(LV.t,k-1)}
+ phoneUI()}
+function answer(ti,ci){const th=S.inbox[ti],c=th.ch[ci];th.msgs.push({w:'m',x:c.t});th.msgs.push({w:'t',x:c.re});th.ch=null;tone(660,.08);fx(c.fx,c.mem);phoneUI()}
+const CONTACTS=()=>{const nx=nextMatch();return[{n:nx?'Rakip başkan ('+nx.opp.name+')':'Rakip başkan',no:'311-52'},{n:'Bakan yardımcısı',no:'221-44'},{n:'Mafya bağlantısı',no:'376-92'},{n:'Gazeteci Irena Malek',no:'178-26'},{n:'Hoca Boris Hanek',no:'412-08'}]};
+function dialHTML(){const holes=[...Array(10)].map((_,i)=>{const a=(-120+i*28)*Math.PI/180;return[110+78*Math.sin(a+Math.PI),110+78*Math.cos(a+Math.PI)]});
+ const nums=[...Array(10)].map((_,i)=>`<text x="${holes[i][0]}" y="${holes[i][1]+6}" text-anchor="middle" font-size="16" font-family="Oswald" font-weight="700" fill="#241a10">${(i+1)%10}</text>`).join('');
+ const mask=holes.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="15" fill="black"/>`).join('');
+ return`<div class="dialwrap"><div class="book"><h3>TELEFON REHBERİ</h3>${CONTACTS().map((c,i)=>`<button onclick="dial(${i})"><span>${c.n}</span><b>${c.no}</b></button>`).join('')}</div>
+ <div class="rot"><svg viewBox="0 0 220 220"><defs><mask id="hm"><rect width="220" height="220" fill="white"/>${mask}</mask><radialGradient id="rg"><stop offset="0" stop-color="#3a342e"/><stop offset="1" stop-color="#14100d"/></radialGradient></defs>
+  <circle cx="110" cy="110" r="106" fill="#0d0b09" stroke="#c9a24b" stroke-width="3"/><circle cx="110" cy="110" r="98" fill="#e9dcc0"/>${nums}
+  <g id="disc" style="transform-origin:110px 110px"><circle cx="110" cy="110" r="96" fill="url(#rg)" mask="url(#hm)" stroke="#6d5427" stroke-width="2"/><circle cx="110" cy="110" r="22" fill="#c9a24b"/><circle cx="110" cy="110" r="14" fill="#8d6d28"/></g>
+  <path d="M170 196 l14 -10 l-4 12 z" fill="#c9a24b"/></svg><div class="dstat" id="dstat">REHBERDEN BİR KİŞİ SEÇ.</div></div></div>`}
+async function dial(i){if(dialBusy)return;dialBusy=true;const c=CONTACTS()[i],ds=c.no.replace(/\D/g,''),st=$('dstat'),alive=()=>$('disc');
+ for(let k=0;k<ds.length;k++){if(!alive())break;const d=+ds[k]||10,a=d*28,disc=$('disc');st.textContent='ÇEVRİLİYOR: '+c.no.slice(0,k+1);
+  disc.style.transition='transform .4s ease-out';disc.style.transform=`rotate(${a}deg)`;tone(420,.06);await sleep(430);
+  if(!alive())break;disc.style.transition=`transform ${a/260}s linear`;disc.style.transform='rotate(0deg)';
+  for(let t=0;t<d;t++)setTimeout(()=>tone(260,.03),t*(a/260*1000/d));await sleep(a/260*1000+140)}
+ if(alive()){st.textContent='HAT ÇALIYOR…';for(let r=0;r<3&&alive();r++){tone(440,.35,'sine',.04);await sleep(450);tone(440,.35,'sine',.04);await sleep(900)}
+  if(alive())st.textContent=UP(c.n)+': GÖRÜŞME SİSTEMİ BİR SONRAKİ ADIMDA EKLENECEK.'}dialBusy=false}
+document.addEventListener('keydown',e=>{if(!$('modal').classList.contains('on')||phoneTab!=='msg'||!$('mbox').querySelector('.radio'))return;
+ const m={ArrowUp:'up',ArrowDown:'down',Enter:'ok',Backspace:'c'}[e.key];if(m){e.preventDefault();key(m)}else if(/^[1-3]$/.test(e.key))key(e.key)});
 /* ---------- ziyaretçi ---------- */
 function openVisitor(){const v=S.visitor;if(!v){modal(`<h2>Kapı</h2><p>Kapıda şu an kimse yok.</p><div class="btns"><button class="btn" onclick="closeModal()">Tamam</button></div>`);return}
  modal(`<h2>${v.who}</h2><p>${v.text}</p><div class="btns col">${v.ch.map((c,i)=>`<button class="btn" onclick="resolveV(${i})">${c.t}</button>`).join('')}</div>`)}
@@ -186,10 +293,10 @@ function render(){hud();const el=$('screen');
  if(tab==='makam'){const nx=nextMatch(),un=S.inbox.filter(x=>x.un).length,tb=table(),pos=tb.findIndex(x=>x.c.id===S.club)+1,matchToday=nx&&S.day===nx.day;
   const ag=[S.played?`Lig sırası: ${pos}.`:'Sezon başlıyor, ilk hedef: iyi başlangıç.',`Kasa: ${money(S.money)} Draz`];if(un)ag.push(`${un} yeni telsiz mesajı`);if(S.visitor)ag.push(`Kapıda bekleyen: ${S.visitor.who}`);
   el.innerHTML=`<div class="makam"><div class="scene"><div class="sc">
-   <button class="hot" style="left:23.3%;top:73.9%;width:28.7%;height:12.4%" onclick="openNews()"><em>Bugünün sayısı</em></button>
+   <button class="hot ${S.newsDay!==S.day?'alert':''}" style="left:23.3%;top:73.9%;width:28.7%;height:12.4%" onclick="openNews()"><em class="${S.newsDay!==S.day?'alert':''}">${S.newsDay!==S.day?'Yeni sayı':'Bugünün sayısı'}</em></button>
    <button class="hot" style="left:65.1%;top:61.6%;width:18.7%;height:21.3%" onclick="openPhone('call')"><em>Telefon</em></button>
-   <button class="hot" style="left:90.6%;top:32.7%;width:6.6%;height:49%" onclick="openPhone('msg')"><em class="${un?'alert':''}">${un?un+' yeni mesaj':'Telsiz'}</em></button>
-   <button class="hot" style="left:78.6%;top:20.7%;width:8.7%;height:49%" onclick="openVisitor()"><em class="${S.visitor?'alert':''}">${S.visitor?'Ziyaretçi bekliyor':'Kapı'}</em></button></div>
+   <button class="hot ${un?'alert':''}" style="left:90.6%;top:32.7%;width:6.6%;height:49%" onclick="openPhone('msg')"><em class="${un?'alert':''}">${un?un+' yeni mesaj':'Telsiz'}</em>${un?'<i class="led" style="left:36%;top:57%"></i>':''}</button>
+   <button class="hot ${S.visitor?'alert':''}" style="left:78.6%;top:20.7%;width:8.7%;height:49%" onclick="openVisitor()"><em class="${S.visitor?'alert':''}">${S.visitor?'Ziyaretçi bekliyor':'Kapı'}</em></button></div>
    <div class="dbgbar"><button onclick="S.money+=500000;save();hud()">+500k</button><button onclick="for(let i=0;i<7;i++)if(!checkEnd())endDay2()">+7 gün</button></div>
    <button class="next ${matchToday?'match':''}" onclick="endDay()">${matchToday?'MAÇ GÜNÜ: MAÇA ÇIK':'GÜNÜ BİTİR'}</button></div>
    <div class="side"><div class="card"><h3>SIRADAKİ MAÇ</h3>${nx?`<div class="vs"><div><img src="logo_${nx.home}.png" alt=""><small>${byId[nx.home].name}</small></div><div>–</div><div><img src="logo_${nx.away}.png" alt=""><small>${byId[nx.away].name}</small></div></div><div class="nmatch"><b>${nx.isHome?'İç saha':'Deplasman'}</b> · ${full(nx.day)}</div>`:'Sezon bitti.'}</div>
@@ -201,8 +308,8 @@ function render(){hud();const el=$('screen');
 function endDay2(){S.day++;save();render()}
 function settings(){modal(`<h2>Ayarlar</h2><p>Kayıt otomatik tutuluyor.</p><div class="btns"><button class="btn" onclick="location.href='index.html'">Kulüp seçimine dön</button><button class="btn" onclick="if(confirm('Kayıt silinsin mi?')){localStorage.removeItem('${KEY}');location.href='index.html'}">Yeni oyun</button><button class="btn pri" onclick="closeModal()">Kapat</button></div>`)}
 /* ---------- modal ---------- */
-function modal(h,wide){$('mbox').innerHTML=h;$('modal').classList.add('on')}
-function closeModal(){$('modal').classList.remove('on');hud()}
+function modal(h,mode){const b=$('mbox');b.className='mbox'+(mode==='bare'?' bare':'');b.innerHTML=h;$('modal').classList.add('on')}
+function closeModal(){$('modal').classList.remove('on');$('mbox').className='mbox';dialBusy=false;hud()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 /* ---------- başlangıç ---------- */
 fetch('drazovya_clubs.json?v='+Date.now()).then(r=>r.json()).then(d=>{clubs=d.clubs;clubs.forEach(c=>byId[c.id]=c);
