@@ -125,13 +125,19 @@ table.t img{width:calc(var(--u)*3);height:calc(var(--u)*3);vertical-align:middle
 .pad button,.num button{height:calc(var(--u)*4.6);background:linear-gradient(#5a574f,#2e2c28);border:1px solid #0d0d0c;border-radius:7px;color:#e1d9c4;font:500 calc(var(--u)*2) 'Share Tech Mono',monospace;box-shadow:0 3px 0 #0b0b0a,inset 0 1px 0 #7d796d}
 .pad button:active,.num button:active{transform:translateY(2px);box-shadow:0 1px 0 #0b0b0a}
 .pad .ok{background:linear-gradient(#4f6b3a,#2c4020)}.pad .cc{background:linear-gradient(#7a2c22,#44160f)}
-.dialwrap{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*3);width:min(1000px,96vw);align-items:center}
+.dialwrap{display:grid;grid-template-columns:1.15fr .85fr;gap:calc(var(--u)*3);width:min(1000px,96vw);align-items:center}
 .book{background:#d9cba9;color:#241a10;padding:calc(var(--u)*2.2);box-shadow:0 20px 50px #000,inset 0 0 40px #8a7345aa;font-family:'Share Tech Mono',monospace;transform:rotate(-1deg)}
 .book h3{margin:0 0 calc(var(--u)*1);font:700 calc(var(--u)*2.4) Oswald,sans-serif;letter-spacing:.14em;border-bottom:2px solid #241a10}
-.book button{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-bottom:1px dotted #241a1088;padding:calc(var(--u)*1.1) 4px;color:#241a10;font:inherit;font-size:calc(var(--u)*1.9);text-align:left}
-.book button:hover{background:#7a1d1620}
-.rot{text-align:center}.rot svg{width:calc(var(--u)*38);max-width:44vw;filter:drop-shadow(0 18px 30px #000)}
-.dstat{margin-top:calc(var(--u)*1.2);min-height:calc(var(--u)*6);background:#a9ba8b;color:#1c2813;border:3px solid #0f110e;font:400 calc(var(--u)*1.9) 'Share Tech Mono',monospace;padding:calc(var(--u)*1) calc(var(--u)*1.4);text-transform:uppercase;box-shadow:inset 0 0 14px #3f4f2a}
+.book .list{max-height:calc(var(--u)*40);overflow:auto;margin-right:-6px;padding-right:6px}
+.book .list button{display:block;width:100%;background:none;border:0;border-bottom:1px dotted #241a1088;padding:calc(var(--u)*.9) 4px;color:#241a10;font:inherit;font-size:calc(var(--u)*1.8);text-align:left}
+.book .list button:hover{background:#7a1d1620}
+.book .nm b{font-weight:700}.book .nm u{text-decoration:none;color:#7a1d16;font-weight:700}.book .nm i{display:block;font-style:normal;font-size:.82em;opacity:.75}
+.book .rb{display:block;height:3px;background:#241a1022;margin-top:3px}.book .rb s{display:block;height:100%;background:#7a1d16}
+.book .cats{display:flex;flex-wrap:wrap;gap:4px;margin:calc(var(--u)*1) 0}
+.book .cats button{background:#241a1014;border:1px solid #241a1066;color:#241a10;font:inherit;font-size:calc(var(--u)*1.4);padding:3px 8px;border-radius:2px}
+.book .cats button.on{background:#241a10;color:#d9cba9}
+.rot{text-align:center}.rot svg{width:calc(var(--u)*40);max-width:44vw;filter:drop-shadow(0 18px 30px #000)}
+.dstat{margin-top:calc(var(--u)*1.2);min-height:calc(var(--u)*14);text-align:left;line-height:1.35;background:#a9ba8b;color:#1c2813;border:3px solid #0f110e;font:400 calc(var(--u)*1.55) 'Share Tech Mono',monospace;padding:calc(var(--u)*1) calc(var(--u)*1.4);text-transform:uppercase;box-shadow:inset 0 0 14px #3f4f2a}
 @media (max-aspect-ratio:1/1){.np-grid,.np-foot{grid-template-columns:1fr}.dialwrap{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.hot.alert,.hot em.alert,.led,#nav .dot{animation:none!important}}
 @media (max-aspect-ratio:1/1){.makam{grid-template-columns:1fr;grid-template-rows:3fr 2fr}.stats{grid-template-columns:repeat(2,1fr)}#hud{grid-template-columns:1fr}}
@@ -168,11 +174,11 @@ const VIS=[
  {who:'Şapkalı yabancı',text:'“Dostlarımız bu sezon size yardımcı olmak istiyor. Karşılığında küçük bir iyilik…”',ch:[{t:'Dinle',fx:{mafya:6,hukumet:-4,para:60000},mem:'Şapkalı adamın teklifini dinledin.'},{t:'Kov',fx:{mafya:-6,hukumet:2},mem:'Şapkalı adamı kapıdan çevirdin.'},{t:'Yönetim kuruluna bırak',fx:{yonetim:-2,mafya:1},mem:'Teklifi yönetim kuruluna havale ettin.'}]},
  {who:'Yönetim kurulu üyesi',text:'“Başkan, mali tablo konusunda üyeler endişeli. Bir açıklama yapmalısınız.”',ch:[{t:'Detaylı rapor ver',fx:{yonetim:5},mem:'Yönetim kuruluna rapor sundun.'},{t:'Kısaca geç',fx:{yonetim:1},mem:'Yönetim kuruluna kısa açıklama yaptın.'},{t:'Tartışmayı kapat',fx:{yonetim:-5},mem:'Yönetim kurulu tartışmasını kestin.'}]}];
 const MSG=[
- {from:'Bakan yardımcısı',text:'Başkan, bakan bey cumartesi maçına gelmek istiyor. Locayı hazırlayın.',ch:[{t:'Hazırlarız.',fx:{hukumet:3},re:'Çok iyi. Kendisine ileteceğim.',mem:'Bakanı maça davet ettin.'},{t:'Bu hafta olmaz.',fx:{hukumet:-4},re:'Anlıyorum… Not aldım.',mem:'Bakanın maç isteğini geri çevirdin.'}]},
- {from:'Gazeteci Irena Malek',text:'Kulübün bilet gelirleri hakkında kaynaklarım var. Bir açıklamanız olur mu?',ch:[{t:'Açıklama yaparım.',fx:{yonetim:2,taraftar:1},re:'Yarınki sayıya yetiştiririm.',mem:'Gazeteciye açıklama verdin.'},{t:'Yorum yok.',fx:{taraftar:-1},re:'O zaman kendi yorumumu yazarım.',mem:'Gazeteciyi kapıdan çevirdin.'}]},
- {from:'Tanımadığım numara',text:'Dostlarımız seni izliyor. Cumartesiden sonra görüşelim.',ch:[{t:'Görüşürüz.',fx:{mafya:4,hukumet:-2},re:'Güzel.',mem:'Meçhul numaraya olumlu döndün.'},{t:'Beni arama.',fx:{mafya:-5},re:'Bunu unutmayacağız.',mem:'Meçhul numarayı reddettin.'}]},
- {from:'Hoca Boris Hanek',text:'Başkan, idmanlarda yorgunluk var. İki gün izin versek?',ch:[{t:'Ver.',fx:{taraftar:1,yonetim:-1},re:'Sağ olun.',mem:'Hocaya izin verdin.'},{t:'Olmaz, maç yaklaşıyor.',fx:{yonetim:1},re:'Emredersiniz.',mem:'Hocanın izin isteğini reddettin.'}]},
- {from:'Rakip başkan',text:'Maçtan önce bir kahve içelim mi? Kulüp lokalinde.',ch:[{t:'Olur.',fx:{yonetim:1},re:'Cuma akşamı o zaman.',mem:'Rakip başkanla kahveye söz verdin.'},{t:'Gerek yok.',fx:{},re:'Peki, sahada görüşürüz.',mem:'Rakip başkanın davetini reddettin.'}]}];
+ {from:'Bakan yardımcısı',cid:'bakan_yrd',text:'Başkan, bakan bey cumartesi maçına gelmek istiyor. Locayı hazırlayın.',ch:[{t:'Hazırlarız.',fx:{hukumet:3},re:'Çok iyi. Kendisine ileteceğim.',mem:'Bakanı maça davet ettin.'},{t:'Bu hafta olmaz.',fx:{hukumet:-4},re:'Anlıyorum… Not aldım.',mem:'Bakanın maç isteğini geri çevirdin.'}]},
+ {from:'Gazeteci Irena Malek',cid:'gazeteci',text:'Kulübün bilet gelirleri hakkında kaynaklarım var. Bir açıklamanız olur mu?',ch:[{t:'Açıklama yaparım.',fx:{yonetim:2,taraftar:1},re:'Yarınki sayıya yetiştiririm.',mem:'Gazeteciye açıklama verdin.'},{t:'Yorum yok.',fx:{taraftar:-1},re:'O zaman kendi yorumumu yazarım.',mem:'Gazeteciyi kapıdan çevirdin.'}]},
+ {from:'Tanımadığım numara',cid:'mafya',text:'Dostlarımız seni izliyor. Cumartesiden sonra görüşelim.',ch:[{t:'Görüşürüz.',fx:{mafya:4,hukumet:-2},re:'Güzel.',mem:'Meçhul numaraya olumlu döndün.'},{t:'Beni arama.',fx:{mafya:-5},re:'Bunu unutmayacağız.',mem:'Meçhul numarayı reddettin.'}]},
+ {from:'Hoca Boris Hanek',cid:'hoca',text:'Başkan, idmanlarda yorgunluk var. İki gün izin versek?',ch:[{t:'Ver.',fx:{taraftar:1,yonetim:-1},re:'Sağ olun.',mem:'Hocaya izin verdin.'},{t:'Olmaz, maç yaklaşıyor.',fx:{yonetim:1},re:'Emredersiniz.',mem:'Hocanın izin isteğini reddettin.'}]},
+ {from:'Rakip başkan',cid:'rakip',text:'Maçtan önce bir kahve içelim mi? Kulüp lokalinde.',ch:[{t:'Olur.',fx:{yonetim:1},re:'Cuma akşamı o zaman.',mem:'Rakip başkanla kahveye söz verdin.'},{t:'Gerek yok.',fx:{},re:'Peki, sahada görüşürüz.',mem:'Rakip başkanın davetini reddettin.'}]}];
 const POOL={
  gundem:[['Merkez Komitesi yeni beş yıllık kalkınma planını açıkladı','Plan, ağır sanayi ve spor tesislerine ayrılan payı artırıyor. Kulüp başkanlarının da kendi bölgelerinde “örnek yatırım” göstermesi bekleniyor.'],
   ['Bakanlık, tribünlerde düzen için yeni yönetmelik hazırlıyor','Taslağa göre pankart ve bayraklar önceden onaya sunulacak. Taraftar grupları tepkili; bazı kulüpler itiraz dilekçesi hazırlıyor.'],
@@ -196,10 +202,11 @@ function table(){const t={};LG.forEach(c=>t[c.id]={c,o:0,g:0,b:0,m:0,av:0,p:0,gf
 const nextMatch=()=>{const r=S.played;if(r>=FX.length)return null;const m=FX[r].find(x=>x.includes(S.club));return{r,home:m[0],away:m[1],opp:byId[m[0]===S.club?m[1]:m[0]],isHome:m[0]===S.club,day:matchDay(r)}};
 /* ---------- durum ---------- */
 function newGame(){const cap=C.caps||{};S={club:C.id,day:0,played:0,results:[],stats:{yonetim:70,taraftar:60,hukumet:Math.min(C.stateTie,cap.government||100),mafya:Math.min(C.mafia,cap.mafia||100)},
- money:Math.round((C.development*45000+C.cityPop*.25)/1000)*1000,inbox:[],visitor:null,memory:[{day:0,text:'Başkanlık görevine başladın.'}],msgSeq:0};
+ money:Math.round((C.development*45000+C.cityPop*.25)/1000)*1000,inbox:[],visitor:null,memory:[{day:0,text:'Başkanlık görevine başladın.'}],msgSeq:0,rel:{}};
  pushMsg(MSG[0]);save()}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-function pushMsg(m){S.inbox.unshift({id:S.msgSeq++,from:m.from,msgs:[{w:'t',x:m.text}],ch:m.ch,un:true,day:S.day})}
+function pushMsg(m){let cid=m.cid,from=m.from;if(cid==='rakip'){const nx=nextMatch();if(nx&&nx.opp.president){cid='pres:'+nx.opp.id;from='Başkan '+nx.opp.president.name}else cid=null}
+ S.inbox.unshift({id:S.msgSeq++,from,cid,msgs:[{w:'t',x:m.text}],ch:m.ch,un:true,day:S.day})}
 function fx(f,mem){if(!f)f={};const cap=C.caps||{};
  for(const k of['yonetim','taraftar','hukumet','mafya']){if(f[k]){let v=S.stats[k]+f[k];if(k==='hukumet'&&cap.government)v=Math.min(v,cap.government);if(k==='mafya'&&cap.mafia)v=Math.min(v,cap.mafia);S.stats[k]=Math.max(0,Math.min(100,v))}}
  if(f.para)S.money+=f.para;if(mem)S.memory.push({day:S.day,text:mem});save();hud();checkEnd()}
@@ -214,8 +221,8 @@ function paper(){const R=rng(hash('g'+S.day+S.club)),nm=C.name,nx=nextMatch(),fi
  else{h=g[0];body=g[1];sub=nx?fill(pick(POOL.pre,R)):''}
  const tb=table(),lead=tb[0],kur=(3.1+((hash('k'+Math.floor(S.day/3))%60)/100)).toFixed(2).replace('.',','),ekmek=(2.4+((hash('e'+Math.floor(S.day/5))%12)/10)).toFixed(1).replace('.',',');
  let spor;if(S.played){const rd=S.results[S.played-1].slice(0,6);spor={t:'SON HAFTANIN SONUÇLARI',l:rd.map(m=>[byId[m[0]].name+' – '+byId[m[1]].name,m[2]+'-'+m[3]])}}
- else{const rd=FX[0].slice(0,6);spor={t:'İLK HAFTA FİKSTÜRÜ',l:rd.map(m=>[byId[m[0]].name+' – '+byId[m[1]].name,'—'])}}
- spor.lead=S.played?`Lider: ${lead.c.name} (${lead.p} puan).`:'Sezon başlıyor.';
+ else{const fav=LG.slice().sort((p,q)=>strength(q)-strength(p)).slice(0,6);spor={t:'SEZON ÖNÜ: FAVORİLER',l:fav.map((c,i)=>[(i+1)+'. '+c.name,i<2?'Şampiyonluk adayı':i<4?'Üst sıra iddiası':'Sürpriz yapabilir'])}}
+ spor.lead=S.played?`Lider: ${lead.c.name} (${lead.p} puan).`:'İlk hafta maçları cumartesi oynanacak.';
  return{no:4200+S.day,date:full(S.day),h,sub,body,spor,eko:pickN(POOL.eko,2,R),kur,ekmek,sinir:pickN(POOL.sinir,3,R),mag:pickN(POOL.mag,2,R),ilan:pick(POOL.ilan,R),hava:pick(POOL.hava,R)}}
 function openNews(){S.newsDay=S.day;save();const p=paper();
  modal(`<div class="np"><button class="np-x" onclick="closeModal();render()" aria-label="Kapat">✕</button>
@@ -247,23 +254,54 @@ function key(k){tone(900,.04);const n=S.inbox.length;
  else if(k==='c'){if(LV.m==='read')LV.m='list';else{closeModal();render();return}}
  else if(/^[1-3]$/.test(k)&&LV.m==='read'){const th=S.inbox[LV.t];if(th&&th.ch&&th.ch[k-1])return answer(LV.t,k-1)}
  phoneUI()}
-function answer(ti,ci){const th=S.inbox[ti],c=th.ch[ci];th.msgs.push({w:'m',x:c.t});th.msgs.push({w:'t',x:c.re});th.ch=null;tone(660,.08);fx(c.fx,c.mem);phoneUI()}
-const CONTACTS=()=>{const nx=nextMatch();return[{n:nx?'Rakip başkan ('+nx.opp.name+')':'Rakip başkan',no:'311-52'},{n:'Bakan yardımcısı',no:'221-44'},{n:'Mafya bağlantısı',no:'376-92'},{n:'Gazeteci Irena Malek',no:'178-26'},{n:'Hoca Boris Hanek',no:'412-08'}]};
-function dialHTML(){const holes=[...Array(10)].map((_,i)=>{const a=(-120+i*28)*Math.PI/180;return[110+78*Math.sin(a+Math.PI),110+78*Math.cos(a+Math.PI)]});
- const nums=[...Array(10)].map((_,i)=>`<text x="${holes[i][0]}" y="${holes[i][1]+6}" text-anchor="middle" font-size="16" font-family="Oswald" font-weight="700" fill="#241a10">${(i+1)%10}</text>`).join('');
- const mask=holes.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="15" fill="black"/>`).join('');
- return`<div class="dialwrap"><div class="book"><h3>TELEFON REHBERİ</h3>${CONTACTS().map((c,i)=>`<button onclick="dial(${i})"><span>${c.n}</span><b>${c.no}</b></button>`).join('')}</div>
- <div class="rot"><svg viewBox="0 0 220 220"><defs><mask id="hm"><rect width="220" height="220" fill="white"/>${mask}</mask><radialGradient id="rg"><stop offset="0" stop-color="#3a342e"/><stop offset="1" stop-color="#14100d"/></radialGradient></defs>
-  <circle cx="110" cy="110" r="106" fill="#0d0b09" stroke="#c9a24b" stroke-width="3"/><circle cx="110" cy="110" r="98" fill="#e9dcc0"/>${nums}
-  <g id="disc" style="transform-origin:110px 110px"><circle cx="110" cy="110" r="96" fill="url(#rg)" mask="url(#hm)" stroke="#6d5427" stroke-width="2"/><circle cx="110" cy="110" r="22" fill="#c9a24b"/><circle cx="110" cy="110" r="14" fill="#8d6d28"/></g>
-  <path d="M170 196 l14 -10 l-4 12 z" fill="#c9a24b"/></svg><div class="dstat" id="dstat">REHBERDEN BİR KİŞİ SEÇ.</div></div></div>`}
-async function dial(i){if(dialBusy)return;dialBusy=true;const c=CONTACTS()[i],ds=c.no.replace(/\D/g,''),st=$('dstat'),alive=()=>$('disc');
+function answer(ti,ci){const th=S.inbox[ti],c=th.ch[ci];th.msgs.push({w:'m',x:c.t});th.msgs.push({w:'t',x:c.re});const sm=['yonetim','taraftar','hukumet','mafya'].reduce((a,k)=>a+((c.fx||{})[k]||0),0);relAdd(th.cid,Math.round(sm*1.2));th.ch=null;tone(660,.08);fx(c.fx,c.mem);phoneUI()}
+let phoneCat='Önemli';
+const FIXED=[
+ {id:'bakan_yrd',n:'Bakan yardımcısı',cat:'Siyaset',who:'Orlan Veshko',no:'221-44',rel:()=>S.stats.hukumet,ask:['Cumartesi maçı için locayı hazırlamanı istiyor.','Stat projesi için bağış bekliyor.','Taraftar gruplarının sessiz kalmasını istiyor.']},
+ {id:'bakan',n:'Spor Bakanı',cat:'Siyaset',who:'Aleksandr Dravin',no:'195-38',rel:()=>Math.max(0,S.stats.hukumet-10),ask:['Federasyon seçimi öncesi desteğini soruyor.','Kulübünün “örnek kulüp” olmasını istiyor.']},
+ {id:'parti',n:'Parti il sekreteri',cat:'Siyaset',who:'Mira Kolvak',no:'178-01',def:50,ask:['Kulüp lokalinde parti toplantısı yapmak istiyor.','Maç öncesi kısa bir konuşma hakkı istiyor.']},
+ {id:'fed',n:'Federasyon başkanı',cat:'Federasyon',who:'Teodor Hrastek',no:'200-10',def:50,ask:['Kulüplerden mali rapor bekliyor.','Yeni kupa formatı için görüş istiyor.']},
+ {id:'hakemk',n:'Hakem komitesi',cat:'Federasyon',who:'Anton Beral',no:'200-55',def:40,ask:['Hakem atamaları konusunda şikâyetleri dinliyor.']},
+ {id:'hoca',n:'Hoca',cat:'Kulüp',who:'Boris Hanek',no:'412-08',def:60,ask:['İdman izni istiyor.','Orta saha için yeni bir isim istiyor.','Sakatlık raporlarıyla ilgili konuşmak istiyor.']},
+ {id:'mali',n:'Mali müdür',cat:'Kulüp',who:'Sonja Pravec',no:'412-30',def:65,ask:['Ay sonu ödemeler için kasa durumunu soruyor.','Yeni sponsor teklifleri hakkında konuşmak istiyor.']},
+ {id:'gazeteci',n:'Gazeteci',cat:'Basın',who:'Irena Malek',no:'178-26',def:50,ask:['Bilet gelirleri hakkında açıklama bekliyor.','Başkanla röportaj istiyor.']},
+ {id:'radyo',n:'Radyo spor sunucusu',cat:'Basın',who:'Pavel Dorn',no:'178-40',def:55,ask:['Canlı yayına çıkmanı istiyor.','Maç öncesi kısa bir demeç istiyor.']},
+ {id:'mafya',n:'Mafya bağlantısı',cat:'Yeraltı',who:'Kara Dimitri',no:'376-92',rel:()=>S.stats.mafya,ask:['“Küçük bir iyilik” istiyor.','Eski bir borcu hatırlatıyor.']},
+ {id:'kurye',n:'Güvenilir kurye',cat:'Yeraltı',who:'“Güvercin” Emil',no:'376-17',def:45,ask:['Zarf taşımak için hazır, fiyatını söyleyecek.']},
+ {id:'eskihakem',n:'Eski hakem',cat:'Yeraltı',who:'Lazar Brenk',no:'376-60',def:35,ask:['Eski dostlarının hâlâ “yardımcı olabileceğini” söylüyor.']}];
+const PASK=['Dostluk maçı önermek istiyor.','Genç bir oyuncu için ödünç görüşmesi yapmak istiyor.','Derbi öncesi tribün güvenliği konusunda seninle konuşmak istiyor.','Federasyonda ortak bir oy istiyor.','Hakem atamalarından şikâyetçi, destek arıyor.','Kısa bir kahve görüşmesi istiyor.'];
+const phoneNo=c=>`${300+hash(c.id)%600}-${10+hash(c.id+'x')%89}`;
+function allContacts(){const pres=clubs.filter(c=>c.id!==S.club&&c.president).map(c=>({id:'pres:'+c.id,n:'Başkan, '+c.name,who:c.president.name,cat:'Başkanlar',no:phoneNo(c),club:c}));return FIXED.concat(pres)}
+function relOf(id){const f=FIXED.find(x=>x.id===id);if(f&&f.rel)return Math.round(Math.max(0,Math.min(100,f.rel())));S.rel=S.rel||{};
+ if(S.rel[id]==null){if(f)S.rel[id]=f.def;else{const c=byId[id.slice(5)],R=rng(hash('rel'+id));let v=38+Math.floor(R()*20);if(c&&(C.rivals||[]).some(r=>r.id===c.id))v-=15;if(c&&c.oppositionCity===C.oppositionCity)v+=6;S.rel[id]=v}}return S.rel[id]}
+function relAdd(id,d){if(!id||FIXED.some(x=>x.id===id&&x.rel))return;S.rel=S.rel||{};S.rel[id]=Math.max(0,Math.min(100,relOf(id)+d))}
+const TIER=v=>v>=65?'Sıcak':v>=35?'Mesafeli':'Soğuk';
+function askOf(c){const R=rng(hash('ask'+c.id+Math.floor(S.day/7)));if(R()>.45)return null;return c.ask?pick(c.ask,R):c.club?pick(PASK,R):null}
+function phoneSVG(){const cx=160,cy=196,R=40,hs=[...Array(10)].map((_,i)=>{const a=(-120+i*28)*Math.PI/180;return[cx+R*Math.sin(a+Math.PI),cy+R*Math.cos(a+Math.PI)]});
+ const nums=hs.map((p,i)=>`<text x="${p[0]}" y="${p[1]+5}" text-anchor="middle" font-size="14" font-weight="700" font-family="Oswald" fill="#241a10">${(i+1)%10}</text>`).join('');
+ const mask=hs.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="black"/>`).join('');
+ return`<svg viewBox="0 0 320 290"><defs><mask id="hm"><rect width="320" height="290" fill="white"/>${mask}</mask><linearGradient id="bk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a231e"/><stop offset="1" stop-color="#0e0b09"/></linearGradient></defs>
+ <ellipse cx="160" cy="272" rx="136" ry="12" fill="#000" opacity=".55"/>
+ <path d="M26 252 Q26 160 78 132 L242 132 Q294 160 294 252 Q294 268 274 268 L46 268 Q26 268 26 252 Z" fill="url(#bk)" stroke="#3a312a" stroke-width="3"/>
+ <rect x="74" y="112" width="26" height="26" rx="5" fill="#15110e" stroke="#3a312a"/><rect x="220" y="112" width="26" height="26" rx="5" fill="#15110e" stroke="#3a312a"/>
+ <rect x="34" y="70" width="252" height="42" rx="21" fill="url(#bk)" stroke="#3a312a" stroke-width="3"/><ellipse cx="58" cy="91" rx="26" ry="24" fill="#0e0b09" stroke="#3a312a" stroke-width="3"/><ellipse cx="262" cy="91" rx="26" ry="24" fill="#0e0b09" stroke="#3a312a" stroke-width="3"/>
+ <path d="M30 100 C4 150 14 210 34 246" fill="none" stroke="#1a1411" stroke-width="6" stroke-dasharray="3 3"/>
+ <circle cx="${cx}" cy="${cy}" r="66" fill="#0d0b09" stroke="#c9a24b" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="61" fill="#e9dcc0"/>${nums}
+ <g id="disc" style="transform-origin:${cx}px ${cy}px"><circle cx="${cx}" cy="${cy}" r="60" fill="#241d18" mask="url(#hm)" stroke="#6d5427" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="14" fill="#c9a24b"/><circle cx="${cx}" cy="${cy}" r="8" fill="#8d6d28"/></g>
+ <path d="M${cx+50} ${cy+52} l16 -6 l-4 14 z" fill="#c9a24b"/></svg>`}
+function dialHTML(){const cats=['Önemli','Siyaset','Federasyon','Kulüp','Basın','Yeraltı','Başkanlar'],nx=nextMatch(),all=allContacts();let list;
+ if(phoneCat==='Önemli'){list=[];if(nx)list.push(all.find(x=>x.id==='pres:'+nx.opp.id));['bakan_yrd','hoca','mafya','gazeteci'].forEach(i=>list.push(all.find(x=>x.id===i)))}else list=all.filter(x=>x.cat===phoneCat);
+ const rows=list.filter(Boolean).map(c=>{const v=relOf(c.id);return`<button onclick="dial('${c.id}')"><span class="nm"><b>${c.who}</b> <u>(%${v})</u><i>${c.n}${askOf(c)?' · ❗ isteği var':''}</i></span><span class="rb"><s style="width:${v}%"></s></span></button>`}).join('');
+ return`<div class="dialwrap"><div class="book"><h3>TELEFON REHBERİ</h3><div class="cats">${cats.map(k=>`<button class="${k===phoneCat?'on':''}" onclick="phoneCat='${k}';phoneUI()">${k}</button>`).join('')}</div><div class="list">${rows||'<p>Kayıt yok.</p>'}</div></div>
+ <div class="rot">${phoneSVG()}<div class="dstat" id="dstat">REHBERDEN BİR KİŞİ SEÇ.</div></div></div>`}
+async function dial(id){if(dialBusy)return;dialBusy=true;const c=allContacts().find(x=>x.id===id),ds=c.no.replace(/\D/g,''),st=$('dstat'),alive=()=>$('disc');
  for(let k=0;k<ds.length;k++){if(!alive())break;const d=+ds[k]||10,a=d*28,disc=$('disc');st.textContent='ÇEVRİLİYOR: '+c.no.slice(0,k+1);
-  disc.style.transition='transform .4s ease-out';disc.style.transform=`rotate(${a}deg)`;tone(420,.06);await sleep(430);
-  if(!alive())break;disc.style.transition=`transform ${a/260}s linear`;disc.style.transform='rotate(0deg)';
-  for(let t=0;t<d;t++)setTimeout(()=>tone(260,.03),t*(a/260*1000/d));await sleep(a/260*1000+140)}
- if(alive()){st.textContent='HAT ÇALIYOR…';for(let r=0;r<3&&alive();r++){tone(440,.35,'sine',.04);await sleep(450);tone(440,.35,'sine',.04);await sleep(900)}
-  if(alive())st.textContent=UP(c.n)+': GÖRÜŞME SİSTEMİ BİR SONRAKİ ADIMDA EKLENECEK.'}dialBusy=false}
+  disc.style.transition='transform .26s ease-out';disc.style.transform=`rotate(${a}deg)`;tone(420,.06);await sleep(290);
+  if(!alive())break;disc.style.transition=`transform ${a/420}s linear`;disc.style.transform='rotate(0deg)';
+  for(let t=0;t<d;t++)setTimeout(()=>tone(260,.03),t*(a/420*1000/d));await sleep(a/420*1000+140)}
+ if(alive()){st.textContent='HAT ÇALIYOR…';for(let r=0;r<1&&alive();r++){tone(440,.35,'sine',.04);await sleep(450);tone(440,.35,'sine',.04);await sleep(800)}
+  if(alive()){const v=relOf(c.id),ask=askOf(c),p=c.club&&c.club.president;
+   st.innerHTML=`<b>${c.who}</b> · ${c.n}<br>İLİŞKİ: %${v} (${TIER(v)})${p?`<br>KARAKTER: ${p.type} — ${p.trait}`:''}<br>${ask?'İSTEK: '+ask:'ŞU AN BİR İSTEĞİ YOK.'}<br>GÖRÜŞME SİSTEMİ SONRAKİ ADIMDA EKLENECEK.`}}dialBusy=false}
 document.addEventListener('keydown',e=>{if(!$('modal').classList.contains('on')||phoneTab!=='msg'||!$('mbox').querySelector('.radio'))return;
  const m={ArrowUp:'up',ArrowDown:'down',Enter:'ok',Backspace:'c'}[e.key];if(m){e.preventDefault();key(m)}else if(/^[1-3]$/.test(e.key))key(e.key)});
 /* ---------- ziyaretçi ---------- */
