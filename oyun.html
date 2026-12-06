@@ -34,8 +34,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 #nav button .dot{position:absolute;top:30%;right:12%;width:calc(var(--u)*1.2);height:calc(var(--u)*1.2);border-radius:50%;background:#e8b84a}
 .makam{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,1fr);gap:calc(var(--u)*1.2);min-height:0}
 .scene{container-type:size;position:relative;overflow:hidden;border:1px solid #6d5427;border-radius:3px;box-shadow:inset 0 0 0 3px #120c0a,0 6px 16px #0008;min-height:0}
-.scene::before{content:'';position:absolute;inset:-6%;background:url(makam_sahne.jpg) center/cover;filter:blur(16px) brightness(.5)}
-.sc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100cqw,177.78cqh);aspect-ratio:16/9;background:url(makam_sahne.jpg) center/cover;box-shadow:0 0 30px #000}
+.scene::before{content:'';position:absolute;inset:-6%;background:var(--scene,url(makam_sahne.jpg)) center/cover;filter:blur(16px) brightness(.5)}
+.sc{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(100cqw,177.78cqh);aspect-ratio:16/9;background:var(--scene,url(makam_sahne.jpg)) center/cover;box-shadow:0 0 30px #000}
 .hot{position:absolute;background:none;border:0;padding:0;border-radius:6px;transition:box-shadow .2s,background .2s}
 .hot:hover,.hot:focus-visible{background:#c9a24b1f;box-shadow:0 0 0 2px #c9a24bcc,0 0 22px #c9a24b88;outline:0}
 .hot em{position:absolute;left:50%;bottom:calc(100% + 4px);transform:translateX(-50%);white-space:nowrap;font:500 calc(var(--u)*1.7) Oswald,sans-serif;letter-spacing:.08em;background:#0b0706e6;border:1px solid var(--brass);color:var(--paper);padding:2px 10px;border-radius:2px;font-style:normal;opacity:.9;pointer-events:none}
@@ -140,6 +140,27 @@ table.t img{width:calc(var(--u)*3);height:calc(var(--u)*3);vertical-align:middle
 .dstat{margin-top:calc(var(--u)*1.2);min-height:calc(var(--u)*14);text-align:left;line-height:1.35;background:#a9ba8b;color:#1c2813;border:3px solid #0f110e;font:400 calc(var(--u)*1.55) 'Share Tech Mono',monospace;padding:calc(var(--u)*1) calc(var(--u)*1.4);text-transform:uppercase;box-shadow:inset 0 0 14px #3f4f2a}
 @media (max-aspect-ratio:1/1){.np-grid,.np-foot{grid-template-columns:1fr}.dialwrap{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.hot.alert,.hot em.alert,.led,#nav .dot{animation:none!important}}
+
+.pclose{display:flex;justify-content:flex-end;margin-bottom:calc(var(--u)*1.2)}
+.pclose button{background:linear-gradient(#4b4944,#2a2825);color:#cfc7b2;border:1px solid #0d0d0c;border-radius:4px;padding:calc(var(--u)*1.1) calc(var(--u)*2.4);font:500 calc(var(--u)*1.8) 'Share Tech Mono',monospace;letter-spacing:.08em;box-shadow:0 3px 0 #0b0b0a}
+.call{display:grid;grid-template-columns:30% 1fr;gap:calc(var(--u)*2.4);width:min(1100px,96vw);min-height:calc(var(--u)*46);padding:calc(var(--u)*2.6);border:1px solid #6d5427;box-shadow:0 0 0 4px #120c0a,0 30px 80px #000;background:linear-gradient(#0b0807e8,#0b0807d0),var(--img,none) center/cover,#15100c;color:var(--paper)}
+.call.g-yeralti{background:linear-gradient(#050303ee,#0a0504d8),var(--img,none) center/cover,#0e0807}
+.call .who{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
+.call .ph{flex:none;aspect-ratio:1;width:calc(var(--u)*17);height:calc(var(--u)*17);border-radius:50%;border:3px solid var(--brass);background:radial-gradient(circle at 35% 30%,#4a3d2e,#15100c);display:grid;place-items:center;box-shadow:0 10px 30px #000}
+.call .ph span{font:700 calc(var(--u)*6) Oswald,sans-serif;color:var(--brass);letter-spacing:.06em}
+.call .who b{font:700 calc(var(--u)*2.6) Oswald,sans-serif;letter-spacing:.04em}.call .who small{color:var(--ash)}.call .who .ty{color:var(--brass);font-style:italic}
+.call .rb2{font:500 calc(var(--u)*1.5) 'Share Tech Mono',monospace;border:1px solid #6d5427;padding:3px 10px;letter-spacing:.08em}
+.call .talk{display:flex;flex-direction:column;justify-content:space-between;gap:calc(var(--u)*2)}
+.call .spk{background:#0b0807c9;border-left:4px solid var(--accent-l);padding:calc(var(--u)*2) calc(var(--u)*2.4);min-height:calc(var(--u)*20)}
+.call .spk small{display:block;font:500 calc(var(--u)*1.4) Oswald,sans-serif;letter-spacing:.2em;color:var(--brass);margin-bottom:6px}
+.call .spk p{margin:0;font-size:calc(var(--u)*2.5);line-height:1.45}.call .spk p.note{margin-top:calc(var(--u)*1.4);font-size:calc(var(--u)*1.7);color:var(--ash);font-style:italic}
+.np-mt{width:100%;border-collapse:collapse;font:500 calc(var(--u)*1.55) 'Share Tech Mono',monospace}.np-mt td{padding:2px 0;border-bottom:1px dotted #241a1066}.np-mt td:nth-child(2){text-align:right}.np-mt td:nth-child(3){text-align:right;padding-left:8px;color:#7a1d16}
+.np-warn{background:#7a1d1618;border-top:2px solid #7a1d16;padding:calc(var(--u)*1)}
+.np-foot h4{margin:0 0 3px;font:700 calc(var(--u)*1.9)/1.2 Oswald,sans-serif}.np-foot p{margin:0 0 6px;text-align:left}
+.np-box p{margin:0 0 calc(var(--u)*1.1);font-size:calc(var(--u)*1.6);line-height:1.4}
+.np-tiny{text-align:center;font:italic calc(var(--u)*1.35) 'PT Serif',serif;margin-top:calc(var(--u)*1.2);border-top:1px dotted #241a1088;padding-top:6px;opacity:.8}
+.np-foot{grid-template-columns:1.5fr 1.3fr 1fr}
+@media (max-aspect-ratio:1/1){.call{grid-template-columns:1fr}}
 @media (max-aspect-ratio:1/1){.makam{grid-template-columns:1fr;grid-template-rows:3fr 2fr}.stats{grid-template-columns:repeat(2,1fr)}#hud{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -166,31 +187,15 @@ const money=n=>Math.round(n).toLocaleString('tr-TR');
 const KEY='baskan_save_v1';
 let clubs=[],byId={},C,S,FX,LG,tab='makam',phoneTab='msg',thread=0;
 const TABS=[['makam','Makam'],['kadro','Kadro'],['maliye','Maliye'],['iliski','İlişkiler'],['derin','Derin Futbol'],['lig','Lig'],['iddaa','İddaa']];
-/* ---------- içerik ---------- */
-const VIS=[
- {who:'Bakanlık yetkilisi',text:'“Yeni stat projesi için desteğinizi bekliyoruz. Tribünde bakanlık locası ayırırsanız memnun oluruz.”',ch:[{t:'Locayı ver',fx:{hukumet:6,taraftar:-3},mem:'Bakanlığa loca ayırdın.'},{t:'Nazikçe reddet',fx:{hukumet:-4,taraftar:2},mem:'Bakanlığın loca isteğini reddettin.'},{t:'Zaman iste',fx:{hukumet:-1},mem:'Bakanlığa cevabı erteledin.'}]},
- {who:'Taraftar grubu temsilcisi',text:'“Deplasman otobüsleri için yardım istiyoruz. Yoksa tribün sessiz kalır, başkan.”',ch:[{t:'Otobüsleri öde (−50.000)',fx:{taraftar:5,para:-50000},mem:'Taraftar grubuna otobüs parası verdin.'},{t:'Yarısını öde (−25.000)',fx:{taraftar:2,para:-25000},mem:'Taraftara yarım destek verdin.'},{t:'Reddet',fx:{taraftar:-5},mem:'Taraftar grubunun isteğini reddettin.'}]},
- {who:'Fabrika müdürü',text:'“İşçilerimize toplu bilet alırsak forma sponsorluğunda indirim bekleriz.”',ch:[{t:'Anlaş (+40.000)',fx:{para:40000,hukumet:2},mem:'Fabrika ile toplu bilet anlaşması yaptın.'},{t:'Fiyatı pazarlık et',fx:{para:20000},mem:'Fabrika müdürüyle pazarlık yaptın.'},{t:'Geri çevir',fx:{yonetim:-2},mem:'Fabrika müdürünü geri çevirdin.'}]},
- {who:'Şapkalı yabancı',text:'“Dostlarımız bu sezon size yardımcı olmak istiyor. Karşılığında küçük bir iyilik…”',ch:[{t:'Dinle',fx:{mafya:6,hukumet:-4,para:60000},mem:'Şapkalı adamın teklifini dinledin.'},{t:'Kov',fx:{mafya:-6,hukumet:2},mem:'Şapkalı adamı kapıdan çevirdin.'},{t:'Yönetim kuruluna bırak',fx:{yonetim:-2,mafya:1},mem:'Teklifi yönetim kuruluna havale ettin.'}]},
- {who:'Yönetim kurulu üyesi',text:'“Başkan, mali tablo konusunda üyeler endişeli. Bir açıklama yapmalısınız.”',ch:[{t:'Detaylı rapor ver',fx:{yonetim:5},mem:'Yönetim kuruluna rapor sundun.'},{t:'Kısaca geç',fx:{yonetim:1},mem:'Yönetim kuruluna kısa açıklama yaptın.'},{t:'Tartışmayı kapat',fx:{yonetim:-5},mem:'Yönetim kurulu tartışmasını kestin.'}]}];
-const MSG=[
- {from:'Bakan yardımcısı',cid:'bakan_yrd',text:'Başkan, bakan bey cumartesi maçına gelmek istiyor. Locayı hazırlayın.',ch:[{t:'Hazırlarız.',fx:{hukumet:3},re:'Çok iyi. Kendisine ileteceğim.',mem:'Bakanı maça davet ettin.'},{t:'Bu hafta olmaz.',fx:{hukumet:-4},re:'Anlıyorum… Not aldım.',mem:'Bakanın maç isteğini geri çevirdin.'}]},
- {from:'Gazeteci Irena Malek',cid:'gazeteci',text:'Kulübün bilet gelirleri hakkında kaynaklarım var. Bir açıklamanız olur mu?',ch:[{t:'Açıklama yaparım.',fx:{yonetim:2,taraftar:1},re:'Yarınki sayıya yetiştiririm.',mem:'Gazeteciye açıklama verdin.'},{t:'Yorum yok.',fx:{taraftar:-1},re:'O zaman kendi yorumumu yazarım.',mem:'Gazeteciyi kapıdan çevirdin.'}]},
- {from:'Tanımadığım numara',cid:'mafya',text:'Dostlarımız seni izliyor. Cumartesiden sonra görüşelim.',ch:[{t:'Görüşürüz.',fx:{mafya:4,hukumet:-2},re:'Güzel.',mem:'Meçhul numaraya olumlu döndün.'},{t:'Beni arama.',fx:{mafya:-5},re:'Bunu unutmayacağız.',mem:'Meçhul numarayı reddettin.'}]},
- {from:'Hoca Boris Hanek',cid:'hoca',text:'Başkan, idmanlarda yorgunluk var. İki gün izin versek?',ch:[{t:'Ver.',fx:{taraftar:1,yonetim:-1},re:'Sağ olun.',mem:'Hocaya izin verdin.'},{t:'Olmaz, maç yaklaşıyor.',fx:{yonetim:1},re:'Emredersiniz.',mem:'Hocanın izin isteğini reddettin.'}]},
- {from:'Rakip başkan',cid:'rakip',text:'Maçtan önce bir kahve içelim mi? Kulüp lokalinde.',ch:[{t:'Olur.',fx:{yonetim:1},re:'Cuma akşamı o zaman.',mem:'Rakip başkanla kahveye söz verdin.'},{t:'Gerek yok.',fx:{},re:'Peki, sahada görüşürüz.',mem:'Rakip başkanın davetini reddettin.'}]}];
-const POOL={
- gundem:[['Merkez Komitesi yeni beş yıllık kalkınma planını açıkladı','Plan, ağır sanayi ve spor tesislerine ayrılan payı artırıyor. Kulüp başkanlarının da kendi bölgelerinde “örnek yatırım” göstermesi bekleniyor.'],
-  ['Bakanlık, tribünlerde düzen için yeni yönetmelik hazırlıyor','Taslağa göre pankart ve bayraklar önceden onaya sunulacak. Taraftar grupları tepkili; bazı kulüpler itiraz dilekçesi hazırlıyor.'],
-  ['Federasyon hakem atamalarında yeni sisteme geçiyor','Atamalar artık merkezden kura ile yapılacak. Kulüp yöneticileri uygulamanın şeffaflık getireceğini mi, yoksa yeni kapılar mı açacağını tartışıyor.'],
-  ['Kulüplere “mali disiplin” denetimi başlıyor','Maliye müfettişleri bu hafta başkent kulüplerinden başlayarak defterleri inceleyecek. Borç faizi ve sponsor gelirleri özellikle mercek altında.'],
-  ['“Futbol halkın birliğidir” kampanyası sürüyor','Fabrikalarda ve kooperatiflerde toplu maç bileti dağıtımı yapılıyor. Kampanyanın maliyetini kulüplerin üstlenmesi isteniyor.']],
- eko:['Draz karşısında Velkar değer kaybetti, ithal kahve pahalandı.','Fabrikalarda vardiya düzenlemesi: çalışma süresi sabit kaldı.','Kooperatif mağazalarında ekmek kuyrukları kısaldı, et pahalandı.','Kamu bankası spor kulüplerine düşük faizli kredi sundu.','Liman işçileri yüzde dört zam talep etti.','Kış öncesi kömür stokları için seferberlik ilan edildi.','Kıta ticaret anlaşması: Ardevra’dan makine ithalatı artıyor.','Velkarya ile ticaret kotası bir kez daha düşürüldü.','Maden ocaklarında üretim hedefi yüzde iki aşıldı.','Dış borç taksiti bu ay da zamanında ödendi.'],
- sinir:['Velkarya sınırında devriye çatışması iddiası: iki taraf da suçu üstlendi.','Savunma Bakanlığı: Sınır birlikleri tatbikatı yarın başlıyor.','Velkarya Dışişleri, Drazovya büyükelçisini bakanlığa çağırdı.','Sarmovia sınırında yabancı keşif uçağı görüldü, hava savunma alarma geçti.','Ortak sınır istasyonunda iki casus yakalandı.','Dacrenya ile gümrük anlaşması imzalandı; Velkarya itiraz etti.','Kıta hükümetleri gerginliği azaltmak için gizli toplantıda buluştu.','Sınır köylerinde askerî yasak bölge genişletildi.','Velkarya ile futbolcu transferi yasağı sürüyor; federasyon uyardı.','Radyoda sınır ötesi yayınlara karıştırıcı devreye girdi.'],
- mag:['Ünlü kaleci kulüp lokalinde görüldü: “Antrenmanlar zor.”','Eski kaptan anılarını anlattı: “Bizim zamanımızda tribün susmazdı.”','Başkentte yeni sinema açıldı, ilk gösterim futbol belgeseli.','Radyoda spor programı sunucusu değişti.','Kadınlar Birliği futbol kupası düzenliyor.','Lokallerde dedikodu: bir başkan “kararını verdi”.'],
- ilan:['Kooperatif mağazasında yeni sezon atkıları satışta.','Başkent Gençlik Sineması bu hafta: “Son Penaltı”.','Kayıp: kahverengi deri evrak çantası. Bulana ödül.','Maç günü tren seferleri yarım saat erken kalkacak.'],
- hava:['Parçalı bulutlu, 14°. Akşam yağmur.','Sisli, 11°. Stat çevresinde yoğun trafik.','Açık, 17°. Rüzgâr hafif.','Yağmurlu, 9°. Sahalar ağır.'],
- pre:['{club}, cumartesi günü {opp} ile karşılaşıyor; idmanlar kapalı gişe.','Taraftar grupları {opp} maçı için hazırlık yapıyor.','{opp} cephesinde sakatlık endişesi; {club} fırsat kolluyor.']};
+/* ---------- içerik: icerik.js (CNT) ---------- */
+let EMPTY_OK=false;
+const wk=()=>Math.floor(S.day/7);
+const setFlag=t=>{if(t&&S.flags[t]==null){S.flags[t]=S.day;const sh=(CNT.SHOCK||{})[t];if(sh){S.shock=S.shock||[];S.shock.push(Object.assign({day:S.day},sh))}}};
+function take(pid,pool,n,R){const items=pool.map((x,i)=>typeof x==='string'?{id:pid+i,h:x}:Object.assign({id:pid+i},x));
+ const bag=items.filter(x=>S.seen[x.id]==null),out=[];
+ while(out.length<n&&bag.length)out.push(bag.splice(Math.floor(R()*bag.length),1)[0]);
+ if(out.length<n){const old=items.filter(x=>S.seen[x.id]!=null&&!out.includes(x)).sort((a,b)=>S.seen[a.id]-S.seen[b.id]);out.push(...old.slice(0,n-out.length))}
+ out.forEach(x=>S.seen[x.id]=S.day);return out}
 /* ---------- fikstür ---------- */
 function fixtures(ids){const n=ids.length,a=ids.slice(),R=[];for(let r=0;r<n-1;r++){const m=[];for(let i=0;i<n/2;i++){const x=a[i],y=a[n-1-i];m.push(r%2?[y,x]:[x,y])}R.push(m);a.splice(1,0,a.pop())}return R.concat(R.map(rd=>rd.map(([x,y])=>[y,x])))}
 const strength=c=>40+c.development*.4+(hash(c.id)%10);
@@ -201,44 +206,96 @@ function table(){const t={};LG.forEach(c=>t[c.id]={c,o:0,g:0,b:0,m:0,av:0,p:0,gf
  return Object.values(t).sort((p,q)=>q.p-p.p||q.av-p.av||q.gf-p.gf||p.c.name.localeCompare(q.c.name,'tr'))}
 const nextMatch=()=>{const r=S.played;if(r>=FX.length)return null;const m=FX[r].find(x=>x.includes(S.club));return{r,home:m[0],away:m[1],opp:byId[m[0]===S.club?m[1]:m[0]],isHome:m[0]===S.club,day:matchDay(r)}};
 /* ---------- durum ---------- */
+function initMarket(){S.mkt={vbi:1180,kur:3.28,altin:46.5,ekmek:2.4,pv:{vbi:1180,kur:3.28,altin:46.5,ekmek:2.4},dv:0,dk:0,da:0,reason:'sanayi siparişlerinden umutlu'};S.tension=40}
 function newGame(){const cap=C.caps||{};S={club:C.id,day:0,played:0,results:[],stats:{yonetim:70,taraftar:60,hukumet:Math.min(C.stateTie,cap.government||100),mafya:Math.min(C.mafia,cap.mafia||100)},
- money:Math.round((C.development*45000+C.cityPop*.25)/1000)*1000,inbox:[],visitor:null,memory:[{day:0,text:'Başkanlık görevine başladın.'}],msgSeq:0,rel:{}};
- pushMsg(MSG[0]);save()}
+ money:Math.round((C.development*45000+C.cityPop*.25)/1000)*1000,inbox:[],visitor:null,memory:[{day:0,text:'Başkanlık görevine başladın.'}],msgSeq:0,rel:{},flags:{},done:{},seen:{},ed:{},asked:{},winRun:0,lossRun:0};
+ initMarket();deliver(CNT.EVENTS[0]);save()}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 function pushMsg(m){let cid=m.cid,from=m.from;if(cid==='rakip'){const nx=nextMatch();if(nx&&nx.opp.president){cid='pres:'+nx.opp.id;from='Başkan '+nx.opp.president.name}else cid=null}
- S.inbox.unshift({id:S.msgSeq++,from,cid,msgs:[{w:'t',x:m.text}],ch:m.ch,un:true,day:S.day})}
+ S.inbox.unshift({id:S.msgSeq++,eid:m.id,from,cid,msgs:[{w:'t',x:m.text}],ch:m.ch,un:true,day:S.day})}
+function deliver(e){S.done[e.id]=S.day;if(e.kind==='visit')S.visitor={id:e.id,who:e.who,text:e.text,ch:e.ch,cid:e.cid};else pushMsg(e)}
+function scheduleEvents(R){const EV=CNT.EVENTS,open=S.inbox.filter(x=>x.ch).length;
+ const due=EV.filter(e=>!S.done[e.id]&&e.after&&S.flags[e.after.tag]!=null&&S.day>=S.flags[e.after.tag]+e.after.gap[0]);
+ for(const e of due){if(e.kind==='visit'&&S.visitor)continue;if(e.kind==='msg'&&open>=4)continue;deliver(e);return}
+ const base=EV.filter(e=>!S.done[e.id]&&!e.after&&(e.min||0)<=S.day&&(e.kind==='visit'?!S.visitor:open<3));
+ if(base.length&&R()<.5)deliver(base[Math.floor(R()*base.length)])}
+function stepMarket(){if(!S.mkt)initMarket();const R=rng(hash('m'+S.day+S.club)),m=S.mkt;m.pv={vbi:m.vbi,kur:m.kur,altin:m.altin,ekmek:m.ekmek};
+ S.tension=Math.max(5,Math.min(95,(S.tension==null?40:S.tension)+(R()-.5)*9));
+ let sv=0,sk=0,rs='';(S.shock||[]).filter(s=>S.day-s.day<=1).forEach(s=>{sv+=s.vbi||0;sk+=s.kur||0;rs=s.reason});
+ const t=S.tension-45,dv=(R()-.5)*.028-t*.0003+sv/100,dk=(R()-.5)*.012+t*.0004+sk/100,da=(R()-.5)*.01+t*.0003;
+ m.vbi=+(m.vbi*(1+dv)).toFixed(1);m.kur=+(m.kur*(1+dk)).toFixed(2);m.altin=+(m.altin*(1+da)).toFixed(1);if(R()<.05)m.ekmek=+(m.ekmek+.1).toFixed(1);
+ m.dv=dv*100;m.dk=dk*100;m.da=da*100;const band=S.tension<35?'low':S.tension<65?'mid':'high';m.reason=rs||pick(CNT.MKT.reasons[band],R);S.shock=(S.shock||[]).filter(s=>S.day-s.day<=3)}
 function fx(f,mem){if(!f)f={};const cap=C.caps||{};
  for(const k of['yonetim','taraftar','hukumet','mafya']){if(f[k]){let v=S.stats[k]+f[k];if(k==='hukumet'&&cap.government)v=Math.min(v,cap.government);if(k==='mafya'&&cap.mafia)v=Math.min(v,cap.mafia);S.stats[k]=Math.max(0,Math.min(100,v))}}
  if(f.para)S.money+=f.para;if(mem)S.memory.push({day:S.day,text:mem});save();hud();checkEnd()}
 const END={yonetim:['Yönetim kurulu seni azletti','Kurul olağanüstü toplandı ve görevden alındın.'],taraftar:['Taraftar isyanı','Tribünler boşaldı, sokaklar doldu. Kulüp binası kuşatıldı.'],hukumet:['Tasfiye','Hükümet seni görevden aldı ve kulübe kayyum atadı.'],mafya:['Çete hesaplaşması','Dostlarını kaybettin, kimse seni korumuyor.']};
 function checkEnd(){for(const k in END)if(S.stats[k]<=0){modal(`<h2>${END[k][0]}</h2><p>${END[k][1]}</p><div class="btns"><button class="btn pri" onclick="localStorage.removeItem('${KEY}');location.href='index.html'">Yeniden başla</button></div>`);return true}}
 /* ---------- gazete ---------- */
-function paper(){const R=rng(hash('g'+S.day+S.club)),nm=C.name,nx=nextMatch(),fill=s=>s.replace('{club}',nm).replace('{opp}',nx?nx.opp.name:'rakip');
- let h,sub,body;const lastR=S.played-1,g=pick(POOL.gundem,R);
- if(lastR>=0&&S.day-matchDay(lastR)<=2){const m=S.results[lastR].find(x=>x.includes(S.club)),mine=m[0]===S.club,gf=mine?m[2]:m[3],ga=mine?m[3]:m[2],op=byId[mine?m[1]:m[0]].name;
-  h=gf>ga?`${nm} ${gf}-${ga} ile ${op}’i devirdi`:gf<ga?`${nm}, ${op} karşısında ${gf}-${ga} yenildi`:`${nm} ile ${op} ${gf}-${ga} berabere`;
-  sub=g[0]+'.';body=gf>ga?`Taraftar grupları maç sonrası uzun süre tribünde kaldı. Yönetim kurulu galibiyetin ardından kasada ve moralde olumlu etki bekliyor.`:gf<ga?`Tribünde bazı gruplar yönetimi protesto etti. Kulüp lokalinde akşam geç saatlere kadar süren bir toplantı yapıldığı öğrenildi.`:`İki takım da ilk yarıdan sonra tempoyu düşürdü. Taraftarlar sonuçtan memnun ayrılmadı.`}
- else{h=g[0];body=g[1];sub=nx?fill(pick(POOL.pre,R)):''}
- const tb=table(),lead=tb[0],kur=(3.1+((hash('k'+Math.floor(S.day/3))%60)/100)).toFixed(2).replace('.',','),ekmek=(2.4+((hash('e'+Math.floor(S.day/5))%12)/10)).toFixed(1).replace('.',',');
- let spor;if(S.played){const rd=S.results[S.played-1].slice(0,6);spor={t:'SON HAFTANIN SONUÇLARI',l:rd.map(m=>[byId[m[0]].name+' – '+byId[m[1]].name,m[2]+'-'+m[3]])}}
- else{const fav=LG.slice().sort((p,q)=>strength(q)-strength(p)).slice(0,6);spor={t:'SEZON ÖNÜ: FAVORİLER',l:fav.map((c,i)=>[(i+1)+'. '+c.name,i<2?'Şampiyonluk adayı':i<4?'Üst sıra iddiası':'Sürpriz yapabilir'])}}
- spor.lead=S.played?`Lider: ${lead.c.name} (${lead.p} puan).`:'İlk hafta maçları cumartesi oynanacak.';
- return{no:4200+S.day,date:full(S.day),h,sub,body,spor,eko:pickN(POOL.eko,2,R),kur,ekmek,sinir:pickN(POOL.sinir,3,R),mag:pickN(POOL.mag,2,R),ilan:pick(POOL.ilan,R),hava:pick(POOL.hava,R)}}
-function openNews(){S.newsDay=S.day;save();const p=paper();
+const nf=(x,d)=>x.toFixed(d==null?1:d).replace('.',',');
+const dl=x=>Math.abs(x)<.05?'■ %0,0':(x>0?'▲ %':'▼ %')+nf(Math.abs(x),1);
+const GS={city:R=>pick(clubs,R).city,kisi:R=>pick(CNT.NAMES.fn,R)+' '+pick(CNT.NAMES.sn,R),name:R=>pick(CNT.NAMES.fn,R),sayi:R=>2+Math.floor(R()*88),pct:R=>nf(1+R()*14,1)};
+function fillT(t,R,ctx){return t.replace(/\{(\w+)\}/g,(m,k)=>{if(ctx[k]!=null&&k!=='kisi')return ctx[k];let v;if(GS[k])v=GS[k](R);else if(CNT.GENSLOTS[k])v=pick(CNT.GENSLOTS[k],R);else return m;ctx[k]=v;return v})}
+function genNews(cat,R){const T=CNT.GEN[cat];for(let k=0;k<60;k++){const t=pick(T,R),ctx={},h=fillT(t[0],R,ctx),b=t[1]?fillT(t[1],R,ctx):'',key='g:'+hash(h);if(S.seen[key]==null){S.seen[key]=S.day;return{h,b}}}
+ const t=pick(T,R),ctx={};return{h:fillT(t[0],R,ctx),b:t[1]?fillT(t[1],R,ctx):''}}
+function news(cat,R,n){const P=CNT.POOL[cat]||[],out=[],items=P.map((x,i)=>typeof x==='string'?{id:cat+i,h:x}:Object.assign({id:cat+i},x)).filter(x=>S.seen[x.id]==null);
+ while(out.length<n&&items.length){const it=items.splice(Math.floor(R()*items.length),1)[0];S.seen[it.id]=S.day;out.push({h:it.h,b:it.b})}
+ while(out.length<n)out.push(genNews(cat,R));return out}
+function genKose(R,kind){const K=CNT.KGEN;
+ if(kind==='bulmaca'){const a=K.bul[Math.floor(R()*K.bul.length)];const prev=S.prevBul?`Dünün çözümü: ${S.prevBul}. `:'';S.prevBul=a[0];return{title:'BULMACA',b:`${prev}Bugünün sorusu: “${a[1]}” (${a[0].length} harf).`}}
+ const sg=pickN(K.signs,3,R),pr=pickN(K.pred,3,R);return{title:'BURÇLAR',b:sg.map((s,i)=>s+': '+pr[i]).join(' · ')}}
+function mktItem(R){const m=S.mkt,a=Math.abs(m.dv),b=a<.8?'':a<1.8?(m.dv>=0?'':''):'2',dir=m.dv>=0?'up':'dn',X=CNT.MKTX,hp=X[dir+b]||X[dir],f=s=>s.replace('{pct}',nf(a,1)).replace('{vbi}',nf(m.vbi,1)).replace('{r}',m.reason);
+ return{h:f(pick(hp,R)),b:f(pick(X.body,R))}}
+function matchStory(r,R){const res=S.results[r],m=res.find(x=>x.includes(S.club)),mine=m[0]===S.club,gf=mine?m[2]:m[3],ga=mine?m[3]:m[2],opId=mine?m[1]:m[0],op=byId[opId].name,nm=C.name,T=CNT.MATCH;
+ const k=gf>ga?'win':gf<ga?'lose':'draw',fill=s=>s.replace(/\{a\}/g,nm).replace(/\{b\}/g,op).replace(/\{gf\}/g,gf).replace(/\{ga\}/g,ga);
+ const h=fill(take('mt'+k,T[k],1,R)[0].h),b=take('mb'+k,T[{win:'bw',lose:'bl',draw:'bd'}[k]],1,R)[0].h,ex=[];
+ if(k==='win'&&(S.winRun||0)>=3)ex.push(fill(T.streakW));if(k==='lose'&&(S.lossRun||0)>=3)ex.push(fill(T.streakL));
+ if((C.rivals||[]).some(x=>x.id===opId))ex.push(T.derby);const tb=table();if(S.played>1&&tb[0].c.id===S.club)ex.push(fill(T.leader));
+ return{h,b:[b].concat(ex).join(' ')}}
+function havaOf(R){const mo=dateOf(S.day).getUTCMonth(),T={8:[17,23],9:[10,16],10:[4,9],11:[-3,3],0:[-8,0],1:[-5,2],2:[1,8],3:[7,14]}[mo]||[10,16];
+ return pick(['Parçalı bulutlu','Açık','Sisli','Yağmurlu','Rüzgârlı','Kapalı','Hafif karlı'],R)+', '+(T[0]+Math.floor(R()*(T[1]-T[0]+1)))+'°. '+pick(['Sahalar ağır.','Tribün için şemsiye önerilir.','Stat çevresinde yoğun trafik.','Rüzgâr hafif.','Akşam saatlerinde sis.','Bayrak sallamak için ideal.'],R)}
+function edition(){S.ed=S.ed||{};if(S.ed[S.day])return S.ed[S.day];
+ const R=rng(hash('g'+S.day+S.club)),nx=nextMatch(),nm=C.name,E={no:4200+S.day,date:full(S.day)},P=CNT.POOL;
+ const due=(CNT.REACT||[]).filter(r=>!S.done['n:'+r.id]&&S.flags[r.need]!=null&&S.day>=S.flags[r.need]+r.gap[0]).sort((a,b)=>(b.prio||1)-(a.prio||1)),used=[];
+ const react=cat=>{const r=due.find(x=>x.cat===cat&&!used.includes(x));if(!r)return null;used.push(r);S.done['n:'+r.id]=S.day;if(r.fx)fx(r.fx,null);return{h:r.h,b:r.b}};
+ const lastR=S.played-1,mat=(lastR>=0&&S.day-matchDay(lastR)<=2)?matchStory(lastR,R):null,hi=due.find(x=>x.cat==='ana'&&(x.prio||1)>=4);
+ let main=hi?react('ana'):null,matUsed=false;if(!main&&mat){main=mat;matUsed=true}if(!main)main=react('ana');
+ if(!main&&Math.abs(S.mkt.dv)>1.8){main=mktItem(R)}
+ if(!main){const g=news('gundem',R,1)[0];main={h:g.h,b:g.b}}
+ E.h=main.h;E.body=main.b;
+ E.sub=(!matUsed&&mat)?mat.h:nx?take('pre',['{club} cumartesi günü {opp} ile karşılaşıyor; idmanlar kapalı gişe.','Taraftar grupları {opp} maçı için hazırlık yapıyor.','{opp} cephesinde sakatlık endişesi; {club} fırsat kolluyor.','Kulüp lokalinde konu tek: {opp} maçı.'],1,R)[0].h.replace('{club}',nm).replace('{opp}',nx.opp.name):'';
+ E.eko=[mktItem(R)];const e2=react('eko')||news('eko',R,1)[0];E.eko.push({h:e2.h,b:e2.b});
+ E.sinir=[];let x=react('sinir');if(x)E.sinir.push(x);news('sinir',R,3-E.sinir.length).forEach(i=>E.sinir.push(i));
+ E.mag=[];x=react('mag');if(x)E.mag.push(x);news('mag',R,2-E.mag.length).forEach(i=>E.mag.push(i));
+ E.uyari=null;for(const w of CNT.WARN){if(w.cond(S)&&(S.done['w:'+w.id]==null||S.day-S.done['w:'+w.id]>=8)){const v=take('w'+w.id,w.v,1,R)[0];E.uyari={title:w.title,h:v.h,b:v.b};S.done['w:'+w.id]=S.day;break}}
+ const kinds=['burc','irena','bulmaca','mektup','soz','radyo','sozluk'],kind=kinds[S.day%kinds.length],kp=CNT.KOSE.filter(k=>k.kind===kind).map(k=>({h:k.title,b:k.b}));
+ const kf=kp.filter(x=>S.seen['ks'+kind+kp.indexOf(x)]==null);if(kf.length){const k=kf[Math.floor(R()*kf.length)];S.seen['ks'+kind+kp.indexOf(k)]=S.day;E.kose={title:k.h,b:k.b}}else E.kose=genKose(R,kind==='bulmaca'?'bulmaca':'burc')
+ E.ilan=[];const ser=CNT.SERIAL;S.serial=S.serial||0;if(S.serial<ser.items.length&&S.day>=ser.items[S.serial].after&&(S.lastSerial==null||S.day-S.lastSerial>=3)){E.ilan.push(ser.items[S.serial].h);S.serial++;S.lastSerial=S.day}
+ news('ilan',R,2-E.ilan.length).forEach(i=>E.ilan.push(i.h));
+ E.hava=havaOf(R);E.kucuk=take('kucuk',P.kucuk,1,R)[0].h;
+ if(S.played){const rd=S.results[S.played-1].slice(0,6);E.spor={t:'SON HAFTANIN SONUÇLARI',l:rd.map(m=>[byId[m[0]].name+' – '+byId[m[1]].name,m[2]+'-'+m[3]])}}
+ else{const fav=LG.slice().sort((p,q)=>strength(q)-strength(p)).slice(0,6);E.spor={t:'SEZON ÖNÜ: FAVORİLER',l:fav.map((c,i)=>[(i+1)+'. '+c.name,i<2?'Şampiyonluk adayı':i<4?'Üst sıra iddiası':'Sürpriz yapabilir'])}}
+ const tb=table();E.lead=S.played?`Lider: ${tb[0].c.name} (${tb[0].p} puan).`:'İlk hafta maçları cumartesi oynanacak.';
+ const m=S.mkt;E.mkt=[['VBİ (BORSA)',nf(m.vbi,1),dl(m.dv)],['1 VELKAR',nf(m.kur,2)+' Draz',dl(m.dk)],['ALTIN (GR)',nf(m.altin,1)+' Draz',dl(m.da)],['EKMEK',nf(m.ekmek,1)+' Draz',m.ekmek>m.pv.ekmek?'▲ zam':'■']];
+ S.ed[S.day]=E;Object.keys(S.ed).forEach(k=>{if(S.day-k>12)delete S.ed[k]});save();return E}
+function openNews(){S.newsDay=S.day;const p=edition();
  modal(`<div class="np"><button class="np-x" onclick="closeModal();render()" aria-label="Kapat">✕</button>
  <div class="np-mast"><span>Sayı ${p.no.toLocaleString('tr-TR')}</span><b>DRAZOVYA POSTASI</b><span>${p.date} · 5 Draz</span></div>
  <div class="np-grid"><div><h1>${p.h}</h1><div class="np-sub">${p.sub}</div><p>${p.body}</p>
-  <div class="np-box"><small>${p.spor.t}</small><ul>${p.spor.l.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul><p style="margin-top:6px"><b>${p.spor.lead}</b></p></div></div>
-  <div class="np-side"><div class="np-box"><small>EKONOMİ</small>${p.eko.map(x=>`<h4>${x}</h4>`).join('')}<div class="np-kur">1 VELKAR = ${p.kur} DRAZ · EKMEK ${p.ekmek} DRAZ</div></div>
-  <div class="np-box war"><small>SINIR VE GÜVENLİK</small>${p.sinir.map(x=>`<h4>${x}</h4>`).join('')}</div></div></div>
- <div class="np-foot"><div><small>MAGAZİN</small>${p.mag.join(' ')}</div><div><small>İLAN</small>${p.ilan}</div><div><small>HAVA</small>${p.hava}</div></div></div>`,'bare')}
+  <div class="np-box"><small>${p.spor.t}</small><ul>${p.spor.l.map(x=>`<li><span>${x[0]}</span><b>${x[1]}</b></li>`).join('')}</ul><p style="margin-top:6px"><b>${p.lead}</b></p></div>
+  ${p.uyari?`<div class="np-box np-warn"><small>${p.uyari.title}</small><h4>${p.uyari.h}</h4><p>${p.uyari.b}</p></div>`:''}</div>
+  <div class="np-side"><div class="np-box"><small>PİYASALAR</small><table class="np-mt">${p.mkt.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</table></div>
+  <div class="np-box"><small>EKONOMİ</small>${p.eko.map(x=>`<h4>${x.h}</h4><p>${x.b||''}</p>`).join('')}</div>
+  <div class="np-box war"><small>SINIR VE GÜVENLİK</small>${p.sinir.map(x=>`<h4>${x.h}</h4>${x.b?`<p>${x.b}</p>`:''}`).join('')}</div></div></div>
+ <div class="np-foot"><div><small>MAGAZİN</small>${p.mag.map(x=>`<h4>${x.h}</h4><p>${x.b||''}</p>`).join('')}</div>
+  <div><small>${p.kose?p.kose.title:'KÖŞE'}</small><p>${p.kose?p.kose.b:''}</p></div>
+  <div><small>İLAN</small>${p.ilan.map(x=>`<p>• ${x}</p>`).join('')}<small style="margin-top:6px">HAVA</small><p>${p.hava}</p></div></div>
+ <div class="np-tiny">${p.kucuk}</div></div>`,'bare')}
 /* ---------- telefon ---------- */
 let AC,LV={m:'list',i:0,t:0},dialBusy=false;
 function tone(f,d,ty,v){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain();o.type=ty||'square';o.frequency.value=f;g.gain.value=v||.03;o.connect(g);g.connect(AC.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.stop(AC.currentTime+d)}catch(e){}}
 const sleep=ms=>new Promise(r=>setTimeout(r,ms)),UP=s=>String(s).toLocaleUpperCase('tr');
 function openPhone(t){phoneTab=t||'msg';LV={m:'list',i:0,t:0};phoneUI()}
-function phoneUI(){const tabs=`<div class="ptabs"><button class="${phoneTab==='msg'?'on':''}" onclick="phoneTab='msg';LV={m:'list',i:0,t:0};phoneUI()">TELSİZ MESAJ</button><button class="${phoneTab==='call'?'on':''}" onclick="phoneTab='call';phoneUI()">AHİZELİ TELEFON</button><button onclick="closeModal();render()">KAPAT ✕</button></div>`;
- modal(tabs+(phoneTab==='msg'?radioHTML():dialHTML()),'bare')}
+function phoneUI(){const x=`<div class="pclose"><button onclick="closeModal();render()">KAPAT ✕</button></div>`;modal(x+(phoneTab==='msg'?radioHTML():dialHTML()),'bare')}
 function radioHTML(){const n=S.inbox.length;let head,body,foot;
  if(LV.m==='list'||!S.inbox[LV.t]){head=`<span>GELEN KUTUSU</span><span>${n} MESAJ</span>`;
   body=n?S.inbox.slice(0,7).map((x,i)=>`<div class="r ${i===LV.i?'s':''}" onclick="LV.i=${i};key('ok')">${x.un?'● ':'  '}${UP(x.from)}</div>`).join(''):'<div class="r">KUTU BOŞ</div>';foot='<span>▲▼ SEÇ</span><span>OK AÇ</span>'}
@@ -254,41 +311,51 @@ function key(k){tone(900,.04);const n=S.inbox.length;
  else if(k==='c'){if(LV.m==='read')LV.m='list';else{closeModal();render();return}}
  else if(/^[1-3]$/.test(k)&&LV.m==='read'){const th=S.inbox[LV.t];if(th&&th.ch&&th.ch[k-1])return answer(LV.t,k-1)}
  phoneUI()}
-function answer(ti,ci){const th=S.inbox[ti],c=th.ch[ci];th.msgs.push({w:'m',x:c.t});th.msgs.push({w:'t',x:c.re});const sm=['yonetim','taraftar','hukumet','mafya'].reduce((a,k)=>a+((c.fx||{})[k]||0),0);relAdd(th.cid,Math.round(sm*1.2));th.ch=null;tone(660,.08);fx(c.fx,c.mem);phoneUI()}
-let phoneCat='Önemli';
+function answer(ti,ci){const th=S.inbox[ti],c=th.ch[ci];th.msgs.push({w:'m',x:c.t});th.msgs.push({w:'t',x:c.re});
+ const sm=['yonetim','taraftar','hukumet','mafya'].reduce((a,k)=>a+((c.fx||{})[k]||0),0);relAdd(th.cid,c.rd!=null?c.rd:Math.round(sm*1.2));setFlag(c.tag);th.ch=null;tone(660,.08);fx(c.fx,c.mem);phoneUI()}
+let phoneCat='Önemli',CALL=null;
 const FIXED=[
- {id:'bakan_yrd',n:'Bakan yardımcısı',cat:'Siyaset',who:'Orlan Veshko',no:'221-44',rel:()=>S.stats.hukumet,ask:['Cumartesi maçı için locayı hazırlamanı istiyor.','Stat projesi için bağış bekliyor.','Taraftar gruplarının sessiz kalmasını istiyor.']},
- {id:'bakan',n:'Spor Bakanı',cat:'Siyaset',who:'Aleksandr Dravin',no:'195-38',rel:()=>Math.max(0,S.stats.hukumet-10),ask:['Federasyon seçimi öncesi desteğini soruyor.','Kulübünün “örnek kulüp” olmasını istiyor.']},
- {id:'parti',n:'Parti il sekreteri',cat:'Siyaset',who:'Mira Kolvak',no:'178-01',def:50,ask:['Kulüp lokalinde parti toplantısı yapmak istiyor.','Maç öncesi kısa bir konuşma hakkı istiyor.']},
- {id:'fed',n:'Federasyon başkanı',cat:'Federasyon',who:'Teodor Hrastek',no:'200-10',def:50,ask:['Kulüplerden mali rapor bekliyor.','Yeni kupa formatı için görüş istiyor.']},
- {id:'hakemk',n:'Hakem komitesi',cat:'Federasyon',who:'Anton Beral',no:'200-55',def:40,ask:['Hakem atamaları konusunda şikâyetleri dinliyor.']},
- {id:'hoca',n:'Hoca',cat:'Kulüp',who:'Boris Hanek',no:'412-08',def:60,ask:['İdman izni istiyor.','Orta saha için yeni bir isim istiyor.','Sakatlık raporlarıyla ilgili konuşmak istiyor.']},
- {id:'mali',n:'Mali müdür',cat:'Kulüp',who:'Sonja Pravec',no:'412-30',def:65,ask:['Ay sonu ödemeler için kasa durumunu soruyor.','Yeni sponsor teklifleri hakkında konuşmak istiyor.']},
- {id:'gazeteci',n:'Gazeteci',cat:'Basın',who:'Irena Malek',no:'178-26',def:50,ask:['Bilet gelirleri hakkında açıklama bekliyor.','Başkanla röportaj istiyor.']},
- {id:'radyo',n:'Radyo spor sunucusu',cat:'Basın',who:'Pavel Dorn',no:'178-40',def:55,ask:['Canlı yayına çıkmanı istiyor.','Maç öncesi kısa bir demeç istiyor.']},
- {id:'mafya',n:'Mafya bağlantısı',cat:'Yeraltı',who:'Kara Dimitri',no:'376-92',rel:()=>S.stats.mafya,ask:['“Küçük bir iyilik” istiyor.','Eski bir borcu hatırlatıyor.']},
- {id:'kurye',n:'Güvenilir kurye',cat:'Yeraltı',who:'“Güvercin” Emil',no:'376-17',def:45,ask:['Zarf taşımak için hazır, fiyatını söyleyecek.']},
- {id:'eskihakem',n:'Eski hakem',cat:'Yeraltı',who:'Lazar Brenk',no:'376-60',def:35,ask:['Eski dostlarının hâlâ “yardımcı olabileceğini” söylüyor.']}];
-const PASK=['Dostluk maçı önermek istiyor.','Genç bir oyuncu için ödünç görüşmesi yapmak istiyor.','Derbi öncesi tribün güvenliği konusunda seninle konuşmak istiyor.','Federasyonda ortak bir oy istiyor.','Hakem atamalarından şikâyetçi, destek arıyor.','Kısa bir kahve görüşmesi istiyor.'];
+ {id:'bakan_yrd',n:'Bakan yardımcısı',cat:'Siyaset',who:'Orlan Veshko',no:'221-44',rel:()=>S.stats.hukumet},
+ {id:'bakan',n:'Spor Bakanı',cat:'Siyaset',who:'Aleksandr Dravin',no:'195-38',rel:()=>Math.max(0,S.stats.hukumet-10)},
+ {id:'parti',n:'Parti il sekreteri',cat:'Siyaset',who:'Mira Kolvak',no:'178-01',def:50},
+ {id:'fed',n:'Federasyon başkanı',cat:'Federasyon',who:'Teodor Hrastek',no:'200-10',def:50},
+ {id:'hakemk',n:'Hakem komitesi',cat:'Federasyon',who:'Anton Beral',no:'200-55',def:40},
+ {id:'hoca',n:'Hoca',cat:'Kulüp',who:'Boris Hanek',no:'412-08',def:60},
+ {id:'mali',n:'Mali müdür',cat:'Kulüp',who:'Sonja Pravec',no:'412-30',def:65},
+ {id:'gazeteci',n:'Gazeteci',cat:'Basın',who:'Irena Malek',no:'178-26',def:50},
+ {id:'radyo',n:'Radyo spor sunucusu',cat:'Basın',who:'Pavel Dorn',no:'178-40',def:55},
+ {id:'mafya',n:'Mafya bağlantısı',cat:'Yeraltı',who:'Kara Dimitri',no:'376-92',rel:()=>S.stats.mafya},
+ {id:'kurye',n:'Güvenilir kurye',cat:'Yeraltı',who:'“Güvercin” Emil',no:'376-17',def:45},
+ {id:'eskihakem',n:'Eski hakem',cat:'Yeraltı',who:'Lazar Brenk',no:'376-60',def:35}];
 const phoneNo=c=>`${300+hash(c.id)%600}-${10+hash(c.id+'x')%89}`;
 function allContacts(){const pres=clubs.filter(c=>c.id!==S.club&&c.president).map(c=>({id:'pres:'+c.id,n:'Başkan, '+c.name,who:c.president.name,cat:'Başkanlar',no:phoneNo(c),club:c}));return FIXED.concat(pres)}
 function relOf(id){const f=FIXED.find(x=>x.id===id);if(f&&f.rel)return Math.round(Math.max(0,Math.min(100,f.rel())));S.rel=S.rel||{};
  if(S.rel[id]==null){if(f)S.rel[id]=f.def;else{const c=byId[id.slice(5)],R=rng(hash('rel'+id));let v=38+Math.floor(R()*20);if(c&&(C.rivals||[]).some(r=>r.id===c.id))v-=15;if(c&&c.oppositionCity===C.oppositionCity)v+=6;S.rel[id]=v}}return S.rel[id]}
 function relAdd(id,d){if(!id||FIXED.some(x=>x.id===id&&x.rel))return;S.rel=S.rel||{};S.rel[id]=Math.max(0,Math.min(100,relOf(id)+d))}
 const TIER=v=>v>=65?'Sıcak':v>=35?'Mesafeli':'Soğuk';
-function askOf(c){const R=rng(hash('ask'+c.id+Math.floor(S.day/7)));if(R()>.45)return null;return c.ask?pick(c.ask,R):c.club?pick(PASK,R):null}
+function callScn(c){S.asked=S.asked||{};if(S.asked[c.id+':'+wk()])return null;const R=rng(hash('ask'+c.id+wk()));if(R()>.45)return null;const list=c.club?CNT.CALLS.pres:(CNT.CALLS.sc[c.id]||[]);return list.length?pick(list,R):null}
+const askOf=c=>!!callScn(c);
 function phoneSVG(){const cx=160,cy=196,R=40,hs=[...Array(10)].map((_,i)=>{const a=(-120+i*28)*Math.PI/180;return[cx+R*Math.sin(a+Math.PI),cy+R*Math.cos(a+Math.PI)]});
  const nums=hs.map((p,i)=>`<text x="${p[0]}" y="${p[1]+5}" text-anchor="middle" font-size="14" font-weight="700" font-family="Oswald" fill="#241a10">${(i+1)%10}</text>`).join('');
  const mask=hs.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="11" fill="black"/>`).join('');
- return`<svg viewBox="0 0 320 290"><defs><mask id="hm"><rect width="320" height="290" fill="white"/>${mask}</mask><linearGradient id="bk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a231e"/><stop offset="1" stop-color="#0e0b09"/></linearGradient></defs>
- <ellipse cx="160" cy="272" rx="136" ry="12" fill="#000" opacity=".55"/>
- <path d="M26 252 Q26 160 78 132 L242 132 Q294 160 294 252 Q294 268 274 268 L46 268 Q26 268 26 252 Z" fill="url(#bk)" stroke="#3a312a" stroke-width="3"/>
- <rect x="74" y="112" width="26" height="26" rx="5" fill="#15110e" stroke="#3a312a"/><rect x="220" y="112" width="26" height="26" rx="5" fill="#15110e" stroke="#3a312a"/>
- <rect x="34" y="70" width="252" height="42" rx="21" fill="url(#bk)" stroke="#3a312a" stroke-width="3"/><ellipse cx="58" cy="91" rx="26" ry="24" fill="#0e0b09" stroke="#3a312a" stroke-width="3"/><ellipse cx="262" cy="91" rx="26" ry="24" fill="#0e0b09" stroke="#3a312a" stroke-width="3"/>
- <path d="M30 100 C4 150 14 210 34 246" fill="none" stroke="#1a1411" stroke-width="6" stroke-dasharray="3 3"/>
- <circle cx="${cx}" cy="${cy}" r="66" fill="#0d0b09" stroke="#c9a24b" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="61" fill="#e9dcc0"/>${nums}
- <g id="disc" style="transform-origin:${cx}px ${cy}px"><circle cx="${cx}" cy="${cy}" r="60" fill="#241d18" mask="url(#hm)" stroke="#6d5427" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="14" fill="#c9a24b"/><circle cx="${cx}" cy="${cy}" r="8" fill="#8d6d28"/></g>
- <path d="M${cx+50} ${cy+52} l16 -6 l-4 14 z" fill="#c9a24b"/></svg>`}
+ const coil=[...Array(14)].map((_,i)=>`<ellipse cx="${22-Math.sin(i/13*Math.PI)*16}" cy="${112+i*9.8}" rx="9" ry="3.4" fill="none" stroke="#1b1611" stroke-width="2.6"/>`).join('');
+ return`<svg viewBox="0 0 320 290"><defs><mask id="hm"><rect width="320" height="290" fill="white"/>${mask}</mask>
+ <linearGradient id="bk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34302b"/><stop offset=".45" stop-color="#1b1713"/><stop offset="1" stop-color="#0b0907"/></linearGradient>
+ <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".3" stop-color="#fff" stop-opacity=".16"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <radialGradient id="br" cx=".5" cy=".4"><stop offset="0" stop-color="#e4c26a"/><stop offset="1" stop-color="#7a5a1d"/></radialGradient></defs>
+ <ellipse cx="160" cy="276" rx="140" ry="11" fill="#000" opacity=".6"/>
+ ${coil}
+ <path d="M30 258 Q26 160 78 132 L242 132 Q294 160 290 258 Q290 272 272 272 L48 272 Q30 272 30 258 Z" fill="url(#bk)" stroke="#4a4036" stroke-width="2.5"/>
+ <path d="M50 252 Q46 170 88 146 L120 146 Q70 175 74 252 Z" fill="url(#sh)"/>
+ <rect x="210" y="248" width="52" height="14" rx="3" fill="#0a0806" stroke="#c9a24b" stroke-width="1"/><text x="236" y="259" text-anchor="middle" font-size="8" font-family="Oswald" letter-spacing="1.5" fill="#c9a24b">DRAZ-TEL 82</text>
+ <rect x="72" y="110" width="28" height="28" rx="5" fill="#15110e" stroke="#4a4036"/><rect x="220" y="110" width="28" height="28" rx="5" fill="#15110e" stroke="#4a4036"/>
+ <rect x="30" y="66" width="260" height="46" rx="23" fill="url(#bk)" stroke="#4a4036" stroke-width="2.5"/>
+ <path d="M60 74 H260" stroke="#fff" stroke-opacity=".12" stroke-width="3" stroke-linecap="round"/>
+ <ellipse cx="56" cy="90" rx="29" ry="27" fill="#0e0b09" stroke="#4a4036" stroke-width="2.5"/><ellipse cx="264" cy="90" rx="29" ry="27" fill="#0e0b09" stroke="#4a4036" stroke-width="2.5"/>
+ ${[0,1,2,3].map(i=>`<circle cx="${50+i*8}" cy="90" r="2" fill="#2a241e"/>`).join('')}${[0,1,2,3].map(i=>`<circle cx="${250+i*8}" cy="90" r="2" fill="#2a241e"/>`).join('')}
+ <circle cx="${cx}" cy="${cy}" r="68" fill="#0d0b09" stroke="url(#br)" stroke-width="4"/><circle cx="${cx}" cy="${cy}" r="62" fill="#e9dcc0"/><circle cx="${cx}" cy="${cy}" r="62" fill="none" stroke="#b8a77f" stroke-width="1.5"/>${nums}
+ <g id="disc" style="transform-origin:${cx}px ${cy}px"><circle cx="${cx}" cy="${cy}" r="60" fill="#231c17" mask="url(#hm)" stroke="url(#br)" stroke-width="3"/><circle cx="${cx}" cy="${cy}" r="15" fill="url(#br)"/><circle cx="${cx}" cy="${cy}" r="8" fill="#5d4414"/></g>
+ <path d="M${cx+52} ${cy+54} l18 -7 l-5 16 z" fill="url(#br)" stroke="#5d4414"/></svg>`}
 function dialHTML(){const cats=['Önemli','Siyaset','Federasyon','Kulüp','Basın','Yeraltı','Başkanlar'],nx=nextMatch(),all=allContacts();let list;
  if(phoneCat==='Önemli'){list=[];if(nx)list.push(all.find(x=>x.id==='pres:'+nx.opp.id));['bakan_yrd','hoca','mafya','gazeteci'].forEach(i=>list.push(all.find(x=>x.id===i)))}else list=all.filter(x=>x.cat===phoneCat);
  const rows=list.filter(Boolean).map(c=>{const v=relOf(c.id);return`<button onclick="dial('${c.id}')"><span class="nm"><b>${c.who}</b> <u>(%${v})</u><i>${c.n}${askOf(c)?' · ❗ isteği var':''}</i></span><span class="rb"><s style="width:${v}%"></s></span></button>`}).join('');
@@ -299,25 +366,40 @@ async function dial(id){if(dialBusy)return;dialBusy=true;const c=allContacts().f
   disc.style.transition='transform .26s ease-out';disc.style.transform=`rotate(${a}deg)`;tone(420,.06);await sleep(290);
   if(!alive())break;disc.style.transition=`transform ${a/420}s linear`;disc.style.transform='rotate(0deg)';
   for(let t=0;t<d;t++)setTimeout(()=>tone(260,.03),t*(a/420*1000/d));await sleep(a/420*1000+140)}
- if(alive()){st.textContent='HAT ÇALIYOR…';for(let r=0;r<1&&alive();r++){tone(440,.35,'sine',.04);await sleep(450);tone(440,.35,'sine',.04);await sleep(800)}
-  if(alive()){const v=relOf(c.id),ask=askOf(c),p=c.club&&c.club.president;
-   st.innerHTML=`<b>${c.who}</b> · ${c.n}<br>İLİŞKİ: %${v} (${TIER(v)})${p?`<br>KARAKTER: ${p.type} — ${p.trait}`:''}<br>${ask?'İSTEK: '+ask:'ŞU AN BİR İSTEĞİ YOK.'}<br>GÖRÜŞME SİSTEMİ SONRAKİ ADIMDA EKLENECEK.`}}dialBusy=false}
+ if(alive()){st.textContent='HAT ÇALIYOR…';tone(440,.35,'sine',.04);await sleep(450);tone(440,.35,'sine',.04);await sleep(800)}
+ dialBusy=false;if(alive())startCall(c)}
+/* ---- görüşme ekranı ---- */
+const initials=n=>n.replace(/[“”"]/g,'').split(' ').filter(Boolean).slice(0,2).map(s=>s[0]).join('').toLocaleUpperCase('tr');
+function startCall(c){const v=relOf(c.id),t=v>=65?0:v>=35?1:2,sc=callScn(c),grp=CNT.CALLS.grp[c.cat]||'dostane',R=rng(hash('call'+c.id+S.day));
+ const open=c.club?(CNT.CALLS.open[c.club.president.type]||CNT.CALLS.open['Temkinli memur']||['Buyurun.','Buyurun.','Buyurun.'])[t]:CNT.CALLS.openFixed[c.id][t];
+ const chs=sc?sc.ch:[{t:'Nasılsın, işler nasıl?',re:pick(CNT.CALLS.chat[grp],R),rd:1,small:1},{t:'Son durum nedir?',re:take('ru'+grp,CNT.CALLS.rumor[grp],1,R)[0].h,rd:0,small:1},{t:'Görüşürüz.',end:1}];
+ CALL={c,sc,grp,chs,v};const p=c.club&&c.club.president;
+ modal(`<div class="pclose"><button onclick="closeModal();render()">HATTI KAPAT ✕</button></div><div class="call g-${grp}" style="--img:url(gorusme_${grp}.jpg)"><div class="who"><div class="ph"><span>${initials(c.who)}</span></div><b>${c.who}</b><small>${c.n}</small><div class="rb2">İLİŞKİ %${v} · ${TIER(v)}</div>${p?`<small class="ty">${p.type}</small>`:''}</div>
+  <div class="talk"><div class="spk"><small>${c.who.toLocaleUpperCase('tr')}</small><p id="ctext"></p><p class="note" id="cnote"></p></div><div class="btns col" id="cch"></div></div></div>`,'bare');
+ say(open,sc?'İSTEĞİ: '+sc.text:'',chs)}
+function say(text,note,chs){const tx=$('ctext'),nt=$('cnote'),ch=$('cch');if(!tx)return;clearInterval(window.__tw);ch.innerHTML='';ch.style.visibility='hidden';nt.textContent='';tx.textContent='';let i=0;
+ const done=()=>{clearInterval(window.__tw);tx.textContent=text;nt.textContent=note;CALL.cur=chs;ch.innerHTML=chs.map((c,k)=>`<button class="btn" onclick="pickCall(${k})">${c.t}</button>`).join('');ch.style.visibility='visible'};
+ tx.onclick=done;window.__tw=setInterval(()=>{i+=2;tx.textContent=text.slice(0,i);if(i%6===0)tone(210+Math.random()*60,.012,'square',.005);if(i>=text.length)done()},22)}
+function pickCall(k){const ch=CALL.cur[k],c=CALL.c;if(ch.end){closeModal();render();return}
+ relAdd(c.id,ch.rd||0);setFlag(ch.tag);if(ch.fx)fx(ch.fx,ch.mem||`${c.who} ile telefonda konuştun.`);
+ if(CALL.sc&&!ch.small){S.asked[c.id+':'+wk()]=1;save()}
+ const rest=ch.small?CALL.cur.filter((x,i)=>i!==k&&!x.small&&!x.end||x.small&&i!==k||x.end):[];
+ const next=ch.small?CALL.cur.filter((x,i)=>i!==k):[];if(!next.some(x=>x.end))next.push({t:'Hattı kapat',end:1});
+ say(ch.re,'',ch.small?next:[{t:'Hattı kapat',end:1}]);hud()}
 document.addEventListener('keydown',e=>{if(!$('modal').classList.contains('on')||phoneTab!=='msg'||!$('mbox').querySelector('.radio'))return;
  const m={ArrowUp:'up',ArrowDown:'down',Enter:'ok',Backspace:'c'}[e.key];if(m){e.preventDefault();key(m)}else if(/^[1-3]$/.test(e.key))key(e.key)});
 /* ---------- ziyaretçi ---------- */
 function openVisitor(){const v=S.visitor;if(!v){modal(`<h2>Kapı</h2><p>Kapıda şu an kimse yok.</p><div class="btns"><button class="btn" onclick="closeModal()">Tamam</button></div>`);return}
  modal(`<h2>${v.who}</h2><p>${v.text}</p><div class="btns col">${v.ch.map((c,i)=>`<button class="btn" onclick="resolveV(${i})">${c.t}</button>`).join('')}</div>`)}
-function resolveV(i){const c=S.visitor.ch[i];S.visitor=null;fx(c.fx,c.mem);closeModal();render()}
+function resolveV(i){const c=S.visitor.ch[i];setFlag(c.tag);relAdd(S.visitor.cid,c.rd||0);S.visitor=null;fx(c.fx,c.mem);closeModal();render()}
 /* ---------- gün döngüsü ---------- */
 function endDay(){if(checkEnd())return;const nx=nextMatch();
- if(nx&&S.day===nx.day){const res=simRound(nx.r);S.results[nx.r]=res;const m=res.find(x=>x.includes(S.club)),mine=m[0]===S.club,gf=mine?m[2]:m[3],ga=mine?m[3]:m[2];S.played++;
+ if(nx&&S.day===nx.day){const res=simRound(nx.r);S.results[nx.r]=res;const m=res.find(x=>x.includes(S.club)),mine=m[0]===S.club,gf=mine?m[2]:m[3],ga=mine?m[3]:m[2];S.played++;S.winRun=gf>ga?(S.winRun||0)+1:0;S.lossRun=gf<ga?(S.lossRun||0)+1:0;
   const w=gf>ga?['GALİBİYET',{taraftar:3,yonetim:1}]:gf<ga?['MAĞLUBİYET',{taraftar:-3,yonetim:-2}]:['BERABERLİK',{}];
   const bilet=m[0]===S.club?80000+Math.round(C.development*1200):0;
   fx(Object.assign({para:bilet},w[1]),`${byId[m[0]].name} ${m[2]}-${m[3]} ${byId[m[1]].name} (${w[0].toLowerCase()})`);
   modal(`<h2>${w[0]}</h2><div class="vs"><div><img src="logo_${m[0]}.png" alt=""><br>${byId[m[0]].name}</div><div style="font-size:calc(var(--u)*6)">${m[2]} – ${m[3]}</div><div><img src="logo_${m[1]}.png" alt=""><br>${byId[m[1]].name}</div></div>${bilet?`<p style="text-align:center;margin-top:12px">Bilet geliri: ${money(bilet)} Draz</p>`:''}<div class="btns"><button class="btn pri" onclick="closeModal();render()">Devam</button></div>`);return}
- S.day++;const R=rng(hash('d'+S.day+S.club));
- if(!S.visitor&&R()<.4)S.visitor=pick(VIS,R);
- if(S.inbox.filter(x=>x.ch).length<3&&R()<.35)pushMsg(pick(MSG,R));
+ S.day++;const R=rng(hash('d'+S.day+S.club));stepMarket();scheduleEvents(R);if(S.day%30===0)Object.keys(S.seen).forEach(k=>{if(S.day-S.seen[k]>300)delete S.seen[k]});
  save();render()}
 /* ---------- ekranlar ---------- */
 function hud(){const s=S.stats,nx=nextMatch(),wk=Math.min(S.played+1,FX.length);
@@ -330,7 +412,7 @@ const go=k=>{tab=k;hud();render()};
 function render(){hud();const el=$('screen');
  if(tab==='makam'){const nx=nextMatch(),un=S.inbox.filter(x=>x.un).length,tb=table(),pos=tb.findIndex(x=>x.c.id===S.club)+1,matchToday=nx&&S.day===nx.day;
   const ag=[S.played?`Lig sırası: ${pos}.`:'Sezon başlıyor, ilk hedef: iyi başlangıç.',`Kasa: ${money(S.money)} Draz`];if(un)ag.push(`${un} yeni telsiz mesajı`);if(S.visitor)ag.push(`Kapıda bekleyen: ${S.visitor.who}`);
-  el.innerHTML=`<div class="makam"><div class="scene"><div class="sc">
+  el.innerHTML=`<div class="makam"><div class="scene" style="--scene:url(${(S.visitor||!EMPTY_OK)?'makam_sahne.jpg':'makam_sahne_bos.jpg'})"><div class="sc">
    <button class="hot ${S.newsDay!==S.day?'alert':''}" style="left:23.3%;top:73.9%;width:28.7%;height:12.4%" onclick="openNews()"><em class="${S.newsDay!==S.day?'alert':''}">${S.newsDay!==S.day?'Yeni sayı':'Bugünün sayısı'}</em></button>
    <button class="hot" style="left:65.1%;top:61.6%;width:18.7%;height:21.3%" onclick="openPhone('call')"><em>Telefon</em></button>
    <button class="hot ${un?'alert':''}" style="left:90.6%;top:32.7%;width:6.6%;height:49%" onclick="openPhone('msg')"><em class="${un?'alert':''}">${un?un+' yeni mesaj':'Telsiz'}</em>${un?'<i class="led" style="left:36%;top:57%"></i>':''}</button>
@@ -347,17 +429,20 @@ function endDay2(){S.day++;save();render()}
 function settings(){modal(`<h2>Ayarlar</h2><p>Kayıt otomatik tutuluyor.</p><div class="btns"><button class="btn" onclick="location.href='index.html'">Kulüp seçimine dön</button><button class="btn" onclick="if(confirm('Kayıt silinsin mi?')){localStorage.removeItem('${KEY}');location.href='index.html'}">Yeni oyun</button><button class="btn pri" onclick="closeModal()">Kapat</button></div>`)}
 /* ---------- modal ---------- */
 function modal(h,mode){const b=$('mbox');b.className='mbox'+(mode==='bare'?' bare':'');b.innerHTML=h;$('modal').classList.add('on')}
-function closeModal(){$('modal').classList.remove('on');$('mbox').className='mbox';dialBusy=false;hud()}
+function closeModal(){clearInterval(window.__tw);CALL=null;$('modal').classList.remove('on');$('mbox').className='mbox';dialBusy=false;hud()}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
 /* ---------- başlangıç ---------- */
-fetch('drazovya_clubs.json?v='+Date.now()).then(r=>r.json()).then(d=>{clubs=d.clubs;clubs.forEach(c=>byId[c.id]=c);
+function boot(){fetch('drazovya_clubs.json?v='+Date.now()).then(r=>r.json()).then(d=>{clubs=d.clubs;clubs.forEach(c=>byId[c.id]=c);
  let id=null;try{id=localStorage.getItem('baskan_kulup');S=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){}
  if(S&&(!id||S.club===id)){id=S.club}
  if(!id||!byId[id]){location.href='index.html';return}
  C=byId[id];LG=clubs.filter(c=>c.league===C.league);FX=fixtures(LG.map(c=>c.id));
  if(!S||S.club!==id)newGame();
+ else{S.flags=S.flags||{};S.done=S.done||{};S.seen=S.seen||{};S.ed=S.ed||{};S.asked=S.asked||{};S.rel=S.rel||{};if(!S.mkt)initMarket();if(S.inbox&&S.inbox.length&&!S.done.m_ilk)S.done.m_ilk=0}
  const col=C.color||{};const r=document.documentElement.style;r.setProperty('--accent',col.main||'#8f1d18');r.setProperty('--accent-l',col.light||'#e8a89c');r.setProperty('--accent-d',col.dark||'#3a0f0c');
- render()}).catch(e=>{document.body.innerHTML='<p style="padding:20px">Veri yüklenemedi: '+e+'</p>'});
+ const t=new Image();t.onload=()=>{EMPTY_OK=true;if(tab==='makam')render()};t.src='makam_sahne_bos.jpg';
+ render()}).catch(e=>{document.body.innerHTML='<p style="padding:20px">Veri yüklenemedi: '+e+'</p>'})}
+const cs=document.createElement('script');cs.src='icerik.js?v='+Date.now();cs.onload=boot;cs.onerror=()=>{document.body.innerHTML='<p style="padding:20px">icerik.js yüklenemedi. Dosyayı repoya yükledin mi?</p>'};document.head.appendChild(cs);
 </script>
 </body>
 </html>
