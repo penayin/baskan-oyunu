@@ -88,7 +88,11 @@ CNT.REACT=[
  {id:'r_kahve',need:'kahve_evet',gap:[1,3],cat:'mag',h:'İki başkan lokalde buluştu: çaylar soğumadı',b:'Garsonlar iki masanın arasında maç yorumu bile yaptı. Sonuç: dostluk, derbi sonrasına kadar.'},
  {id:'r_hakem_z',need:'hakem_zarf',gap:[2,4],cat:'ana',prio:5,h:'Hakem komitesinde “beklenmedik değişiklik”',b:'Cumartesi maçı için atanan hakem son anda değişti. Komite “planlama nedeniyle” dedi.',fx:{hukumet:-2}},
  {id:'r_grup_p',need:'grup_pankart',gap:[1,2],cat:'ana',prio:4,h:'Yönetim kurulu önünde pankart: “Tribün sizi izliyor”',b:'Güvenlik güçleri müdahale etmedi. Pankart akşama kadar kaldı, fotoğrafı sabaha kadar.',fx:{taraftar:-1}},
- {id:'r_grup_u',need:'grup_uzlas',gap:[1,3],cat:'mag',h:'Taraftar grupları yönetimle çay içti',b:'Çayın bedelini kim ödedi sorusu hâlâ cevapsız; ama pankart indi.'}
+ {id:'r_grup_u',need:'grup_uzlas',gap:[1,3],cat:'mag',h:'Taraftar grupları yönetimle çay içti',b:'Çayın bedelini kim ödedi sorusu hâlâ cevapsız; ama pankart indi.'},
+ {id:'r_kale_zam',need:'kale_zam',gap:[1,2],cat:'ana',prio:3,h:'Kale arkasına zam: “Biletimiz pahalı” pankartı açıldı',b:'Kulübün en gürültülü tribünü bu hafta ilk kez sessiz kaldı. Pankart sonradan indirildi; ama fotoğrafı sabaha kadar elden ele dolaştı.'},
+ {id:'r_kale_ucuz',need:'kale_ucuz',gap:[1,2],cat:'mag',h:'Kale arkası kapış kapış: ucuz bilet tribünü doldurdu',b:'Gişe önündeki kuyruk maç başlamadan bir saat önce stadın köşesini dönmüştü. Biri “halkın biletine halk gelir” dedi.'},
+ {id:'r_bos',need:'bos_tribun',gap:[1,2],cat:'ana',prio:3,h:'Tribünler yarı boş: “Bilet fiyatlarını kim belirliyor?”',b:'Gişe görevlileri yarım kalan kuyruğu sayarken kulüp yönetimi “maç saati sorunuydu” dedi. Kimse inanmadı, kimse bunu yazmadı; sadece bu gazete yazdı.'},
+ {id:'r_dolu',need:'dolu_tribun',gap:[1,2],cat:'mag',h:'Stat doldu taştı: ayakta duracak yer bile kalmadı',b:'Gişe kuyruğu maç saatine kadar sürdü. Biletini son anda bulanlar “bu sefer şans bizdeydi” dedi.'}
 ];
 
 /* ====== DURUM UYARILARI ====== */
