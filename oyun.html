@@ -146,8 +146,8 @@ table.t img{width:calc(var(--u)*3);height:calc(var(--u)*3);vertical-align:middle
 .call{display:grid;grid-template-columns:30% 1fr;gap:calc(var(--u)*2.4);width:min(1100px,96vw);min-height:calc(var(--u)*46);padding:calc(var(--u)*2.6);border:1px solid #6d5427;box-shadow:0 0 0 4px #120c0a,0 30px 80px #000;background:linear-gradient(#0b0807e8,#0b0807d0),var(--img,none) center/cover,#15100c;color:var(--paper)}
 .call.g-yeralti{background:linear-gradient(#050303ee,#0a0504d8),var(--img,none) center/cover,#0e0807}
 .call .who{text-align:center;display:flex;flex-direction:column;align-items:center;gap:6px}
-.call .ph{flex:none;aspect-ratio:1;width:calc(var(--u)*17);height:calc(var(--u)*17);border-radius:50%;border:3px solid var(--brass);background:radial-gradient(circle at 35% 30%,#4a3d2e,#15100c);display:grid;place-items:center;box-shadow:0 10px 30px #000}
-.call .ph span{font:700 calc(var(--u)*6) Oswald,sans-serif;color:var(--brass);letter-spacing:.06em}
+.call .pho{flex:none;aspect-ratio:1;width:calc(var(--u)*17);height:calc(var(--u)*17);border-radius:50%;border:3px solid var(--brass);background:radial-gradient(circle at 35% 30%,#4a3d2e,#15100c);display:grid;place-items:center;box-shadow:0 10px 30px #000}
+.call .pho span{font:700 calc(var(--u)*6) Oswald,sans-serif;color:var(--brass);letter-spacing:.06em}
 .call .who b{font:700 calc(var(--u)*2.6) Oswald,sans-serif;letter-spacing:.04em}.call .who small{color:var(--ash)}.call .who .ty{color:var(--brass);font-style:italic}
 .call .rb2{font:500 calc(var(--u)*1.5) 'Share Tech Mono',monospace;border:1px solid #6d5427;padding:3px 10px;letter-spacing:.08em}
 .call .talk{display:flex;flex-direction:column;justify-content:space-between;gap:calc(var(--u)*2)}
@@ -161,6 +161,21 @@ table.t img{width:calc(var(--u)*3);height:calc(var(--u)*3);vertical-align:middle
 .np-tiny{text-align:center;font:italic calc(var(--u)*1.35) 'PT Serif',serif;margin-top:calc(var(--u)*1.2);border-top:1px dotted #241a1088;padding-top:6px;opacity:.8}
 .np-foot{grid-template-columns:1.5fr 1.3fr 1fr}
 @media (max-aspect-ratio:1/1){.call{grid-template-columns:1fr}}
+
+.subtabs{display:flex;gap:6px;margin-bottom:calc(var(--u)*1.4)}.subtabs button{flex:1;background:#1d1511;border:1px solid #3d3020;color:var(--ash);padding:calc(var(--u)*1.2);font:500 calc(var(--u)*1.9) Oswald,sans-serif;letter-spacing:.06em}.subtabs button.on{background:var(--accent);color:#fff;border-color:#fff3}
+.finrow{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*1.2)}
+table.fin th{text-align:left!important;color:var(--brass)}table.fin td:last-child{text-align:right}table.fin tr.sum td{border-top:1px solid #5a4520;font-weight:700}table.fin tr.net td{color:var(--accent-l);font-weight:700;font-size:1.1em}
+.mbars{display:flex;gap:calc(var(--u)*2);align-items:flex-end}.mbars>div{flex:1;text-align:center}.mb{display:flex;align-items:flex-end;gap:3px;height:calc(var(--u)*11)}.mb i{flex:1;display:block;min-height:2px}
+.stad{display:grid;grid-template-columns:1fr 1.15fr;gap:calc(var(--u)*2.2)}.stinfo{margin-bottom:calc(var(--u)*1)}
+.stadium{display:grid;grid-template-columns:1fr 3.2fr 1fr;grid-template-rows:1.1fr 3fr .7fr 1.1fr;gap:5px;aspect-ratio:1.35}
+.stadium>div{display:grid;place-items:center;text-align:center;border:1px solid #0008;font-size:calc(var(--u)*1.6);border-radius:3px;padding:4px}.stadium b{display:block;font:700 calc(var(--u)*1.7) Oswald,sans-serif}
+.st-T{grid-column:2;grid-row:1}.st-L{grid-column:1;grid-row:2}.st-R{grid-column:3;grid-row:2}.st-P{grid-column:2;grid-row:2;background:#1f4a2a;font:700 calc(var(--u)*2.4) Oswald,sans-serif;letter-spacing:.3em;color:#8fbf8f66}.st-V{grid-column:2;grid-row:3}.st-B{grid-column:2;grid-row:4}
+.prices{display:flex;flex-direction:column;gap:calc(var(--u)*1)}.pr{background:#0b0807b8;border-left:3px solid var(--brass);padding:calc(var(--u)*1) calc(var(--u)*1.4)}
+.prh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.prh b{font:700 calc(var(--u)*2) Oswald,sans-serif;color:var(--brass)}.prh span{color:var(--ash)}.prh i{font-size:.85em;color:var(--ash);font-style:normal}
+.prs{display:flex;align-items:center;gap:12px}.prs input{flex:1;accent-color:var(--accent-l);height:calc(var(--u)*3)}.prs b{min-width:calc(var(--u)*9);text-align:right}
+.prn{font-size:calc(var(--u)*1.7)}.prn small{color:var(--ash)}.tot{font-size:calc(var(--u)*1.8)}
+.call .talk{justify-content:flex-start}.call .spk{min-height:calc(var(--u)*13)}.call .who{justify-content:flex-start}
+@media (max-aspect-ratio:1/1){.stad,.finrow{grid-template-columns:1fr}}
 @media (max-aspect-ratio:1/1){.makam{grid-template-columns:1fr;grid-template-rows:3fr 2fr}.stats{grid-template-columns:repeat(2,1fr)}#hud{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -227,9 +242,50 @@ function stepMarket(){if(!S.mkt)initMarket();const R=rng(hash('m'+S.day+S.club))
  m.dv=dv*100;m.dk=dk*100;m.da=da*100;const band=S.tension<35?'low':S.tension<65?'mid':'high';m.reason=rs||pick(CNT.MKT.reasons[band],R);S.shock=(S.shock||[]).filter(s=>S.day-s.day<=3)}
 function fx(f,mem){if(!f)f={};const cap=C.caps||{};
  for(const k of['yonetim','taraftar','hukumet','mafya']){if(f[k]){let v=S.stats[k]+f[k];if(k==='hukumet'&&cap.government)v=Math.min(v,cap.government);if(k==='mafya'&&cap.mafia)v=Math.min(v,cap.mafia);S.stats[k]=Math.max(0,Math.min(100,v))}}
- if(f.para)S.money+=f.para;if(mem)S.memory.push({day:S.day,text:mem});save();hud();checkEnd()}
+ if(f.para){S.money+=f.para;addLed(f.para>0?'Diğer gelirler':'Karar giderleri',f.para,mem)}if(mem)S.memory.push({day:S.day,text:mem});save();hud();checkEnd()}
 const END={yonetim:['Yönetim kurulu seni azletti','Kurul olağanüstü toplandı ve görevden alındın.'],taraftar:['Taraftar isyanı','Tribünler boşaldı, sokaklar doldu. Kulüp binası kuşatıldı.'],hukumet:['Tasfiye','Hükümet seni görevden aldı ve kulübe kayyum atadı.'],mafya:['Çete hesaplaşması','Dostlarını kaybettin, kimse seni korumuyor.']};
 function checkEnd(){for(const k in END)if(S.stats[k]<=0){modal(`<h2>${END[k][0]}</h2><p>${END[k][1]}</p><div class="btns"><button class="btn pri" onclick="localStorage.removeItem('${KEY}');location.href='index.html'">Yeniden başla</button></div>`);return true}}
+/* ---------- maliye: defter, aylık giderler, stadyum ve bilet ---------- */
+function addLed(c,a,n){S.ledger=S.ledger||[];S.ledger.push({d:S.day,c,a:Math.round(a),n:n||''});if(S.ledger.length>900)S.ledger.splice(0,300)}
+function monthlyCosts(){const w=Math.round((C.capacity*7+C.development*2500)/1000)*1000,f=Math.round(C.capacity*1.4/100)*100,o=Math.round((20000+C.development*600)*(.8+rng(hash('o'+S.day+S.club))()*.4)/1000)*1000;
+ [['Maaşlar',w],['Tesis bakımı',f],['Diğer giderler',o]].forEach(([c,a])=>{S.money-=a;addLed(c,-a,'Aylık')})}
+const mStart=d=>d-(dateOf(d).getUTCDate()-1);
+function ledSum(from,to){const o={in:{},out:{}};(S.ledger||[]).filter(e=>e.d>=from&&e.d<=to).forEach(e=>{const t=e.a>=0?'in':'out';o[t][e.c]=(o[t][e.c]||0)+Math.abs(e.a)});return o}
+const SEC=[{k:'kale',n:'Kale arkası',share:.30,base:6,fill:.95,el:1.2,d:'Fanatik, ucuz, gürültülü. Fiyata çok duyarlı.'},{k:'maraton',n:'Maraton',share:.35,base:12,fill:.82,el:1.0,d:'Ana taraftar kitlesi. Dengeli.'},{k:'kapali',n:'Kapalı tribün',share:.28,base:18,fill:.62,el:1.3,d:'Konforlu, pahalıya karşı hassas.'},{k:'vip',n:'VIP loca',share:.07,base:60,fill:.38,el:.55,d:'Bakanlık ve iş dünyası. Hükümet ilişkisi doluluğu etkiler.'}];
+const refPrice=s=>Math.round(s.base*(.7+C.development/200)*10)/10;
+function prices(){if(!S.prices){S.prices={};SEC.forEach(s=>S.prices[s.k]=Math.round(refPrice(s)))}return S.prices}
+function nextHome(){for(let r=S.played;r<FX.length;r++){const m=FX[r].find(x=>x.includes(S.club));if(m[0]===S.club)return{r,opp:byId[m[1]],day:matchDay(r)}}return null}
+function oppFactor(opp){const d=(C.rivals||[]).some(r=>r.id===opp.id)?1.25:1,r=Math.pow(strength(opp)/strength(C),.6);return d*Math.max(.85,Math.min(1.2,r))}
+function attend(pr,opp,R){const cap=C.capacity,mood=.55+S.stats.taraftar/100*.9,of=oppFactor(opp);
+ return SEC.map(s=>{const ref=refPrice(s),seats=Math.round(cap*s.share);let f=s.fill*mood*of*Math.pow(Math.max(.2,pr[s.k]/ref),-s.el);if(s.k==='vip')f*=.6+S.stats.hukumet/100*.6;if(R)f*=1+(R()-.5)*.08;f=Math.max(.03,Math.min(1,f));
+  return Object.assign({},s,{ref,seats,fill:f,sold:Math.round(seats*f),rev:Math.round(seats*f*pr[s.k])})})}
+function ticketFx(att){const o={taraftar:0,yonetim:0},pr=prices();att.forEach(a=>{const r=pr[a.k]/a.ref;
+ if(a.k==='kale'){if(r>1.35){o.taraftar-=2;setFlag('kale_zam')}else if(r<.85&&a.fill>=.95){o.taraftar+=1;setFlag('kale_ucuz')}}
+ if(a.k==='maraton'&&r>1.5)o.taraftar-=1;if(a.k==='vip'&&r<.6)o.yonetim-=1});
+ const tot=att.reduce((a,x)=>a+x.sold,0)/C.capacity;if(tot<.45){o.yonetim-=1;setFlag('bos_tribun')}else if(tot>.97){o.taraftar+=1;setFlag('dolu_tribun')}return o}
+let finSub='ozet';
+function finHTML(){const T=[['ozet','Özet'],['stad','Stadyum ve bilet'],['sponsor','Sponsorlar'],['magaza','Mağaza']];
+ const body=finSub==='ozet'?ozetHTML():finSub==='stad'?stadHTML():`<div class="soon" style="padding:calc(var(--u)*8)"><div><b>${T.find(t=>t[0]===finSub)[1].toUpperCase()}</b>Bu bölüm yarın yapılacak.</div></div>`;
+ return`<div class="page"><div class="subtabs">${T.map(t=>`<button class="${t[0]===finSub?'on':''}" onclick="finSub='${t[0]}';render()">${t[1]}</button>`).join('')}</div>${body}</div>`}
+function ozetHTML(){const ms=mStart(S.day),m=ledSum(ms,S.day),s=ledSum(0,S.day),tot=o=>Object.values(o).reduce((a,b)=>a+b,0);
+ const tbl=(o,t)=>Object.keys(o).length?Object.entries(o).map(([k,v])=>`<tr><td>${k}</td><td>${money(v)}</td></tr>`).join(''):`<tr><td colspan="2" style="color:var(--ash)">Kayıt yok.</td></tr>`;
+ const col=(t,L)=>`<div class="card"><h3>${t}</h3><table class="t fin"><tr><th colspan="2">GELİRLER</th></tr>${tbl(L.in)}<tr class="sum"><td>Toplam gelir</td><td>${money(tot(L.in))}</td></tr><tr><th colspan="2">GİDERLER</th></tr>${tbl(L.out)}<tr class="sum"><td>Toplam gider</td><td>${money(tot(L.out))}</td></tr><tr class="net"><td>NET</td><td>${money(tot(L.in)-tot(L.out))}</td></tr></table></div>`;
+ const fixed=Math.round((C.capacity*7+C.development*2500)/1000)*1000+Math.round(C.capacity*1.4/100)*100;
+ const bars=[...Array(6)].map((_,i)=>{const a=ms-(5-i)*30,b=Math.max(0,a),st=mStart(b),en=i===5?S.day:mStart(b+31)-1,L=ledSum(st,en);return[AY[dateOf(st).getUTCMonth()].slice(0,3),tot(L.in),tot(L.out)]});
+ const mx=Math.max(1,...bars.map(b=>Math.max(b[1],b[2])));
+ return`<div class="finrow">${col('BU AY',m)}${col('SEZON',s)}</div><div class="card" style="margin-top:calc(var(--u)*1.2)"><h3>AYLIK DEĞİŞMEZ GİDER TAHMİNİ: ${money(fixed)} Draz (maaş + tesis, her ayın 1’inde kesilir)</h3><div class="mbars">${bars.map(b=>`<div><div class="mb"><i style="height:${b[1]/mx*100}%;background:var(--brass)"></i><i style="height:${b[2]/mx*100}%;background:var(--accent)"></i></div><small>${b[0]}</small></div>`).join('')}</div></div>`}
+function stadHTML(){const nh=nextHome(),pr=prices();S.draft=S.draft||Object.assign({},pr);
+ if(!nh)return'<p>Sezonda iç saha maçı kalmadı.</p>';
+ return`<div class="stad"><div><div class="stinfo">Sıradaki iç saha maçı: <b>${nh.opp.name}</b> · ${full(nh.day)}${(C.rivals||[]).some(r=>r.id===nh.opp.id)?' · <b style="color:var(--accent-l)">DERBİ</b>':''}</div>
+ <div class="stadium" id="stadium"><div class="st-L" id="d_kale1"></div><div class="st-T" id="d_maraton"></div><div class="st-R" id="d_kale2"></div><div class="st-P">SAHA</div><div class="st-V" id="d_vip"></div><div class="st-B" id="d_kapali"></div></div></div>
+ <div class="prices">${SEC.map(s=>`<div class="pr"><div class="prh"><b>${s.n}</b><span>${Math.round(C.capacity*s.share).toLocaleString('tr-TR')} koltuk</span><i>${s.d}</i></div>
+  <div class="prs"><input type="range" min="1" max="${Math.round(refPrice(s)*3)}" step="1" value="${S.draft[s.k]}" oninput="S.draft['${s.k}']=+this.value;stadUp()"><b id="p_${s.k}"></b></div><div class="prn" id="n_${s.k}"></div></div>`).join('')}
+  <div class="card tot" id="tot"></div><div class="btns"><button class="btn" onclick="S.draft=Object.assign({},prices());render()">Sıfırla</button><button class="btn pri" onclick="S.prices=Object.assign({},S.draft);save();addLed('Karar',0,'');render();toastMsg('Yeni bilet fiyatları uygulandı.')">Fiyatları uygula</button></div></div></div>`}
+function stadUp(){const nh=nextHome();if(!nh)return;const att=attend(S.draft,nh.opp,null),cur=attend(prices(),nh.opp,null);let tr=0,ts=0,cr=0;
+ att.forEach((a,i)=>{tr+=a.rev;ts+=a.sold;cr+=cur[i].rev;const p=$('p_'+a.k);if(p)p.textContent=S.draft[a.k]+' Draz';const n=$('n_'+a.k);if(n)n.innerHTML=`Doluluk <b>%${Math.round(a.fill*100)}</b> · ${a.sold.toLocaleString('tr-TR')} kişi · <b>${money(a.rev)}</b> Draz <small>(adil fiyat: ${a.ref})</small>`;
+  const col=`hsl(${Math.round(a.fill*115)} 55% 30%)`;[a.k==='kale'?'d_kale1':'d_'+a.k,...(a.k==='kale'?['d_kale2']:[])].forEach(id=>{const e=$(id);if(e){e.style.background=col;e.innerHTML=`<b>${a.n}</b><small>%${Math.round(a.fill*100)}</small>`}})});
+ const t=$('tot');if(t)t.innerHTML=`<b>Beklenen seyirci:</b> ${ts.toLocaleString('tr-TR')} / ${C.capacity.toLocaleString('tr-TR')} (%${Math.round(ts/C.capacity*100)}) · <b>Bilet geliri:</b> ${money(tr)} Draz <span style="color:${tr>=cr?'#9fd18a':'#f0b2a8'}">(${tr>=cr?'+':''}${money(tr-cr)} şu anki fiyatlara göre)</span>`}
+function toastMsg(t){const e=document.createElement('div');e.className='toast';e.style.display='block';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
 /* ---------- gazete ---------- */
 const nf=(x,d)=>x.toFixed(d==null?1:d).replace('.',',');
 const dl=x=>Math.abs(x)<.05?'■ %0,0':(x>0?'▲ %':'▼ %')+nf(Math.abs(x),1);
@@ -374,7 +430,7 @@ function startCall(c){const v=relOf(c.id),t=v>=65?0:v>=35?1:2,sc=callScn(c),grp=
  const open=c.club?(CNT.CALLS.open[c.club.president.type]||CNT.CALLS.open['Temkinli memur']||['Buyurun.','Buyurun.','Buyurun.'])[t]:CNT.CALLS.openFixed[c.id][t];
  const chs=sc?sc.ch:[{t:'Nasılsın, işler nasıl?',re:pick(CNT.CALLS.chat[grp],R),rd:1,small:1},{t:'Son durum nedir?',re:take('ru'+grp,CNT.CALLS.rumor[grp],1,R)[0].h,rd:0,small:1},{t:'Görüşürüz.',end:1}];
  CALL={c,sc,grp,chs,v};const p=c.club&&c.club.president;
- modal(`<div class="pclose"><button onclick="closeModal();render()">HATTI KAPAT ✕</button></div><div class="call g-${grp}" style="--img:url(gorusme_${grp}.jpg)"><div class="who"><div class="ph"><span>${initials(c.who)}</span></div><b>${c.who}</b><small>${c.n}</small><div class="rb2">İLİŞKİ %${v} · ${TIER(v)}</div>${p?`<small class="ty">${p.type}</small>`:''}</div>
+ modal(`<div class="pclose"><button onclick="closeModal();render()">HATTI KAPAT ✕</button></div><div class="call g-${grp}" style="--img:url(gorusme_${grp}.jpg)"><div class="who"><div class="pho"><span>${initials(c.who)}</span></div><b>${c.who}</b><small>${c.n}</small><div class="rb2">İLİŞKİ %${v} · ${TIER(v)}</div>${p?`<small class="ty">${p.type}</small>`:''}</div>
   <div class="talk"><div class="spk"><small>${c.who.toLocaleUpperCase('tr')}</small><p id="ctext"></p><p class="note" id="cnote"></p></div><div class="btns col" id="cch"></div></div></div>`,'bare');
  say(open,sc?'İSTEĞİ: '+sc.text:'',chs)}
 function say(text,note,chs){const tx=$('ctext'),nt=$('cnote'),ch=$('cch');if(!tx)return;clearInterval(window.__tw);ch.innerHTML='';ch.style.visibility='hidden';nt.textContent='';tx.textContent='';let i=0;
@@ -396,10 +452,11 @@ function resolveV(i){const c=S.visitor.ch[i];setFlag(c.tag);relAdd(S.visitor.cid
 function endDay(){if(checkEnd())return;const nx=nextMatch();
  if(nx&&S.day===nx.day){const res=simRound(nx.r);S.results[nx.r]=res;const m=res.find(x=>x.includes(S.club)),mine=m[0]===S.club,gf=mine?m[2]:m[3],ga=mine?m[3]:m[2];S.played++;S.winRun=gf>ga?(S.winRun||0)+1:0;S.lossRun=gf<ga?(S.lossRun||0)+1:0;
   const w=gf>ga?['GALİBİYET',{taraftar:3,yonetim:1}]:gf<ga?['MAĞLUBİYET',{taraftar:-3,yonetim:-2}]:['BERABERLİK',{}];
-  const bilet=m[0]===S.club?80000+Math.round(C.development*1200):0;
-  fx(Object.assign({para:bilet},w[1]),`${byId[m[0]].name} ${m[2]}-${m[3]} ${byId[m[1]].name} (${w[0].toLowerCase()})`);
-  modal(`<h2>${w[0]}</h2><div class="vs"><div><img src="logo_${m[0]}.png" alt=""><br>${byId[m[0]].name}</div><div style="font-size:calc(var(--u)*6)">${m[2]} – ${m[3]}</div><div><img src="logo_${m[1]}.png" alt=""><br>${byId[m[1]].name}</div></div>${bilet?`<p style="text-align:center;margin-top:12px">Bilet geliri: ${money(bilet)} Draz</p>`:''}<div class="btns"><button class="btn pri" onclick="closeModal();render()">Devam</button></div>`);return}
- S.day++;const R=rng(hash('d'+S.day+S.club));stepMarket();scheduleEvents(R);if(S.day%30===0)Object.keys(S.seen).forEach(k=>{if(S.day-S.seen[k]>300)delete S.seen[k]});
+  let bilet=0,att=null;const ef=Object.assign({},w[1]);if(m[0]===S.club){att=attend(prices(),byId[m[1]],rng(hash('a'+S.day+S.club)));bilet=att.reduce((a,x)=>a+x.rev,0);S.money+=bilet;addLed('Bilet',bilet,'Maç geliri');const te=ticketFx(att);Object.keys(te).forEach(k=>ef[k]=(ef[k]||0)+te[k])}
+  const seyirci=att?att.reduce((a,x)=>a+x.sold,0):0;
+  fx(ef,`${byId[m[0]].name} ${m[2]}-${m[3]} ${byId[m[1]].name} (${w[0].toLowerCase()})`);
+  modal(`<h2>${w[0]}</h2><div class="vs"><div><img src="logo_${m[0]}.png" alt=""><br>${byId[m[0]].name}</div><div style="font-size:calc(var(--u)*6)">${m[2]} – ${m[3]}</div><div><img src="logo_${m[1]}.png" alt=""><br>${byId[m[1]].name}</div></div>${bilet?`<p style="text-align:center;margin-top:12px">Seyirci: ${seyirci.toLocaleString('tr-TR')} (%${Math.round(seyirci/C.capacity*100)}) · Bilet geliri: ${money(bilet)} Draz</p>`:''}<div class="btns"><button class="btn pri" onclick="closeModal();render()">Devam</button></div>`);return}
+ S.day++;if(dateOf(S.day).getUTCDate()===1)monthlyCosts();const R=rng(hash('d'+S.day+S.club));stepMarket();scheduleEvents(R);if(S.day%30===0)Object.keys(S.seen).forEach(k=>{if(S.day-S.seen[k]>300)delete S.seen[k]});
  save();render()}
 /* ---------- ekranlar ---------- */
 function hud(){const s=S.stats,nx=nextMatch(),wk=Math.min(S.played+1,FX.length);
@@ -424,6 +481,7 @@ function render(){hud();const el=$('screen');
  else if(tab==='lig'){const tb=table();el.innerHTML=`<div class="page"><h2>Drazovya ${C.league}. Lig</h2><table class="t"><tr><th>#</th><th></th><th>Kulüp</th><th>O</th><th>G</th><th>B</th><th>M</th><th>Av</th><th>P</th></tr>${tb.map((x,i)=>`<tr class="${x.c.id===S.club?'me':''}"><td>${i+1}</td><td><img src="logo_${x.c.id}.png" alt=""></td><td>${x.c.name}</td><td>${x.o}</td><td>${x.g}</td><td>${x.b}</td><td>${x.m}</td><td>${x.av>0?'+':''}${x.av}</td><td><b>${x.p}</b></td></tr>`).join('')}</table></div>`}
  else if(tab==='iliski'){const s=S.stats,c=(l,ic,k,n)=>`<div class="card"><h3>${l}</h3><img src="ico_${ic}.png" alt=""><b>%${s[k]}</b><div class="bar"><i style="width:${s[k]}%"></i></div><small>${s[k]>=65?'Sıcak':s[k]>=35?'Gergin':'Kritik'}</small></div>`;
   el.innerHTML=`<div class="page"><h2>İlişkiler</h2><div class="rel">${c('MAFYA','mafya','mafya')}${c('HÜKÜMET','devlet','hukumet')}${c('TARAFTAR','taraftar','taraftar')}${c('YÖNETİM','polis','yonetim')}</div><div class="card"><h3>SON GELİŞMELER</h3><ul class="agenda" style="padding:0;margin:0">${S.memory.slice(-7).reverse().map(m=>`<li>${fmt(m.day)} – ${m.text}</li>`).join('')}</ul></div></div>`}
+ else if(tab==='maliye'){el.innerHTML=finHTML();if(finSub==='stad')stadUp()}
  else{const n=TABS.find(t=>t[0]===tab)[1];el.innerHTML=`<div class="page soon"><div><b>${n.toUpperCase()}</b>Bu ekran sıradaki adımlarda yapılacak.</div></div>`}}
 function endDay2(){S.day++;save();render()}
 function settings(){modal(`<h2>Ayarlar</h2><p>Kayıt otomatik tutuluyor.</p><div class="btns"><button class="btn" onclick="location.href='index.html'">Kulüp seçimine dön</button><button class="btn" onclick="if(confirm('Kayıt silinsin mi?')){localStorage.removeItem('${KEY}');location.href='index.html'}">Yeni oyun</button><button class="btn pri" onclick="closeModal()">Kapat</button></div>`)}
