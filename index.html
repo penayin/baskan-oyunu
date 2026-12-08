@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=PT+Serif:wght@400;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#120c0a;--blood:#8f1d18;--brass:#c9a24b;--paper:#e9dcc0;--ash:#9a8f80;--green:#4d7a3e;--u:min(1vh,.9vw)}
+:root{--ink:#120c0a;--blood:#8f1d18;--brass:#c9a24b;--paper:#e9dcc0;--ash:#9a8f80;--green:#4d7a3e;--u:max(min(1vh,.9vw),5.6px)}
 *{box-sizing:border-box}
 html,body{height:100%;margin:0;overflow:hidden;background:var(--ink)}
 body{color:var(--paper);font:400 calc(var(--u)*1.9)/1.35 'PT Serif',Georgia,serif;
@@ -70,12 +70,18 @@ main{display:grid;grid-template-columns:minmax(0,38fr) minmax(0,62fr);gap:calc(v
 .go{margin-top:auto;align-self:flex-end;border:0;cursor:pointer;color:var(--paper);font:700 calc(var(--u)*2.4) Oswald,sans-serif;letter-spacing:.1em;padding:calc(var(--u)*2) calc(var(--u)*5);background:url(ui_bar_red.png) center/100% 100% no-repeat}
 .toast{position:fixed;left:50%;bottom:6%;transform:translateX(-50%);background:#0b0706;border:1px solid var(--brass);padding:10px 18px;border-radius:3px;display:none;z-index:6}
 @media (max-aspect-ratio:1/1){main{grid-template-columns:1fr;grid-template-rows:36fr 64fr}.ttl small{display:none}.tabs{width:55%}.stats,.info{grid-template-columns:1fr}}
+
+#yatay{display:none;position:fixed;inset:0;background:#0b0706;z-index:99;color:#e9dcc0;place-items:center;text-align:center;font:700 7vw/1.3 Oswald,sans-serif;letter-spacing:.06em;padding:8vw}
+#yatay i{display:block;font-style:normal;font-size:16vw;color:#c9a24b;margin-bottom:2vw}
+@media (orientation:portrait){#yatay{display:grid}}
+@media (max-height:560px){header{gap:6px}.ttl img{height:calc(var(--u)*6)}.ttl small{display:none}.tab{padding:calc(var(--u)*1) 4px}.hist,.notes{display:none}.go{position:sticky;bottom:4px;padding:calc(var(--u)*1.2) calc(var(--u)*3);font-size:calc(var(--u)*2)}.top img{width:calc(var(--u)*9);height:calc(var(--u)*9)}}
 :focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 #detail{transition:opacity .12s}#detail.sw{opacity:.0}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
+<div id="yatay"><div><i>↻</i>Lütfen cihazınızı<br>YATAY çevirin</div></div>
 <header>
   <div class="ttl"><img src="ui_banner.png" alt=""><div><h1>DRAZOVYA</h1><small>KULÜP SEÇİMİ</small></div></div>
   <div class="tabs" role="group" aria-label="Lig">
