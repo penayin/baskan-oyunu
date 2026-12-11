@@ -166,20 +166,27 @@ table.t img{width:calc(var(--u)*3);height:calc(var(--u)*3);vertical-align:middle
 .finrow{display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*1.2)}
 table.fin th{text-align:left!important;color:var(--brass)}table.fin td:last-child{text-align:right}table.fin tr.sum td{border-top:1px solid #5a4520;font-weight:700}table.fin tr.net td{color:var(--accent-l);font-weight:700;font-size:1.1em}
 .mbars{display:flex;gap:calc(var(--u)*2);align-items:flex-end}.mbars>div{flex:1;text-align:center}.mb{display:flex;align-items:flex-end;gap:3px;height:calc(var(--u)*11)}.mb i{flex:1;display:block;min-height:2px}
-.stad{display:grid;grid-template-columns:1fr 1.15fr;gap:calc(var(--u)*2.2)}.stinfo{margin-bottom:calc(var(--u)*1)}
-.stadium{display:grid;grid-template-columns:1fr 3.2fr 1fr;grid-template-rows:1.1fr 3fr .7fr 1.1fr;gap:5px;aspect-ratio:1.35}
-.stadium>div{display:grid;place-items:center;text-align:center;border:1px solid #0008;font-size:calc(var(--u)*1.6);border-radius:3px;padding:4px}.stadium b{display:block;font:700 calc(var(--u)*1.7) Oswald,sans-serif}
-.st-T{grid-column:2;grid-row:1}.st-L{grid-column:1;grid-row:2}.st-R{grid-column:3;grid-row:2}.st-P{grid-column:2;grid-row:2;background:#1f4a2a;font:700 calc(var(--u)*2.4) Oswald,sans-serif;letter-spacing:.3em;color:#8fbf8f66}.st-V{grid-column:2;grid-row:3}.st-B{grid-column:2;grid-row:4}
-.prices{display:flex;flex-direction:column;gap:calc(var(--u)*1)}.pr{background:#0b0807b8;border-left:3px solid var(--brass);padding:calc(var(--u)*1) calc(var(--u)*1.4)}
-.prh{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.prh b{font:700 calc(var(--u)*2) Oswald,sans-serif;color:var(--brass)}.prh span{color:var(--ash)}.prh i{font-size:.85em;color:var(--ash);font-style:normal}
-.prs{display:flex;align-items:center;gap:12px}.prs input{flex:1;accent-color:var(--accent-l);height:calc(var(--u)*3)}.prs b{min-width:calc(var(--u)*9);text-align:right}
-.prn{font-size:calc(var(--u)*1.7)}.prn small{color:var(--ash)}.tot{font-size:calc(var(--u)*1.8)}
-.call .talk{justify-content:flex-start}.call .spk{min-height:calc(var(--u)*13)}.call .who{justify-content:flex-start}
-.spw{display:grid;grid-template-columns:1.25fr 1fr;gap:calc(var(--u)*2)}.spw .col{display:flex;flex-direction:column;gap:calc(var(--u)*1.2)}.spw h4{margin:0 0 calc(var(--u)*.6);font:500 calc(var(--u)*1.7) Oswald,sans-serif;letter-spacing:.08em;color:var(--ash)}
-.sp b.nm{display:block;font:700 calc(var(--u)*2.3) Oswald,sans-serif;color:var(--paper)}.sp .kind{font-size:calc(var(--u)*1.6);color:var(--accent-l)}.sp p{margin:calc(var(--u)*.8) 0;font:400 calc(var(--u)*1.8)/1.4 'PT Serif',serif;color:var(--paper)}.sp .snum{font-size:calc(var(--u)*1.8);color:var(--brass)}.sp .efx{font-size:calc(var(--u)*1.6);color:var(--ash);margin-top:calc(var(--u)*.4)}.sp .btns{margin-top:calc(var(--u)*1)}
-.sp.act{border-color:var(--accent)}.spsum{font-size:calc(var(--u)*1.8);color:var(--brass);margin-bottom:calc(var(--u)*1.2)}
-@media (max-aspect-ratio:1/1){.spw{grid-template-columns:1fr}}
-@media (max-aspect-ratio:1/1){.stad,.finrow{grid-template-columns:1fr}}
+.stinfo{margin-bottom:calc(var(--u)*1)}.stad2{display:grid;grid-template-columns:1.1fr 1fr;gap:calc(var(--u)*2.2);align-items:start}.sdwrap{display:flex;justify-content:center}
+.sd{position:relative;height:calc(var(--u)*46);aspect-ratio:1.5;max-width:100%;background:radial-gradient(ellipse at center,#2b2118,#0d0907 75%);border:1px solid #3d3020;border-radius:calc(var(--u)*5)}
+.sd>*{position:absolute}.pitch{left:21%;top:25%;width:58%;height:48%;background:repeating-linear-gradient(90deg,#255c33 0 7.1%,#1e4e2b 7.1% 14.2%);border:2px solid #d8e0cc55}
+.pitch i{position:absolute;border:2px solid #d8e0cc55}.pitch .hl{left:50%;top:0;bottom:0;border-width:0 0 0 2px}.pitch .cc{left:50%;top:50%;width:24%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%}.pitch .pb{top:27%;height:46%;width:15%}.pitch .pb.a{left:0;border-left:0}.pitch .pb.b{right:0;border-right:0}
+.stand{display:grid;place-items:center;cursor:pointer;text-align:center;color:#fff;background:linear-gradient(var(--dir,90deg),var(--c,#444) calc(var(--f,0)*1%),#251c14 calc(var(--f,0)*1%));transition:filter .15s}.stand::after{content:"";position:absolute;inset:0;background:radial-gradient(#0007 1px,transparent 1.6px) 0 0/calc(var(--u)*.9) calc(var(--u)*.9);pointer-events:none}
+.stand span{position:relative;z-index:1;text-shadow:0 1px 2px #000}.stand b{display:block;font:700 calc(var(--u)*1.7) Oswald,sans-serif;letter-spacing:.04em}.stand small{display:block;font-size:calc(var(--u)*1.45)}
+.stand:hover{filter:brightness(1.2)}.stand.on{filter:brightness(1.35);box-shadow:inset 0 0 0 calc(var(--u)*.4) var(--brass)}
+.sT{left:11%;top:4%;width:78%;height:19%;clip-path:polygon(4% 100%,0 0,100% 0,96% 100%)}
+.sB{left:11%;top:82%;width:78%;height:14%;clip-path:polygon(0 100%,4% 0,96% 0,100% 100%)}
+.sV{left:30%;top:75.5%;width:40%;height:5.5%;--c:#c9a24b;clip-path:polygon(2% 100%,0 0,100% 0,98% 100%)}.sV span b{font-size:calc(var(--u)*1.35)}.sV small{display:none}
+.sL{--dir:0deg;left:3%;top:22%;width:16.5%;height:56%;clip-path:polygon(0 6%,100% 0,100% 100%,0 94%)}.sR{--dir:0deg;right:3%;top:22%;width:16.5%;height:56%;clip-path:polygon(0 0,100% 6%,100% 94%,0 100%)}
+.sL span,.sR span{writing-mode:vertical-rl}.sL span{transform:rotate(180deg)}
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-bottom:calc(var(--u)*1)}.chip{background:#1d1511;border:1px solid #3d3020;padding:calc(var(--u)*.7) 2px;color:var(--ash);text-align:center;line-height:1.25}.chip b{display:block;font:500 calc(var(--u)*1.5) Oswald,sans-serif;letter-spacing:.04em}.chip span{display:block;font-size:calc(var(--u)*1.3)}.chip.on{background:var(--accent);border-color:#fff3;color:#fff}
+.cp .cph{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.cp .cph b{font:700 calc(var(--u)*2.4) Oswald,sans-serif;color:var(--brass);letter-spacing:.06em}.cp .cph span{color:var(--ash);font-size:calc(var(--u)*1.5)}.cpd{font-size:calc(var(--u)*1.5);color:var(--ash);margin:calc(var(--u)*.4) 0 calc(var(--u)*1)}
+.pstep{display:grid;grid-template-columns:1fr 1fr 2.6fr 1fr 1fr;gap:calc(var(--u)*.7);align-items:stretch}.pm{background:#2a2016;border:1px solid #6d5427;color:var(--paper);font:700 calc(var(--u)*2.2) Oswald,sans-serif;min-height:calc(var(--u)*5.6);border-radius:2px;padding:0}.pm:active{background:var(--accent);border-color:#fff3}
+.pv{text-align:center;background:#0b0807;border:1px solid #3d3020;display:flex;flex-direction:column;justify-content:center;padding:2px}.pv b{font:700 calc(var(--u)*2.6) Oswald,sans-serif;color:var(--paper);line-height:1.1;white-space:nowrap}.pv small{font-size:calc(var(--u)*1.25)}
+.rng{position:relative;margin-top:calc(var(--u)*.9)}.rng input{width:100%;accent-color:var(--accent-l);height:calc(var(--u)*2.6);margin:0}.rng .fair{position:absolute;top:0;bottom:0;width:2px;background:var(--brass);opacity:.8;pointer-events:none}.fairl{font-size:calc(var(--u)*1.4);color:var(--brass);margin-bottom:calc(var(--u)*.6)}.fairl span{font-weight:700}
+.gauge .gb{height:calc(var(--u)*1.4);background:#251c14;border:1px solid #3d3020}.gauge .gb i{display:block;height:100%;width:0;transition:width .15s}.gauge span{display:block;font-size:calc(var(--u)*1.6);margin-top:calc(var(--u)*.4)}
+.tot{font-size:calc(var(--u)*1.6)}.hint{margin-top:calc(var(--u)*.4);font-size:calc(var(--u)*1.4)}.hint.bad{color:#f0b2a8}.hint.ok{color:#9fd18a}.ctl>.card{margin-bottom:calc(var(--u)*1)}
+@media (max-height:560px){.sd{height:calc(var(--u)*36)}.cpd{display:none}.pm{min-height:calc(var(--u)*4.6)}}
+@media (max-aspect-ratio:1/1){.stad2,.finrow{grid-template-columns:1fr}}
 
 #yatay{display:none;position:fixed;inset:0;background:#0b0706;z-index:99;color:#e9dcc0;place-items:center;text-align:center;font:700 7vw/1.3 Oswald,sans-serif;letter-spacing:.06em;padding:8vw}
 #yatay i{display:block;font-style:normal;font-size:16vw;color:#c9a24b;margin-bottom:2vw}
@@ -346,17 +353,38 @@ function ozetHTML(){const ms=mStart(S.day),m=ledSum(ms,S.day),s=ledSum(0,S.day),
  const bars=[...Array(6)].map((_,i)=>{const a=ms-(5-i)*30,b=Math.max(0,a),st=mStart(b),en=i===5?S.day:mStart(b+31)-1,L=ledSum(st,en);return[AY[dateOf(st).getUTCMonth()].slice(0,3),tot(L.in),tot(L.out)]});
  const mx=Math.max(1,...bars.map(b=>Math.max(b[1],b[2])));
  return`<div class="finrow">${col('BU AY',m)}${col('SEZON',s)}</div><div class="card" style="margin-top:calc(var(--u)*1.2)"><h3>AYLIK DEĞİŞMEZ GİDER TAHMİNİ: ${money(fixed)} Draz (maaş + tesis, her ayın 1’inde kesilir)</h3><div class="mbars">${bars.map(b=>`<div><div class="mb"><i style="height:${b[1]/mx*100}%;background:var(--brass)"></i><i style="height:${b[2]/mx*100}%;background:var(--accent)"></i></div><small>${b[0]}</small></div>`).join('')}</div></div>`}
+let selSec='maraton';
+const SCOL={kale:'Kale arkası',maraton:'Maraton',kapali:'Kapalı',vip:'VIP'};
+function stepOf(s){return refPrice(s)>=30?[2,10]:[1,5]}
+function priceTone(r){return r<.7?['Çok ucuz','#8fd0ff']:r<.95?['Ucuz','#9fd18a']:r<=1.1?['Adil','#e9dcc0']:r<=1.4?['Pahalı','#f0c27a']:['Çok pahalı','#f0a090']}
+function setSec(k){selSec=k;render()}
+function setP(v){const s=SEC.find(x=>x.k===selSec);S.draft[s.k]=Math.max(1,Math.min(Math.round(refPrice(s)*3),Math.round(v)));stadUp()}
+function stepP(sign,big){const s=SEC.find(x=>x.k===selSec),st=stepOf(s)[big?1:0];setP(S.draft[s.k]+sign*st);const r=$('cp_r');if(r)r.value=S.draft[s.k]}
+function tHints(att){const o=[],r=a=>S.draft[a.k]/a.ref;att.forEach(a=>{const q=r(a);
+ if(a.k==='kale'){if(q>1.35)o.push(['bad','Kale arkası zammı tepki çeker: Taraftar −2']);else if(q<.85&&a.fill>=.95)o.push(['ok','Ucuz bilet kale arkasını doldurur: Taraftar +1'])}
+ if(a.k==='maraton'&&q>1.5)o.push(['bad','Maraton zammı hoş karşılanmaz: Taraftar −1']);if(a.k==='vip'&&q<.6)o.push(['bad','VIP’i bu kadar ucuza satmak yönetimi kızdırır: Yönetim −1'])});
+ const tot=att.reduce((x,a)=>x+a.sold,0)/C.capacity;if(tot<.45)o.push(['bad','Boş tribün yönetimi rahatsız eder: Yönetim −1']);else if(tot>.97)o.push(['ok','Stat dolu: Taraftar +1']);return o}
 function stadHTML(){const nh=nextHome(),pr=prices();S.draft=S.draft||Object.assign({},pr);
  if(!nh)return'<p>Sezonda iç saha maçı kalmadı.</p>';
- return`<div class="stad"><div><div class="stinfo">Sıradaki iç saha maçı: <b>${nh.opp.name}</b> · ${full(nh.day)}${(C.rivals||[]).some(r=>r.id===nh.opp.id)?' · <b style="color:var(--accent-l)">DERBİ</b>':''}</div>
- <div class="stadium" id="stadium"><div class="st-L" id="d_kale1"></div><div class="st-T" id="d_maraton"></div><div class="st-R" id="d_kale2"></div><div class="st-P">SAHA</div><div class="st-V" id="d_vip"></div><div class="st-B" id="d_kapali"></div></div></div>
- <div class="prices">${SEC.map(s=>`<div class="pr"><div class="prh"><b>${s.n}</b><span>${Math.round(C.capacity*s.share).toLocaleString('tr-TR')} koltuk</span><i>${s.d}</i></div>
-  <div class="prs"><input type="range" min="1" max="${Math.round(refPrice(s)*3)}" step="1" value="${S.draft[s.k]}" oninput="S.draft['${s.k}']=+this.value;stadUp()"><b id="p_${s.k}"></b></div><div class="prn" id="n_${s.k}"></div></div>`).join('')}
-  <div class="card tot" id="tot"></div><div class="btns"><button class="btn" onclick="S.draft=Object.assign({},prices());render()">Sıfırla</button><button class="btn pri" onclick="S.prices=Object.assign({},S.draft);save();addLed('Karar',0,'');render();toastMsg('Yeni bilet fiyatları uygulandı.')">Fiyatları uygula</button></div></div></div>`}
+ const derbi=(C.rivals||[]).some(r=>r.id===nh.opp.id),sec=SEC.find(x=>x.k===selSec)||SEC[1];
+ const stand=(id,cls,k)=>`<div class="stand ${cls}${selSec===k?' on':''}" id="${id}" onclick="setSec('${k}')"></div>`;
+ return`<div class="stinfo">Sıradaki iç saha maçı: <b>${nh.opp.name}</b> · ${full(nh.day)}${derbi?' · <b style="color:var(--accent-l)">DERBİ</b>':''}</div>
+ <div class="stad2"><div class="sdwrap"><div class="sd" id="sd"><div class="pitch"><i class="hl"></i><i class="cc"></i><i class="pb a"></i><i class="pb b"></i></div>
+  ${stand('d_maraton','sT','maraton')}${stand('d_kale1','sL','kale')}${stand('d_kale2','sR','kale')}${stand('d_vip','sV','vip')}${stand('d_kapali','sB','kapali')}</div></div>
+ <div class="ctl"><div class="chips">${SEC.map(s=>`<button class="chip${s.k===selSec?' on':''}" id="c_${s.k}" onclick="setSec('${s.k}')"><b>${SCOL[s.k]}</b><span id="cc_${s.k}"></span></button>`).join('')}</div>
+  <div class="card cp"><div class="cph"><b>${sec.n}</b><span id="cp_s">${Math.round(C.capacity*sec.share).toLocaleString('tr-TR')} koltuk</span></div><div class="cpd">${sec.d}</div>
+   <div class="pstep"><button class="pm" onclick="stepP(-1,1)">−${stepOf(sec)[1]}</button><button class="pm" onclick="stepP(-1,0)">−${stepOf(sec)[0]}</button><div class="pv"><b id="cp_p"></b></div><button class="pm" onclick="stepP(1,0)">+${stepOf(sec)[0]}</button><button class="pm" onclick="stepP(1,1)">+${stepOf(sec)[1]}</button></div>
+   <div class="rng"><input type="range" id="cp_r" min="1" max="${Math.round(refPrice(sec)*3)}" step="1" value="${S.draft[sec.k]}" oninput="setP(+this.value)"><i class="fair" style="left:${(refPrice(sec)-1)/(Math.round(refPrice(sec)*3)-1)*100}%"></i></div><div class="fairl">Adil fiyat ${refPrice(sec)} Draz (çizgi) · <span id="cp_t"></span></div>
+   <div class="gauge"><div class="gb"><i id="cp_g"></i></div><span id="cp_gt"></span></div></div>
+  <div class="btns"><button class="btn" onclick="S.draft=Object.assign({},prices());render()">Sıfırla</button><button class="btn pri" onclick="S.prices=Object.assign({},S.draft);save();addLed('Karar',0,'');render();toastMsg('Yeni bilet fiyatları uygulandı.')">Fiyatları uygula</button></div>
+  <div class="card tot" id="tot" style="margin-top:calc(var(--u)*1)"></div></div></div>`}
 function stadUp(){const nh=nextHome();if(!nh)return;const att=attend(S.draft,nh.opp,null),cur=attend(prices(),nh.opp,null);let tr=0,ts=0,cr=0;
- att.forEach((a,i)=>{tr+=a.rev;ts+=a.sold;cr+=cur[i].rev;const p=$('p_'+a.k);if(p)p.textContent=S.draft[a.k]+' Draz';const n=$('n_'+a.k);if(n)n.innerHTML=`Doluluk <b>%${Math.round(a.fill*100)}</b> · ${a.sold.toLocaleString('tr-TR')} kişi · <b>${money(a.rev)}</b> Draz <small>(adil fiyat: ${a.ref})</small>`;
-  const col=`hsl(${Math.round(a.fill*115)} 55% 30%)`;[a.k==='kale'?'d_kale1':'d_'+a.k,...(a.k==='kale'?['d_kale2']:[])].forEach(id=>{const e=$(id);if(e){e.style.background=col;e.innerHTML=`<b>${a.n}</b><small>%${Math.round(a.fill*100)}</small>`}})});
- const t=$('tot');if(t)t.innerHTML=`<b>Beklenen seyirci:</b> ${ts.toLocaleString('tr-TR')} / ${C.capacity.toLocaleString('tr-TR')} (%${Math.round(ts/C.capacity*100)}) · <b>Bilet geliri:</b> ${money(tr)} Draz <span style="color:${tr>=cr?'#9fd18a':'#f0b2a8'}">(${tr>=cr?'+':''}${money(tr-cr)} şu anki fiyatlara göre)</span>`}
+ att.forEach((a,i)=>{tr+=a.rev;ts+=a.sold;cr+=cur[i].rev;const pc=Math.round(a.fill*100),col=`hsl(${Math.round(a.fill*115)} 58% 34%)`;
+  (a.k==='kale'?['d_kale1','d_kale2']:['d_'+a.k]).forEach(id=>{const e=$(id);if(e){e.style.setProperty('--f',pc);e.style.setProperty('--c',col);e.innerHTML=`<span><b>${SCOL[a.k]}</b><small>%${pc} · ${S.draft[a.k]}</small></span>`}});
+  const c=$('cc_'+a.k);if(c)c.textContent=`${S.draft[a.k]} Draz · %${pc}`;
+  if(a.k===selSec){const q=S.draft[a.k]/a.ref,tn=priceTone(q);$('cp_p').textContent=S.draft[a.k]+' Draz';const t=$('cp_t');t.textContent=`${tn[0]}, adil fiyatın %${Math.round(q*100)}’i`;t.style.color=tn[1];
+   const g=$('cp_g');g.style.width=pc+'%';g.style.background=col;$('cp_gt').innerHTML=`Doluluk <b>%${pc}</b> · ${a.sold.toLocaleString('tr-TR')} kişi · <b>${money(a.rev)}</b> Draz`}});
+ const t=$('tot'),hs=tHints(att);if(t)t.innerHTML=`<b>Seyirci:</b> ${ts.toLocaleString('tr-TR')} / ${C.capacity.toLocaleString('tr-TR')} (%${Math.round(ts/C.capacity*100)}) · <b>Gelir:</b> ${money(tr)} Draz <span style="color:${tr>=cr?'#9fd18a':'#f0b2a8'}">(${tr>=cr?'+':''}${money(tr-cr)} şu anki fiyata göre)</span>${hs.map(x=>`<div class="hint ${x[0]}">${x[1]}</div>`).join('')}`}
 function toastMsg(t){const e=document.createElement('div');e.className='toast';e.style.display='block';e.textContent=t;document.body.appendChild(e);setTimeout(()=>e.remove(),2200)}
 /* ---------- gazete ---------- */
 const nf=(x,d)=>x.toFixed(d==null?1:d).replace('.',',');
