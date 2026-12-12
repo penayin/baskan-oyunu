@@ -448,29 +448,28 @@ CNT.KGEN={
  bul:[['KALECİ','Kalesini koruyan (eldiven giyer)'],['TRİBÜN','Maçın en gürültülü yeri'],['HAKEM','Düdüğü çalan, kimse sevmeyen'],['FORMA','Oyuncuya numara veren giysi'],['PENALTI','Altı yarda ya da on bir metre; sonu sessizlik'],['KORNER','Köşeden atılan'],['DERBİ','Şehrin ikiye bölündüğü maç'],['STAT','Tribünü ve çimi olan yapı'],['KUPA','Şampiyonun elinde parlayan'],['ATKI','Boyundan çıkmayan taraftar rengi'],['BAYRAK','Rüzgârda dalgalanan'],['BİLET','Kapıdan geçmenin kâğıdı'],['KAPTAN','Kolunda bantla yürüyen'],['HOCA','Yan çizgide sürekli bağıran'],['ANTRENÖR','Çalıştıran kişi'],['GOL','Fileleri havalandıran'],['OFSAYT','Tribünün anlamadığı kural'],['ORTA SAHA','Oyunun kalbi (9 harf, ortasında boşluk)'],['TELEFON','Başkanın masasında çalan'],['GAZETE','Sabah bırakılan, akşam konuşulan'],['ZARF','İçindekiyle değer kazanan'],['ŞAPKA','Bazı misafirleri tanıtan'],['TELSİZ','Antenli konuşma aleti'],['SAYI','Gazetenin her gün değişeni'],['LOKAL','Maç sonrası dedikodu yeri']]
 };
 
-/* ---------- SPONSORLAR (isim + teklif metni; sayılar oyun.html içindeki SPC'de) ---------- */
+/* ---------- SPONSORLAR (görselli firmalar; para hesabı oyun.html içindeki spCeil/spGen) ---------- */
 CNT.SPONSOR={
- devlet:{t:'Devlet',
-  resmi:{names:['Drazovya Spor Fonu','Merkezî Beden Terbiyesi Kurumu','Halk Sağlığı ve Spor Bakanlığı Fonu'],
-   pitch:['Fon, forma göğsüne “Halkın Sporu” yazılmasını şart koşuyor. Para zamanında yatar, soru sorulmaz.','Kurum sözleşmeyi kendi matbaasında bastırmış. Sizden yalnızca imza ve kısa bir teşekkür konuşması isteniyor.','Bakanlık “kulüplerin ağabeyi” olmak istiyor. Ağabeyin kendi saati, kendi koltuğu var.']},
-  paravan:{names:['Kamu Yatırım Kooperatifleri Birliği','Vezdaryn Ortak Kalkınma Vakfı','Ulusal Dayanışma Hizmetleri Müdürlüğü'],
-   pitch:['Para bakanlıktan çıkıyor, faturayı başka bir tüzel kişi kesiyor. Aradaki zincirin uzunluğu fiyata dahil.','Vakıf, sözleşmede kimin adına hareket ettiğini yazmamış. Hukuk müşaviri bunu “zarafet” diye niteledi.','Müdürlük resmen sizi tanımıyor, gayriresmen sizi seviyor. Ödeme nakit, makbuz yok.']}},
- fabrika:{t:'Fabrika-Kooperatif',
-  resmi:{names:['Kızıl Kazan Fabrikaları Birliği','Birleşik Maden İşçileri Kooperatifi','Ortak Üretim Sendikası'],
-   pitch:['İşçiler vardiya çıkışı maça gelecek, kooperatif de formaya adını yazdıracak. Karşılıklı gurur, makul bir bedel.','Sendika temsilcisi bir bilet kampanyası ve bir de tribüne pankart istiyor. Pankartın metnini kendisi yazdı.','Kooperatif başkanı “Takım bizimdir” diyor. Bunu sözleşmeye eklemeyi de unutmamış.']},
-  paravan:{names:['Yeni Ufuk Tedarik Kooperatifi','Ortak Emek Taşıma ve Ticaret','Halk Pazarı Dağıtım Birliği'],
-   pitch:['Kooperatifin deposu çok, defteri az. Yüksek ödeme, düşük merak karşılığında.','Şirket “halk adına” taşımacılık yapıyor; kimin halkı olduğu belirsiz. Teklif cömert, adres tarifi yok.','Birlik, kulübün adını depolarındaki sevkiyatlarda kullanmak istiyor. Hangi sevkiyatlar, orası bir sonraki toplantıda.']}},
- ozel:{t:'Özel hamilik',
-  resmi:{names:['Lisanslı Tüccar Odası','Marenko Kâğıt ve Matbaa','Orvan Dokuma Evi'],
-   pitch:['Lisanslı bir tüccar, kulübün göğsünde kendi adını görmek istiyor. İzni var, belgeleri tam, gülümsemesi biraz fazla.','Matbaa sahibi bilet ve program basımını da üstlenmeyi öneriyor. Devletin sevmediği tek şey “özel” kelimesi.','Dokuma evi formaları bedavaya diker, karşılığında stadın bir köşesine tabela ister.']},
-  paravan:{names:['Gece Limanı Dış Ticaret','Kapalı Çarşı Ortaklığı','Üç Anahtar Danışmanlık'],
-   pitch:['Ortakların kim olduğunu soran ilk kişi olmayın. Rakam yüksek, imza sahibi bir avukat.','Teklif, sözleşmeden önce bir yemekte yapıldı. Hesap ödenmedi; biri ödemişti zaten.','Danışmanlık şirketinin tek bir müşterisi var, o da şimdi siz oluyorsunuz.']}}
+ firms:[
+  {id:'kestrel',slot:'uretici',tur:'devlet',k:.9,ad:'Kestrel Spor Mamulleri',img:'sp_kestrel.jpg',info:'Devlet spor mamulleri kombinası. Forma, eşofman ve çorabı tek fabrikadan çıkarır; renk seçme hakkı yoktur.',fx:{hukumet:1}},
+  {id:'mirova',slot:'uretici',tur:'devlet',k:.85,ad:'Mirova Tekstil',img:'sp_mirova.jpg',info:'Kumaşı en ucuza dokuyan, en geç teslim eden kombina. Sözleşmeyi bölge sekreteri imzalatır.',fx:{hukumet:1}},
+  {id:'zenda',slot:'uretici',tur:'ozel',k:1.1,ad:'Zenda Atletik',img:'sp_zenda.jpg',info:'Dışarıdan ayakkabı ve malzeme getiren lisanslı özel firma. Kaliteli ama gümrükte hep bir sorun çıkar.',fx:{yonetim:1,hukumet:-1}},
+  {id:'arden',slot:'uretici',tur:'ozel',k:1,ad:'Arden & Oğulları',img:'sp_arden.jpg',info:'Üç kuşaktır terzilik yapan aile dükkânı. Küçük ama düzenli; forma dikişleri meşhurdur.',fx:{yonetim:1}},
+  {id:'komur',slot:'on',tur:'devlet',k:.9,ad:'Merkez Kömür Kurumu',img:'sp_merkez_komur.jpg',info:'Madenci kasabalarının dev kurumu. Formada adı olsun, işçi tribünü sevinsin ister.',fx:{hukumet:2,taraftar:1}},
+  {id:'demir',slot:'on',tur:'devlet',k:1,ad:'Ulusal Demiryolları',img:'sp_demiryollari.jpg',info:'Deplasman vagonları bedavadan, ama istasyon müdürü maçlara biletsiz gelecek.',fx:{hukumet:2}},
+  {id:'banka',slot:'on',tur:'devlet',k:1.15,ad:'Halk Bankası',img:'sp_halk_bankasi.jpg',info:'Kasası dolu, imzası yavaş. Şubelerin vitrinine takım afişi asılacak.',fx:{hukumet:2,yonetim:1}},
+  {id:'hava',slot:'on',tur:'devlet',k:1.1,ad:'Drazovya Hava Yolları',img:'sp_hava_yollari.jpg',info:'Yurtdışı kamp ve maçlar için indirimli bilet. Tek şart: formada kanat ve yıldız yan yana.',fx:{hukumet:2}},
+  {id:'belmar',slot:'on',tur:'ozel',k:1.05,ad:'Belmar Çelik',img:'sp_belmar_celik.jpg',info:'Çelik işleyen lisanslı özel firma. Parası düzenli, patronu soru sormayı sever.',fx:{yonetim:1,hukumet:-1}},
+  {id:'valken',slot:'on',tur:'ozel',k:1.2,ad:'Valken Likör',img:'sp_valken_likor.jpg',info:'Etiketinde yıldız olan özel bir likör evi. Tribünde pano ve locada ikram ister.',fx:{yonetim:1,mafya:1,hukumet:-1}},
+  {id:'maruk',slot:'on',tur:'ozel',k:.95,ad:'Maruk Radyo',img:'sp_maruk_radyo.jpg',info:'Radyo ve elektronik üreten özel atölye. Maçlar radyoda ücretsiz anons edilecek.',fx:{taraftar:1,hukumet:-1}},
+  {id:'sigorta',slot:'kol',tur:'devlet',k:1,ad:'Ulusal Sigorta Kurumu',img:'sp_ulusal_sigorta.jpg',info:'Kol bandına şemsiye amblemi; karşılığında sezon boyu “güvence” sloganı.',fx:{hukumet:1}},
+  {id:'cimento',slot:'kol',tur:'devlet',k:.9,ad:'Devlet Çimento',img:'sp_devlet_cimento.jpg',info:'Stat çevresindeki inşaatlara çimento da bu kurumdan gelir. Hesaplar iç içedir.',fx:{hukumet:1}},
+  {id:'saat',slot:'kol',tur:'ozel',k:1.1,ad:'Tavan Saat',img:'sp_tavan_saat.jpg',info:'Cep saati atölyesi. Küçük ama prestijli; maç saatini hep kendi saatinden okutur.',fx:{yonetim:1}},
+  {id:'sabun',slot:'kol',tur:'ozel',k:.85,ad:'Lemko Sabun',img:'sp_lemko_sabun.jpg',info:'Sabun ve yağ üreticisi. Parası az, işi sağlam; taraftara sabun dağıtımı ister.',fx:{taraftar:1}}
+ ],
+ ex:['Halk Fırını','Köşe Kahvesi','Mahalle Bakkalı','Çarşı Berberleri','Nalbant Kardeşler','Gece Lokantası','Yeni Manav','Pazar Kasaplar Birliği','Demirci Sokağı Esnafı','Liman Balıkçıları','Eczane Birliği','Kitapçı Rıfat']
 };
 CNT.REACT.push(
- {id:'r_sp_dr',need:'sp_devlet_resmi',gap:[14,30],cat:'mag',prio:2,h:'Forma göğsünde fon, gazete sayfasında fotoğraf',b:'Bakanlık yetkilisi imza töreninde “spor halkındır” dedi. Salonun yarısı kendisini zaten tanıyordu.'},
- {id:'r_sp_dp',need:'sp_devlet_paravan',gap:[20,40],cat:'sinir',prio:3,h:'Sponsor “vakfın” adresinde bir kapıcı ve bir postacı bulundu',b:'Vakıf yetkilileri ulaşılamıyor. Kulüp yönetimi “ödeme düzenli” demekle yetindi; ikisi de doğru.',fx:{yonetim:-2,hukumet:-1}},
- {id:'r_sp_fr',need:'sp_fabrika_resmi',gap:[14,30],cat:'mag',prio:2,h:'Vardiya çıkışı stada yürüyen işçiler gazeteye poz verdi',b:'Kooperatif başkanı kürsüden “Bu takım bizim” dedi. Salondan kimse itiraz etmedi, bu da asıl sürprizdi.'},
- {id:'r_sp_fp',need:'sp_fabrika_paravan',gap:[20,40],cat:'eko',prio:3,h:'Sevkiyat kayıtlarında kulüp adı: soru önergesi hazırlanıyor',b:'Kooperatifin depolarından çıkan malların yolu stat otoparkından geçmiş. Yönetim “park ücreti ödendi” dedi.',fx:{yonetim:-2,mafya:1}},
- {id:'r_sp_or',need:'sp_ozel_resmi',gap:[14,30],cat:'eko',prio:2,h:'Özel hamilik: “Kâr değil, gönül” diyen tüccar ilk kez gülümsedi',b:'Tüccar, formaya adını yazdırmanın “yatırım değil, hayırseverlik” olduğunu söyledi. Yanındaki muhasebeci not almadı.'},
- {id:'r_sp_op',need:'sp_ozel_paravan',gap:[20,40],cat:'sinir',prio:4,h:'Sponsor şirketin ortakları açıklanmıyor: savcılık “ön inceleme” dedi',b:'Şirketin tek çalışanı avukatı. İnceleme resmen başladı; kimin neyi incelediği henüz resmen belli değil.',fx:{yonetim:-3,hukumet:-2,mafya:2}}
+ {id:'r_sp_dr',need:'sp_devlet_resmi',gap:[14,30],cat:'mag',prio:2,h:'Forma göğsünde kurum, gazete sayfasında fotoğraf',b:'Bakanlık yetkilisi imza töreninde “spor halkındır” dedi. Salonun yarısı kendisini zaten tanıyordu.'},
+ {id:'r_sp_or',need:'sp_ozel_resmi',gap:[14,30],cat:'eko',prio:2,h:'Özel sponsor: “Kâr değil, gönül” diyen tüccar ilk kez gülümsedi',b:'Tüccar, formaya adını yazdırmanın “yatırım değil, hayırseverlik” olduğunu söyledi. Yanındaki muhasebeci not almadı.'}
 );
