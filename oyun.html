@@ -281,6 +281,10 @@ table.fin th{text-align:left!important;color:var(--brass)}table.fin td:last-chil
 </div>
 <div id="modal"><div class="mbox" id="mbox"></div></div>
 <script>
+(function(){function box(m){var d=document.getElementById('errbox');if(!d){d=document.createElement('pre');d.id='errbox';d.style.cssText='position:fixed;left:8px;right:8px;top:8px;z-index:99999;background:#400;color:#fff;font:14px monospace;padding:10px;white-space:pre-wrap;max-height:60vh;overflow:auto';document.body.appendChild(d)}d.textContent+=m+'\n'}
+window.addEventListener('error',function(e){if(e.message)box('HATA: '+e.message+' ('+(e.lineno||'?')+')')});
+window.addEventListener('unhandledrejection',function(e){box('HATA: '+(e.reason&&e.reason.message||e.reason))})})();
+
 const Q=new URLSearchParams(location.search);if(Q.get('hot')==='1'||Q.get('debug')==='1')document.body.classList.add('dbg');
 const $=id=>document.getElementById(id);
 const START=Date.UTC(1982,8,1),GUN=['Pazar','Pazartesi','Salı','Çarşamba','Perşembe','Cuma','Cumartesi'],AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
@@ -701,7 +705,4 @@ function render(){hud();const el=$('screen');
    <button class="hot ${un?'alert':''}" style="${hs('ts')}" onclick="openPhone('msg')"><em class="${un?'alert':''}">${un?un+' yeni mesaj':'Telsiz'}</em>${un?'<i class="led" style="left:${HOTS[hotV()].led[0]}%;top:${HOTS[hotV()].led[1]}%"></i>':''}</button>
    <button class="hot ${S.visitor?'alert':''}" style="${hs('kap')}" onclick="openVisitor()"><em class="${S.visitor?'alert':''}">${S.visitor?'Ziyaretçi bekliyor':'Kapı'}</em></button></div>
    <div class="dbgbar"><button onclick="S.money+=500000;save();hud()">+500k</button><button onclick="for(let i=0;i<7;i++)if(!checkEnd())endDay2()">+7 gün</button></div>
-   <div class="stvig" style="--sv:${Math.max(0,(S.stress-55)/45).toFixed(2)}"></div><button class="smkbtn" onclick="smokeOpen()"><span>SİGARA</span><b>${S.cig}</b><s class="stb"><i style="width:${S.stress}%"></i></s></button>
-   <button class="next ${matchToday?'match':''}" onclick="endDay()">${matchToday?'MAÇ GÜNÜ: MAÇA ÇIK':'GÜNÜ BİTİR'}</button></div>
-   <div class="side"><div class="card"><h3>SIRADAKİ MAÇ</h3>${nx?`<div class="vs"><div><img src="logo_${nx.home}.png" alt=""><small>${byId[nx.home].name}</small></div><div>–</div><div><img src="logo_${nx.away}.png" alt=""><small>${byId[nx.away].name}</small></div></div><div class="nmatch"><b>${nx.isHome?'İç saha':'Deplasman'}</b> · ${full(nx.day)}</div>`:'Sezon bitti.'}</div>
-   <div class="card agenda"><h3>GÜ
+   <div class="stvig" style="--sv:${Math.max(0,(S.stress-55)/45).toFixed(2)}"></div><button class="smkbtn" onclick="smokeOpen()"><span>SİGARA</span><b>${S.cig}</b><s class="stb"><i styl
