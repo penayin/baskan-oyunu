@@ -192,10 +192,10 @@ table.fin th{text-align:left!important;color:var(--brass)}table.fin td:last-chil
 .spxs{font-size:calc(var(--u)*1.35);color:var(--brass);text-align:right;line-height:1.3;white-space:nowrap}
 .spxc{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:calc(var(--u)*1.2);min-height:0}
 .spk{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:4px;min-height:0;cursor:pointer;position:relative}
-.spk .im{position:relative;min-height:0;display:grid;place-items:center;border:2px solid transparent;background:#000;overflow:hidden}.spk img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;transition:filter .2s}
+.spk .im{position:relative;min-height:0;display:grid;place-items:center;border:2px solid transparent;background:#000;overflow:hidden;isolation:isolate}.spk .im::before{content:"";position:absolute;inset:-12%;background:var(--bg) center/cover;filter:blur(20px) saturate(1.15) brightness(.55);z-index:-1}.spk img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;transition:filter .2s}
 .spk.pend .im{border-color:var(--brass);box-shadow:0 0 calc(var(--u)*1.6) #c9a24b99}.spk.pend .im::after{content:"Onaylamak için resme tekrar bas";position:absolute;left:0;right:0;bottom:0;padding:3px;background:#000000b8;color:var(--brass);font:500 calc(var(--u)*1.35) Oswald,sans-serif;text-align:center;letter-spacing:.03em}
 .spk.done .im{border-color:#7fb06a}.spk.done .im::after{content:"İMZALANDI";position:absolute;left:0;right:0;top:44%;padding:calc(var(--u)*.5);background:#1f4a2acc;color:#e9f5e0;font:700 calc(var(--u)*2.2) Oswald,sans-serif;text-align:center;letter-spacing:.14em;transform:rotate(-8deg)}
-.spk.dim{cursor:default}.spk.dim img{filter:grayscale(.85) brightness(.45)}.spk.dim .inf{opacity:.55}
+.spk.dim .im::before{filter:blur(20px) grayscale(.9) brightness(.3)}.spk.dim{cursor:default}.spk.dim img{filter:grayscale(.85) brightness(.45)}.spk.dim .inf{opacity:.55}
 .spk .inf{background:#0b0807d9;border:1px solid #3d3020;padding:calc(var(--u)*.5) calc(var(--u)*.9);font-size:calc(var(--u)*1.3);line-height:1.3;min-width:0}
 .spk .inf b{font:700 calc(var(--u)*1.8) Oswald,sans-serif;color:var(--paper);letter-spacing:.03em}.spk .inf .tg{font-size:calc(var(--u)*1.2);color:var(--accent-l);margin-left:6px}.spk .inf .am{color:var(--brass);font-size:calc(var(--u)*1.55)}
 .spk .inf .ds{color:var(--ash);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.spk .inf .fx{color:#c9b98f}
@@ -273,6 +273,14 @@ let clubs=[],byId={},C,S,FX,LG,tab='makam',phoneTab='msg',thread=0;
 const TABS=[['makam','Makam'],['kadro','Kadro'],['maliye','Maliye'],['iliski','İlişkiler'],['derin','Derin Futbol'],['lig','Lig'],['iddaa','İddaa']];
 /* ---------- içerik: icerik.js (CNT) ---------- */
 let EMPTY_OK=false;
+/* Makam sahnesi tıklama alanları, [sol%, üst%, genişlik%, yükseklik%] (16:9 sahne kutusuna göre).
+   İKİ ayrı resim var ve nesneler farklı yerde duruyor: 'dolu' = makam_sahne.jpg (kapıda ziyaretçi var), 'bos' = makam_sahne_bos.jpg (kapı boş).
+   Resim değişirse ilgili seti güncelle. Ayarlamak için oyunu ?hot=1 ile aç (alanlar kırmızı görünür). */
+const HOTS={
+ dolu:{news:[23.3,73.9,28.7,12.4],tel:[65.1,61.6,18.7,21.3],ts:[90.6,32.7,6.6,49],kap:[78.6,20.7,8.7,49],led:[36,57]},
+ bos:{news:[21.5,68,25,12.5],tel:[57.2,57.5,17.3,20],ts:[79.5,32.8,6.5,43.5],kap:[66,10,11.5,46],led:[46,54]}};
+const hotV=()=>(S.visitor||!EMPTY_OK)?'dolu':'bos';
+const hs=k=>{const a=HOTS[hotV()][k];return`left:${a[0]}%;top:${a[1]}%;width:${a[2]}%;height:${a[3]}%`};
 const wk=()=>Math.floor(S.day/7);
 const setFlag=t=>{if(t&&S.flags[t]==null){S.flags[t]=S.day;const sh=(CNT.SHOCK||{})[t];if(sh){S.shock=S.shock||[];S.shock.push(Object.assign({day:S.day},sh))}}};
 function take(pid,pool,n,R){const items=pool.map((x,i)=>typeof x==='string'?{id:pid+i,h:x}:Object.assign({id:pid+i},x));
@@ -359,7 +367,7 @@ function spMonthly(){const q=sp();q.act=q.act.filter(a=>{S.money+=a.monthly;addL
 function spHTML(){const q=spEnsure(),tot=q.act.reduce((a,x)=>a+x.monthly,0),rk=spRank(),m=spMonthsLeft();
  const tabs=Object.keys(SLOT).map(s=>`<button class="${s===spSlot?'on':''}" onclick="spSlot='${s}';spPend=null;render()">${SLOT[s].t}${spGot(s)?' <i>✓</i>':''}</button>`).join('');
  const sg=spGot(spSlot),cards=q.off[spSlot].map(o=>{const f=CNT.SPONSOR.firms.find(x=>x.id===o.id),mine=sg&&sg.id===o.id,pend=spPend&&spPend.slot===spSlot&&spPend.id===o.id;
-  return`<div class="spk${mine?' done':''}${sg&&!mine?' dim':''}${pend?' pend':''}" onclick="spTap('${spSlot}','${o.id}')"><div class="im"><img src="${f.img}" alt="${f.ad}"></div><div class="inf"><b>${f.ad}</b><span class="tg">${f.tur==='devlet'?'DEVLET':'ÖZEL'}</span><div class="am">Aylık ${money(o.monthly)} Draz · ${mine?'kalan '+(sg.months-sg.paid):m} ay</div><div class="ds">${f.info}</div><div class="fx">${spFx(f.fx)}</div></div></div>`}).join('');
+  return`<div class="spk${mine?' done':''}${sg&&!mine?' dim':''}${pend?' pend':''}" onclick="spTap('${spSlot}','${o.id}')"><div class="im" style="--bg:url(${f.img})"><img src="${f.img}" alt="${f.ad}"></div><div class="inf"><b>${f.ad}</b><span class="tg">${f.tur==='devlet'?'DEVLET':'ÖZEL'}</span><div class="am">Aylık ${money(o.monthly)} Draz · ${mine?'kalan '+(sg.months-sg.paid):m} ay</div><div class="ds">${f.info}</div><div class="fx">${spFx(f.fx)}</div></div></div>`}).join('');
  const nex=q.act.filter(a=>a.slot==='ex').length,ex=q.exo.map(o=>{const mine=spGot('ex',o.id),pend=spPend&&spPend.slot==='ex'&&spPend.id===o.id;return`<div class="spe${mine?' done':''}${!mine&&nex>=2?' dim':''}${pend?' pend':''}" onclick="spTap('ex','${o.id}')"><b>${mine?'✓ ':''}${o.name}</b><small>${money(o.monthly)} Draz/ay${pend?' · tekrar bas':''}</small></div>`}).join('');
  return`<div class="spx"><div class="spxh"><div class="spxt">${tabs}</div><div class="spxs">Aylık gelir: <b>${money(tot)}</b> Draz<br>${S.lastRank?'Geçen sezon':'Tahmini sıra'} ${rk}/${LG.length} · kapı ~${money(spCeil())}</div></div>
  <div class="spxc" style="--n:${q.off[spSlot].length}">${cards}</div>
@@ -592,10 +600,10 @@ function render(){hud();const el=$('screen');
  if(tab==='makam'){const nx=nextMatch(),un=S.inbox.filter(x=>x.un).length,tb=table(),pos=tb.findIndex(x=>x.c.id===S.club)+1,matchToday=nx&&S.day===nx.day;
   const ag=[S.played?`Lig sırası: ${pos}.`:'Sezon başlıyor, ilk hedef: iyi başlangıç.',`Kasa: ${money(S.money)} Draz`];if(un)ag.push(`${un} yeni telsiz mesajı`);if(S.visitor)ag.push(`Kapıda bekleyen: ${S.visitor.who}`);
   el.innerHTML=`<div class="makam"><div class="scene" style="--scene:url(${(S.visitor||!EMPTY_OK)?'makam_sahne.jpg':'makam_sahne_bos.jpg'})"><div class="sc">
-   <button class="hot ${S.newsDay!==S.day?'alert':''}" style="left:23.3%;top:73.9%;width:28.7%;height:12.4%" onclick="openNews()"><em class="${S.newsDay!==S.day?'alert':''}">${S.newsDay!==S.day?'Yeni sayı':'Bugünün sayısı'}</em></button>
-   <button class="hot" style="left:65.1%;top:61.6%;width:18.7%;height:21.3%" onclick="openPhone('call')"><em>Telefon</em></button>
-   <button class="hot ${un?'alert':''}" style="left:90.6%;top:32.7%;width:6.6%;height:49%" onclick="openPhone('msg')"><em class="${un?'alert':''}">${un?un+' yeni mesaj':'Telsiz'}</em>${un?'<i class="led" style="left:36%;top:57%"></i>':''}</button>
-   <button class="hot ${S.visitor?'alert':''}" style="left:78.6%;top:20.7%;width:8.7%;height:49%" onclick="openVisitor()"><em class="${S.visitor?'alert':''}">${S.visitor?'Ziyaretçi bekliyor':'Kapı'}</em></button></div>
+   <button class="hot ${S.newsDay!==S.day?'alert':''}" style="${hs('news')}" onclick="openNews()"><em class="${S.newsDay!==S.day?'alert':''}">${S.newsDay!==S.day?'Yeni sayı':'Bugünün sayısı'}</em></button>
+   <button class="hot" style="${hs('tel')}" onclick="openPhone('call')"><em>Telefon</em></button>
+   <button class="hot ${un?'alert':''}" style="${hs('ts')}" onclick="openPhone('msg')"><em class="${un?'alert':''}">${un?un+' yeni mesaj':'Telsiz'}</em>${un?'<i class="led" style="left:${HOTS[hotV()].led[0]}%;top:${HOTS[hotV()].led[1]}%"></i>':''}</button>
+   <button class="hot ${S.visitor?'alert':''}" style="${hs('kap')}" onclick="openVisitor()"><em class="${S.visitor?'alert':''}">${S.visitor?'Ziyaretçi bekliyor':'Kapı'}</em></button></div>
    <div class="dbgbar"><button onclick="S.money+=500000;save();hud()">+500k</button><button onclick="for(let i=0;i<7;i++)if(!checkEnd())endDay2()">+7 gün</button></div>
    <button class="next ${matchToday?'match':''}" onclick="endDay()">${matchToday?'MAÇ GÜNÜ: MAÇA ÇIK':'GÜNÜ BİTİR'}</button></div>
    <div class="side"><div class="card"><h3>SIRADAKİ MAÇ</h3>${nx?`<div class="vs"><div><img src="logo_${nx.home}.png" alt=""><small>${byId[nx.home].name}</small></div><div>–</div><div><img src="logo_${nx.away}.png" alt=""><small>${byId[nx.away].name}</small></div></div><div class="nmatch"><b>${nx.isHome?'İç saha':'Deplasman'}</b> · ${full(nx.day)}</div>`:'Sezon bitti.'}</div>
