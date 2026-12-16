@@ -473,3 +473,26 @@ CNT.REACT.push(
  {id:'r_sp_dr',need:'sp_devlet_resmi',gap:[14,30],cat:'mag',prio:2,h:'Forma göğsünde kurum, gazete sayfasında fotoğraf',b:'Bakanlık yetkilisi imza töreninde “spor halkındır” dedi. Salonun yarısı kendisini zaten tanıyordu.'},
  {id:'r_sp_or',need:'sp_ozel_resmi',gap:[14,30],cat:'eko',prio:2,h:'Özel sponsor: “Kâr değil, gönül” diyen tüccar ilk kez gülümsedi',b:'Tüccar, formaya adını yazdırmanın “yatırım değil, hayırseverlik” olduğunu söyledi. Yanındaki muhasebeci not almadı.'}
 );
+
+/* ---------- MAĞAZA (taraftar ürünleri; stok, fiyat ve satış kuralları oyun.html içinde shop*) ----------
+   alis = birim alış maliyeti, adil = adil satış fiyatı, rate = maç başına seyirci başına talep (adil fiyatta), ozel:'sigara' = makam ürünü (satılmaz, başkan alır) */
+CNT.SHOP=[
+ {id:'forma',ad:'Forma',img:'urun_forma.jpg',alis:38,adil:70,rate:.015,info:'Replika forma. Pahalı ama tribünün gözdesi; sezon başında en çok satan kalem.'},
+ {id:'atki',ad:'Atkı',img:'urun_atki.jpg',alis:6,adil:14,rate:.08,info:'Yün atkı. Soğuk maçların vazgeçilmezi; kış aylarında fiyatını kaldırır.'},
+ {id:'rozet',ad:'Rozet',img:'urun_rozet.jpg',alis:1.2,adil:3,rate:.12,info:'Emaye rozet. Ucuz, her yaşa uygun, ilk alışverişin adresi.'},
+ {id:'bayrak',ad:'Bayrak',img:'urun_bayrak.jpg',alis:5,adil:12,rate:.05,info:'Tribün bayrağı. Derbilerde tükenir, normal maçlarda depoda kalır.'},
+ {id:'sapka',ad:'Şapka',img:'urun_sapka.jpg',alis:7,adil:16,rate:.05,info:'Takım renginde kasket. İşçi tribününün tercihi.'},
+ {id:'termos',ad:'Termos çay',img:'urun_termos.jpg',alis:9,adil:20,rate:.12,info:'Maç başı sıcak çay. Taraftar çayın zamlanmasını hiç affetmez.'},
+ {id:'cekirdek',ad:'Çekirdek',img:'urun_cekirdek.jpg',alis:.5,adil:1.5,rate:.28,info:'Kese çekirdek. Tribünün gerçek para makinesi, adedi bol, kârı ince.'},
+ {id:'program',ad:'Maç programı',img:'urun_program.jpg',alis:1,adil:3,rate:.18,info:'Kadroların yazılı olduğu maç programı. Okuyan az, alan çok.'},
+ {id:'limonata',ad:'Limonata',img:'urun_limonata.jpg',alis:2.5,adil:6,rate:.1,info:'Şişe limonata. Sıcak günlerde fiyatını esnetebilirsin.'},
+ {id:'sigara',ad:'Sigara paketi',img:'urun_sigara.jpg',alis:60,adil:60,rate:0,ozel:'sigara',info:'Makamın sigara stoğu. Paketi 20 adet; stres yükselince küllüğe gider.'}
+];
+CNT.REACT.push(
+ {id:'r_mg_pahali',need:'magaza_pahali',gap:[2,6],cat:'mag',prio:3,h:'Tribünde çay zammına homurtu: “Bardak küçüldü, fiyat büyüdü”',b:'Taraftar kulüp mağazasının fiyatlarını sorguluyor. Yönetim “maliyetler arttı” demekle yetindi.',fx:{taraftar:-1}},
+ {id:'r_mg_stok',need:'stok_bitti',gap:[2,6],cat:'mag',prio:2,h:'Kulüp mağazasında raflar boş kaldı',b:'Maç günü atkı, çekirdek ve çay tükendi; kuyrukta bekleyenler eli boş döndü. Mağaza sorumlusu “talebi hafife aldık” dedi.'}
+);
+CNT.REACT.push(
+ {id:'r_sampiyon',need:'sampiyon',gap:[0,3],cat:'mag',prio:5,h:'ŞAMPİYON! Şehir sokağa döküldü',b:'Sezon bitti, kupa şehrin. Başkan balkona çıktı, tribün ayağa kalktı. Kutlamanın faturasını kimin ödeyeceği henüz belli değil.',fx:{taraftar:2}},
+ {id:'r_kume',need:'kume',gap:[0,3],cat:'sinir',prio:5,h:'Küme düştük: tribünde sessizlik, kapıda kalabalık',b:'Sezonun son haftasında umutlar da bitti. Taraftar kulüp binasının önünde toplandı. Yönetim kurulu “olağanüstü toplantı” duyurdu.',fx:{yonetim:-2}}
+);
