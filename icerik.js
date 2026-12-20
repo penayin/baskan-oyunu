@@ -482,11 +482,7 @@ CNT.SHOP=[
  {id:'rozet',ad:'Rozet',img:'urun_rozet.jpg',alis:1.2,adil:3,rate:.12,info:'Emaye rozet. Ucuz, her yaşa uygun, ilk alışverişin adresi.'},
  {id:'bayrak',ad:'Bayrak',img:'urun_bayrak.jpg',alis:5,adil:12,rate:.05,info:'Tribün bayrağı. Derbilerde tükenir, normal maçlarda depoda kalır.'},
  {id:'sapka',ad:'Şapka',img:'urun_sapka.jpg',alis:7,adil:16,rate:.05,info:'Takım renginde kasket. İşçi tribününün tercihi.'},
- {id:'termos',ad:'Termos çay',img:'urun_termos.jpg',alis:9,adil:20,rate:.12,info:'Maç başı sıcak çay. Taraftar çayın zamlanmasını hiç affetmez.'},
- {id:'cekirdek',ad:'Çekirdek',img:'urun_cekirdek.jpg',alis:.5,adil:1.5,rate:.28,info:'Kese çekirdek. Tribünün gerçek para makinesi, adedi bol, kârı ince.'},
  {id:'program',ad:'Maç programı',img:'urun_program.jpg',alis:1,adil:3,rate:.18,info:'Kadroların yazılı olduğu maç programı. Okuyan az, alan çok.'},
- {id:'limonata',ad:'Limonata',img:'urun_limonata.jpg',alis:2.5,adil:6,rate:.1,info:'Şişe limonata. Sıcak günlerde fiyatını esnetebilirsin.'},
- {id:'sigara',ad:'Sigara paketi',img:'urun_sigara.jpg',alis:60,adil:60,rate:0,ozel:'sigara',info:'Makamın sigara stoğu. Paketi 20 adet; stres yükselince küllüğe gider.'}
 ];
 CNT.REACT.push(
  {id:'r_mg_pahali',need:'magaza_pahali',gap:[2,6],cat:'mag',prio:3,h:'Tribünde çay zammına homurtu: “Bardak küçüldü, fiyat büyüdü”',b:'Taraftar kulüp mağazasının fiyatlarını sorguluyor. Yönetim “maliyetler arttı” demekle yetindi.',fx:{taraftar:-1}},
