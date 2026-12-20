@@ -145,6 +145,22 @@ table.t img{width:calc(var(--u)*3);height:calc(var(--u)*3);vertical-align:middle
 .apps{display:grid;grid-template-columns:repeat(4,1fr);gap:calc(var(--u)*2);padding:calc(var(--u)*3);align-content:center;flex:1}.app{position:relative;background:#1a2218;border:1px solid #3a4a33;border-radius:calc(var(--u)*1.2);color:#c7d6b0;padding:calc(var(--u)*2) 2px;font:500 calc(var(--u)*1.5) 'Share Tech Mono',monospace;letter-spacing:.1em}.app i{display:block;font-style:normal;font-size:calc(var(--u)*5);margin-bottom:4px}.app u{position:absolute;top:6px;right:8px;background:var(--accent);color:#fff;text-decoration:none;border-radius:9px;padding:0 6px}
 .phb{padding:calc(var(--u)*2);overflow:auto;flex:1;min-height:0}.phb .dialwrap{width:100%}
 .sms{display:grid;grid-template-columns:34% 1fr;flex:1;min-height:0}.sms .tl{overflow:auto;border-right:1px solid #3a4a33}.sms .tl button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid #26301f;color:inherit;padding:calc(var(--u)*1) calc(var(--u)*1.2);font:inherit;font-size:calc(var(--u)*1.6)}.sms .tl button.on{background:#26301f}.sms .tl small{display:block;opacity:.6}.sms .cv{overflow:auto;padding:calc(var(--u)*1.4)}
+.sgp{position:absolute;inset:0;z-index:8;background:#000;animation:sgin .5s ease-out both;overflow:hidden}.sgp.out{animation:sgout .45s ease-in both}@keyframes sgin{from{opacity:0}to{opacity:1}}@keyframes sgout{to{opacity:0}}
+.sgp .fr{position:absolute;left:50%;top:50%;width:min(100cqw,177.78cqh);aspect-ratio:16/9;translate:-50% -50%;transform-origin:50% 70%;will-change:transform,filter}.sgp .fr img{position:absolute;inset:0;width:100%;height:100%;display:block}.sgp .f2,.sgp .f3{opacity:0}
+.sgp .gl{position:absolute;width:5.5%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff0b8 0,#ff9a38 24%,#e0501a 50%,#e0501a00 72%);mix-blend-mode:screen;pointer-events:none}
+.sgp .exh{position:absolute;inset:0;pointer-events:none}.sgp .ex{position:absolute;bottom:-12%;width:30%;mix-blend-mode:screen;opacity:0;animation:exh 4s ease-out forwards}@keyframes exh{0%{opacity:0;transform:translateY(8%) scale(.6)}20%{opacity:.85}100%{opacity:0;transform:translateY(-52%) scale(1.7)}}
+.sgp .sgn{position:absolute;inset:0;display:none;place-items:center;background:#000a;z-index:3}.sgp .sgn.on{display:grid}.sgp .nb{width:min(80%,calc(var(--u)*56));background:#120c0af2;border:1px solid var(--brass);padding:calc(var(--u)*2);text-align:left}.sgp .nb small{font:500 calc(var(--u)*1.3) Oswald,sans-serif;letter-spacing:.2em;color:var(--brass)}.sgp .nb p{margin:calc(var(--u)*.7) 0;font-size:calc(var(--u)*1.9)}.sgp .nb .btn{margin-top:calc(var(--u)*.6)}
+.sgui2{position:absolute;left:50%;bottom:calc(var(--u)*1.4);transform:translateX(-50%);z-index:4;text-align:center;width:min(70%,calc(var(--u)*60))}.sgui2 .sgd{display:flex;gap:calc(var(--u)*1);justify-content:center;margin-bottom:calc(var(--u)*.6)}.sgui2 .sgt{font:500 calc(var(--u)*1.9) Oswald,sans-serif;letter-spacing:.06em;text-shadow:0 1px 4px #000;margin-bottom:calc(var(--u)*.6);min-height:1.4em}.sgb.dn{transform:translateY(calc(var(--u)*.4));filter:brightness(1.3)}.sgb{user-select:none;-webkit-user-select:none;touch-action:none}
+.shs{flex:1;min-height:0;display:grid;margin-top:calc(var(--u)*.9)}.shsc{height:100%}.shsc::before{filter:blur(16px) brightness(.5) hue-rotate(var(--hue))}.shsc .bgc{filter:hue-rotate(var(--hue))}
+.shi{position:absolute;width:9%;aspect-ratio:1;cursor:grab;touch-action:none;transition:transform .18s}.shi img{width:100%;height:100%;object-fit:contain;mix-blend-mode:screen;filter:drop-shadow(0 4px 6px #000b);pointer-events:none}.shi:hover{transform:translateY(-4%) scale(1.07)}.shi.on{animation:bob 1.8s ease-in-out infinite}.shi.drag{cursor:grabbing;z-index:9;transform:scale(1.14);transition:none}@keyframes bob{50%{transform:translateY(-6%)}}
+.shi .nm{position:absolute;inset:0;display:none;place-items:center;text-align:center;font:700 calc(var(--u)*1.5) Oswald,sans-serif;color:var(--brass);background:#120c0acc;border:1px solid #6d5427}.shi:not(:has(img)) .nm{display:grid}
+.shi .tag{position:absolute;left:50%;bottom:-12%;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(#e2d3ac,#b69a55);color:#2a1d10;font:700 calc(var(--u)*1.45) Oswald,sans-serif;padding:0 calc(var(--u)*.9);border-radius:2px;box-shadow:0 2px 3px #000a;pointer-events:none}.shi .tag::before{content:"";position:absolute;left:50%;top:-4px;width:1px;height:4px;background:#e2d3ac}
+.shi .tag.fl{animation:tagpop .5s ease-out}@keyframes tagpop{0%{transform:translateX(-50%) scale(1.5);background:#fff1c0}100%{transform:translateX(-50%) scale(1)}}
+.shi .stk{position:absolute;right:-4%;top:-4%;min-width:calc(var(--u)*2.4);padding:0 4px;text-align:center;background:#8f1d18;color:#fff;border-radius:9px;font:500 calc(var(--u)*1.2) Oswald,sans-serif;pointer-events:none}
+.shpop{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(88%,calc(var(--u)*64));max-height:94%;overflow:auto;z-index:6;animation:popin .22s ease-out}@keyframes popin{from{opacity:0;transform:translate(-50%,-46%) scale(.96)}}
+.shx2{position:absolute;right:calc(var(--u)*.8);top:calc(var(--u)*.6);z-index:2;background:#241a10;color:var(--paper);border:1px solid #6d5427;border-radius:50%;width:calc(var(--u)*3.4);height:calc(var(--u)*3.4)}
+.shr{position:absolute;right:calc(var(--u)*1);top:calc(var(--u)*1);z-index:7;background:#0b0706b3;border:1px solid #3d3020;color:var(--ash);font:500 calc(var(--u)*1.2) Oswald,sans-serif;letter-spacing:.1em;padding:calc(var(--u)*.5) calc(var(--u)*1)}
+.shhint{position:absolute;left:50%;top:calc(var(--u)*1.2);transform:translateX(-50%);z-index:5;background:#0b0706cc;border:1px solid #3d3020;color:var(--paper);font:500 calc(var(--u)*1.5) Oswald,sans-serif;letter-spacing:.05em;padding:calc(var(--u)*.5) calc(var(--u)*1.4);pointer-events:none;white-space:nowrap}
 @media (max-aspect-ratio:1/1){.np-grid,.np-foot{grid-template-columns:1fr}.dialwrap{grid-template-columns:1fr}}
 .vig{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 50%,rgba(110,8,4,calc(var(--s)*.55)) 100%);z-index:2}
 @keyframes heart{0%,100%{opacity:.55}8%{opacity:1}16%{opacity:.6}24%{opacity:.95}40%{opacity:.55}}
@@ -454,45 +470,36 @@ function spHTML(){const q=spEnsure(),tot=q.act.reduce((a,x)=>a+x.monthly,0),rk=s
  return`<div class="spx"><div class="spxh"><div class="spxt">${tabs}</div><div class="spxs">Aylık gelir: <b>${money(tot)}</b> Draz<br>${S.lastRank?'Geçen sezon':'Tahmini sıra'} ${rk}/${LG.length} · kapı ~${money(spCeil())}</div></div>
  <div class="spxc" style="--n:${q.off[spSlot].length}">${cards}</div>
  <div class="spxe"><span>EKSTRA<br>DESTEKÇİ ${nex}/2</span>${ex}</div></div>`}
-/* ---------- küllük mini oyunu: 4 fırt, doğru anda bas (sigara_sahne.jpg yakın plan, sigara_a1-4.jpg aşamalar, duman_1-3.jpg) ---------- */
+/* ---------- küllük mini oyunu: basılı tut = sigara yaklaşır, bırak = duman ver. Puan/başarısızlık yok ---------- */
 let smoking=false;
-const SGZ=[.26,.22,.18,.14],SGP=[1.9,1.6,1.35,1.1]; /* her fırtın hedef bölgesi genişliği ve iğne turu (sn) */
-function smoke(){if(smoking&&!document.querySelector('.sgs'))smoking=false;if(smoking)return;if((S.cig||0)<=0){if(S.money<60){toastMsg('Paket bitti, kasada para yok.');return}S.money-=60;addLed('Sigara',-60,'Bir paket');S.cig=20;save();hud();toastMsg('Bir paket sigara aldın: 60 Draz.')}
- const sc=document.querySelector('.sc'),scene=document.querySelector('.scene');if(!sc||!scene)return;smoking=true;
- const a=HOTS[hotV()].kul,ex=a[0]+a[2]/2,ey=a[1]+a[3]/2;sc.style.transformOrigin=`${ex}% ${ey}%`;
- const bg=document.createElement('div');bg.className='sgs';bg.innerHTML='<canvas></canvas><i class="ember"></i>';scene.appendChild(bg);
- const ui=document.createElement('div');ui.className='sgui';ui.innerHTML='<div class="sgd"><i></i><i></i><i></i><i></i></div><img class="sga" src="sigara_a1.jpg" alt=""><div class="sgt">Kibrit çakılıyor…</div><div class="sgbar"><b class="zone"><u></u></b><i class="needle"></i></div><div class="sgrow"><button class="sgb" disabled>ÇEK</button><button class="sgx">Vazgeç</button></div>';scene.appendChild(ui);
- scene.classList.add('sg');requestAnimationFrame(()=>{sc.classList.add('zoom');bg.classList.add('on')});
- const cv=bg.querySelector('canvas'),em=bg.querySelector('.ember'),zone=ui.querySelector('.zone'),nd=ui.querySelector('.needle'),txt=ui.querySelector('.sgt'),btn=ui.querySelector('.sgb'),dots=[...ui.querySelectorAll('.sgd i')],stg=ui.querySelector('.sga');
- const W=bg.clientWidth,H=bg.clientHeight,dpr=Math.min(2,window.devicePixelRatio||1);cv.width=W*dpr;cv.height=H*dpr;const g=cv.getContext('2d');g.scale(dpr,dpr);
- const tx=W*.553,ty=H*.588;em.style.left=tx+'px';em.style.top=ty+'px';em.style.width=em.style.height=W*.04+'px';
- const R=Math.random,P=[],S0={phase:'light',t0:null,last:0,r:0,flare:0,res:[],delta:0,zc:.5,zw:SGZ[0],pt:0,per:SGP[0],pend:null,done:false,sp:0};
- const spawn=(x,y,big)=>P.push({x,y,vx:big?6+R()*22:(R()-.4)*8,vy:-(big?20:14)-R()*(big?14:12),r:big?12+R()*10:5+R()*5,gr:big?16+R()*10:10+R()*7,a:big?.03+R()*.02:.1+R()*.05,life:big?3.4:2.6+R()*1.2,age:0,w:1.2+R()*1.6,ph:R()*6,sw:big?14:7});
- function sprite(){const sw=W*(.15+R()*.06),sh=sw*2.04,im=document.createElement('img');im.src='duman_'+(1+Math.floor(R()*3))+'.jpg';im.className='dm';im.alt='';im.style.cssText=`left:${tx-sw/2+(R()-.5)*W*.03}px;top:${ty-sh*.96}px;width:${sw}px;height:${sh}px`;bg.appendChild(im);setTimeout(()=>im.remove(),4800)}
- const setStage=n=>{const s='sigara_a'+n+'.jpg';if(stg.getAttribute('src')!==s)stg.src=s};
- function newZone(){S0.zw=SGZ[S0.r];S0.per=SGP[S0.r];S0.zc=.28+R()*.44;zone.style.left=((S0.zc-S0.zw/2)*100)+'%';zone.style.width=(S0.zw*100)+'%';S0.pt=0}
- function tap(){if(S0.phase!=='play')return;const p=S0.pend,d=Math.abs(p-S0.zc);let q,msg;
-  if(d<=S0.zw*.2){q='p';msg='Mükemmel fırt.'}else if(d<=S0.zw/2){q='g';msg='İyi bir fırt.'}else{q='m';msg='Yanlış an: öksürdün.'}
-  S0.res.push(q);S0.delta+=q==='p'?-9:q==='g'?-6:-2;S0.flare=1;txt.textContent=msg;btn.disabled=true;dots[S0.r].className=q;
-  if(S0.res.length>=2)setStage(3);for(let i=0;i<7;i++)spawn(tx+(R()-.5)*4,ty,i<2);sprite();sprite();S0.phase='res';S0.pt=0}
- btn.onpointerdown=e=>{e.preventDefault();tap()};ui.querySelector('.sgx').onclick=()=>{if(!S0.done){S0.cancel=true;S0.phase='end';S0.pt=0}};
- const key=e=>{if(e.code==='Space'){e.preventDefault();tap()}};document.addEventListener('keydown',key);
- function fr(ts){if(S0.t0===null){S0.t0=ts;S0.last=ts}const dt=Math.min(.05,(ts-S0.last)/1000),t=(ts-S0.t0)/1000;S0.last=ts;S0.pt+=dt;S0.sp+=dt;
-  if(S0.phase==='light'){S0.flare=.5+.5*Math.sin(t*14);if(t>1.2){S0.phase='play';S0.pt=0;newZone();setStage(2);txt.textContent='1. fırt: iğne yeşil bölgedeyken bas.';btn.disabled=false;sprite()}}
-  else if(S0.phase==='play'){const x=(S0.pt/S0.per)%1;S0.pend=1-Math.abs(2*x-1);nd.style.left=(S0.pend*100)+'%';S0.flare=Math.max(S0.flare*.96,.28);if(S0.sp>2.2){S0.sp=0;sprite()}if(S0.pt>7){S0.pend=-9;tap()}}
-  else if(S0.phase==='res'){S0.flare=Math.max(0,S0.flare-dt*.5);if(S0.pt>.95){S0.r++;if(S0.r>=4){S0.phase='end';S0.pt=0;setStage(4);txt.textContent='Izmarit söndü.'}else{S0.phase='play';S0.pt=0;newZone();txt.textContent=(S0.r+1)+'. fırt: iğne yeşil bölgedeyken bas.';btn.disabled=false}}}
-  else if(S0.phase==='end'){S0.flare=Math.max(0,S0.flare-dt);if(S0.pt>(S0.cancel?.05:1.3)&&!S0.done){S0.done=true;fin();return}}
-  const e=Math.max(0,Math.min(1,S0.flare));em.style.opacity=e;em.style.transform=`translate(-50%,-50%) scale(${.6+e*.9})`;
-  if(S0.phase!=='end'&&S0.phase!=='light'&&R()<.25)spawn(tx+(R()-.5)*2,ty,false);
-  g.clearRect(0,0,W,H);
-  for(let i=P.length-1;i>=0;i--){const p=P[i];p.age+=dt;if(p.age>=p.life){P.splice(i,1);continue}
-   p.x+=(p.vx+Math.sin(p.age*p.w+p.ph)*p.sw)*dt;p.y+=p.vy*dt;const k=p.age/p.life,al=p.a*Math.min(1,p.age/.35)*Math.pow(1-k,1.3),r=p.r+p.age*p.gr,gd=g.createRadialGradient(p.x,p.y,0,p.x,p.y,r);
-   gd.addColorStop(0,`rgba(222,208,182,${al})`);gd.addColorStop(1,'rgba(222,208,182,0)');g.fillStyle=gd;g.beginPath();g.arc(p.x,p.y,r,0,6.2832);g.fill()}
-  requestAnimationFrame(fr)}
- function fin(){document.removeEventListener('keydown',key);ui.remove();sc.classList.remove('zoom');bg.classList.remove('on');setTimeout(()=>{bg.remove();scene.classList.remove('sg');sc.style.transformOrigin='';smoking=false;if(tab==='makam')render()},950);
-  const n=S0.res.length;if(n){S.cig=Math.max(0,(S.cig||0)-1);S.smoked=(S.smoked||0)+1;addStress(S0.delta);if(S.smoked>=25)setFlag('sigara_cok');save();hud();
-   const pf=S0.res.filter(x=>x==='p').length;toastMsg(pf>=3?'Dört fırtın üçü tam yerinde. Omuzların düştü.':n===4&&S0.res.every(x=>x==='m')?'Sadece öksürdün. Sigara boşa gitti.':'Bir sigara bitirdin. Biraz gevşedin.')}}
- requestAnimationFrame(fr)}
+const SGE=[[.50,.69],[.505,.46],[.541,.558]];
+function smoke(){if(smoking&&!document.querySelector('.sgp'))smoking=false;if(smoking)return;
+ if((S.cig||0)<=0){if(S.money<60){toastMsg('Paket bitti, kasada para yok.');return}S.money-=60;addLed('Sigara',-60,'Bir paket');S.cig=20;save();hud();toastMsg('Bir paket sigara aldın: 60 Draz.')}
+ const scene=document.querySelector('.scene');if(!scene)return;smoking=true;
+ const d=document.createElement('div');d.className='sgp';
+ d.innerHTML='<div class="fr"><img src="sigara_el_1.jpg" alt=""><img class="f2" src="sigara_el_2.jpg" alt=""><img class="f3" src="sigara_el_3.jpg" alt=""><i class="gl"></i><div class="exh"></div></div><div class="sgn"></div><div class="sgui2"><div class="sgd"><i></i><i></i><i></i></div><div class="sgt" id="sgt2"></div><div class="sgrow"><button class="sgb" id="sgb2">BASILI TUT</button><button class="sgx" id="sgh">?</button><button class="sgx" id="sgv">Vazgeç</button></div></div>';
+ scene.appendChild(d);const fr=d.querySelector('.fr'),f2=d.querySelector('.f2'),f3=d.querySelector('.f3'),gl=d.querySelector('.gl'),ex=d.querySelector('.exh'),txt=$('sgt2'),btn=$('sgb2'),dots=[...d.querySelectorAll('.sgd i')],nar=d.querySelector('.sgn');
+ const st={p:0,hold:false,ht:0,n:0,last:0,run:true,says:'',busy:false};
+ const say=t=>{if(st.says!==t){st.says=t;txt.textContent=t}};
+ const tut=()=>{nar.innerHTML='<div class="nb"><small>İÇ SES</small><p>Gerginlik yükselince küllüğe gidersin. Bu, sana zor gelmesin diye var.</p><p><b>Basılı tut:</b> sigara yavaşça sana yaklaşır.</p><p><b>Bırak:</b> dumanı verirsin. Üç nefes yeter, acele yok.</p><button class="btn pri" id="sgok">Anladım</button></div>';nar.classList.add('on');$('sgok').onclick=()=>{nar.classList.remove('on');S.sgTut=1;save()}};
+ if(!S.sgTut)tut();$('sgh').onclick=tut;
+ const down=e=>{if(e)e.preventDefault();if(nar.classList.contains('on')||st.busy)return;st.hold=true;btn.classList.add('dn')},up=()=>{if(!st.hold)return;st.hold=false;btn.classList.remove('dn');
+  if(st.ht>=.6&&st.p>.9){st.n++;dots[st.n-1].className='p';S.stress=Math.max(0,(S.stress||0)-10);hud();exhale();say(st.n>=3?'Üç nefes. Biraz hafifledin.':'Ver dumanı…');if(st.n>=3){st.busy=true;setTimeout(done,2600)}}
+  else if(st.p>.15)say('Biraz daha tut, acele yok.');st.ht=0};
+ function exhale(){for(let i=0;i<3;i++){const im=document.createElement('img');im.src='duman_'+(1+Math.floor(Math.random()*3))+'.jpg';im.className='ex';im.style.cssText=`left:${22+i*22+Math.random()*8}%;animation-delay:${i*.35}s`;ex.appendChild(im);setTimeout(()=>im.remove(),4200)}}
+ btn.onpointerdown=down;window.addEventListener('pointerup',up);window.addEventListener('pointercancel',up);
+ const kd=e=>{if(e.code==='Space'&&!e.repeat){e.preventDefault();down()}},ku=e=>{if(e.code==='Space')up()};document.addEventListener('keydown',kd);document.addEventListener('keyup',ku);
+ function done(){close(st.n>0)}
+ function close(ok){if(!st.run)return;st.run=false;document.removeEventListener('keydown',kd);document.removeEventListener('keyup',ku);window.removeEventListener('pointerup',up);window.removeEventListener('pointercancel',up);
+  d.classList.add('out');setTimeout(()=>{d.remove();smoking=false;if(tab==='makam')render()},500);
+  if(ok){S.cig=Math.max(0,(S.cig||0)-1);S.smoked=(S.smoked||0)+1;if(S.smoked>=25)setFlag('sigara_cok');save();hud();toastMsg('Bir sigara bitirdin. Omuzların biraz düştü.')}}
+ $('sgv').onclick=()=>close(st.n>0);
+ say('Basılı tut.');
+ const fn=ts=>{if(!st.run)return;const dt=Math.min(.05,(ts-(st.last||ts))/1000);st.last=ts;
+  if(!nar.classList.contains('on')&&!st.busy){if(st.hold){st.p=Math.min(1,st.p+dt/1.5);if(st.p>.97){st.ht+=dt;say(st.ht>.6?'Şimdi bırak.':'Tut…')}else say('Yaklaşıyor…')}else st.p=Math.max(0,st.p-dt/.9)}
+  const p=st.p,a=Math.min(1,p*2),b=Math.max(0,p*2-1);f2.style.opacity=a;f3.style.opacity=b;fr.style.transform=`scale(${1+.07*p})`;fr.style.filter=`brightness(${1+.18*p})`;
+  const seg=p<.5?[SGE[0],SGE[1],p*2]:[SGE[1],SGE[2],p*2-1];gl.style.left=((seg[0][0]+(seg[1][0]-seg[0][0])*seg[2])*100)+'%';gl.style.top=((seg[0][1]+(seg[1][1]-seg[0][1])*seg[2])*100)+'%';gl.style.opacity=.25+.75*p*(.85+.15*Math.sin(ts/90));gl.style.transform=`translate(-50%,-50%) scale(${.7+p*1.3})`;
+  requestAnimationFrame(fn)};requestAnimationFrame(fn)}
 /* ---------- mağaza ---------- */
 let shSel='forma';
 const shop=()=>{if(!S.shop)S.shop={st:{},pr:{}};const q=S.shop;CNT.SHOP.forEach(p=>{if(q.st[p.id]==null)q.st[p.id]=p.ozel?0:Math.round(C.capacity*p.rate*1.4);if(q.pr[p.id]==null)q.pr[p.id]=p.adil});return q};
@@ -505,25 +512,33 @@ function shDemand(p,sey,price){const r=price/p.adil,f=Math.max(0,Math.min(1.6,1.
 function shopSales(sey){const q=shop();let rev=0,out=0,exp=0,cheap=0;CNT.SHOP.forEach(p=>{if(p.ozel)return;const pr=q.pr[p.id],r=pr/p.adil,dem=shDemand(p,sey,pr),sold=Math.min(q.st[p.id],dem);q.st[p.id]-=sold;rev+=sold*pr;if(dem>sold)out++;if(r>1.8)exp++;if(r<.7&&sold>0)cheap++});
  rev=Math.round(rev);if(rev){S.money+=rev;addLed('Mağaza',rev,'Maç günü satışı')}
  const ef={};if(exp>=2){ef.taraftar=-1;setFlag('magaza_pahali')}else if(cheap>=2)ef.taraftar=1;if(out>=3){ef.taraftar=(ef.taraftar||0)-1;setFlag('stok_bitti')}return{rev,ef}}
-function shopSelect(id){shSel=id;render()}
+
 function shopPrice(sign,big){const p=shP(shSel),q=shop(),s=shStep(p)[big?1:0];q.pr[p.id]=Math.max(.5,Math.min(Math.round(p.adil*30)/10,Math.round((q.pr[p.id]+sign*s)*10)/10));save();shopUp()}
 function shopBuy(n){const p=shP(shSel),q=shop(),cost=Math.round(p.alis*n);if(S.money<cost){toastMsg('Kasada yeterli para yok.');return}S.money-=cost;addLed('Mağaza alımı',-cost,p.ad+' ×'+n);q.st[p.id]+=n;save();hud();shopUp()}
 function shopCig(){const p=shP('sigara');if(S.money<p.alis){toastMsg('Kasada yeterli para yok.');return}S.money-=p.alis;addLed('Mağaza alımı',-p.alis,'Sigara paketi');S.cig=(S.cig||0)+20;save();hud();shopUp();toastMsg('Bir paket sigara aldın.')}
-function shopHTML(){const q=shop(),sel=shP(shSel)||CNT.SHOP[0];shSel=sel.id;
- const tiles=CNT.SHOP.map(p=>`<div class="shp${p.id===sel.id?' on':''}" onclick="shopSelect('${p.id}')"><div class="im" style="--bg:url(${p.img})"><img src="${p.img}" alt="${p.ad}" onerror="this.parentNode.classList.add('noimg');this.remove()"><b class="nm">${p.ad}</b></div><div class="bd"><span id="ts_${p.id}"></span><span id="tp_${p.id}"></span></div></div>`).join('');
- let panel;
- if(sel.ozel){panel=`<div class="card cp"><div class="cph"><b>${sel.ad}</b><span id="sc_s"></span></div><div class="cpd">${sel.info}</div><div class="shinfo" id="sc_i"></div><div class="btns"><button class="btn pri" onclick="shopCig()">Bir paket al (20 adet · ${sel.alis} Draz)</button></div></div>`}
- else{const st=shStep(sel),btn=(sign,big,lab)=>`<button class="pm ${sign<0?'m':'p'}" ${holdAttr(`shopPrice(${sign},${big})`)}>${sign<0?'−':'+'}${lab}</button>`;
-  panel=`<div class="card cp"><div class="cph"><b>${sel.ad}</b><span id="sc_s"></span></div><div class="cpd">${sel.info}</div>
-   <div class="pstep">${btn(-1,1,fp(st[1]))}${btn(-1,0,fp(st[0]))}<div class="odo" id="sc_p"></div>${btn(1,0,fp(st[0]))}${btn(1,1,fp(st[1]))}</div>
-   <div class="fairl" style="margin-top:calc(var(--u)*.8)">Adil fiyat ${fp(sel.adil)} · alış ${fp(sel.alis)} Draz · <span id="sc_t"></span></div>
-   <div class="gauge"><div class="gb"><i id="sc_g"></i></div><span id="sc_i"></span></div>
-   <div class="shb"><button class="btn" id="sb1" onclick="shopBuy(${shLot(sel)})"></button><button class="btn" id="sb3" onclick="shopBuy(${shLot(sel)*3})"></button></div></div>`}
- return`<div class="shx"><div class="shg">${tiles}</div><div class="shc">${panel}<div class="card tot" id="shtot"></div></div></div>`}
+const SHPOS={forma:[36,64],atki:[46,64],rozet:[56,64],bayrak:[66,64],sapka:[76,64],program:[86,64]};
+let shOpen=false,shDrag=null;
+function hexHue(h){h=(h||'#8f1d18').replace('#','');if(h.length===3)h=h.split('').map(c=>c+c).join('');const r=parseInt(h.slice(0,2),16)/255,g=parseInt(h.slice(2,4),16)/255,b=parseInt(h.slice(4,6),16)/255,mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;if(!d)return 8;let x=mx===r?((g-b)/d)%6:mx===g?(b-r)/d+2:(r-g)/d+4;x*=60;return x<0?x+360:x}
+const shPos=id=>{const q=shop();return(q.pos&&q.pos[id])||SHPOS[id]||[40,64]};
+function shDown(e,id){e.preventDefault();const p=shPos(id),t=e.currentTarget;shDrag={id,t,ov:$('shov').getBoundingClientRect(),x0:e.clientX,y0:e.clientY,sx:p[0],sy:p[1],mv:false,cur:p};t.setPointerCapture(e.pointerId)}
+function shMove(e){const d=shDrag;if(!d)return;const dx=e.clientX-d.x0,dy=e.clientY-d.y0;if(!d.mv&&Math.hypot(dx,dy)>6){d.mv=true;d.t.classList.add('drag')}
+ if(d.mv){const x=Math.max(0,Math.min(91,d.sx+dx/d.ov.width*100)),y=Math.max(0,Math.min(76,d.sy+dy/d.ov.height*100));d.t.style.left=x+'%';d.t.style.top=y+'%';d.cur=[x,y]}}
+function shUp(e){const d=shDrag;if(!d)return;shDrag=null;d.t.classList.remove('drag');
+ if(d.mv){const q=shop();q.pos=q.pos||{};q.pos[d.id]=[Math.round(d.cur[0]*10)/10,Math.round(d.cur[1]*10)/10];save()}else{shSel=d.id;shOpen=true;render()}}
+function shReset(){shop().pos={};save();render()}
+function shopSelect(id){shSel=id;shOpen=true;render()}
+function shopHTML(){const q=shop(),sel=shP(shSel)||CNT.SHOP[0];shSel=sel.id;const rot=Math.round(hexHue(C.color&&C.color.main)-8);
+ const tiles=CNT.SHOP.map(p=>{const ps=shPos(p.id);return`<div class="shi${shOpen&&p.id===sel.id?' on':''}" style="left:${ps[0]}%;top:${ps[1]}%" onpointerdown="shDown(event,'${p.id}')" onpointermove="shMove(event)" onpointerup="shUp(event)" onpointercancel="shUp(event)"><img src="${p.img}" alt="${p.ad}" draggable="false" onerror="this.remove()"><b class="nm">${p.ad}</b><span class="stk" id="ts_${p.id}"></span><span class="tag" id="tp_${p.id}"></span></div>`}).join('');
+ const st=shStep(sel),btn=(sign,big,lab)=>`<button class="pm ${sign<0?'m':'p'}" ${holdAttr(`shopPrice(${sign},${big})`)}>${sign<0?'−':'+'}${lab}</button>`;
+ const pop=`<div class="shpop"><button class="shx2" onclick="shOpen=false;render()" aria-label="Kapat">✕</button><div class="card cp"><div class="cph"><b>${sel.ad}</b><span id="sc_s"></span></div><div class="cpd">${sel.info}</div>
+  <div class="pstep">${btn(-1,1,fp(st[1]))}${btn(-1,0,fp(st[0]))}<div class="odo" id="sc_p"></div>${btn(1,0,fp(st[0]))}${btn(1,1,fp(st[1]))}</div>
+  <div class="fairl" style="margin-top:calc(var(--u)*.8)">Adil fiyat ${fp(sel.adil)} · alış ${fp(sel.alis)} Draz · <span id="sc_t"></span></div>
+  <div class="gauge"><div class="gb"><i id="sc_g"></i></div><span id="sc_i"></span></div>
+  <div class="shb"><button class="btn" id="sb1" onclick="shopBuy(${shLot(sel)})"></button><button class="btn" id="sb3" onclick="shopBuy(${shLot(sel)*3})"></button></div></div></div>`;
+ return`<div class="shs"><div class="scene shsc" style="--scene:url(magaza_arka.jpg);--hue:${rot}deg"><div class="sc bgc"></div><div class="sc" id="shov" style="background:none;box-shadow:none">${tiles}</div>${shOpen?pop:'<div class="shhint">Bir ürüne dokun: stok ve fiyat. Sürükleyerek yerini değiştir.</div>'}<button class="shr" onclick="shReset()">DÜZENİ SIFIRLA</button></div></div>`}
 function shopUp(){const q=shop(),sel=shP(shSel);if(!sel)return;const nh=nextHome(),sey=nh?attend(prices(),nh.opp,null).reduce((a,x)=>a+x.sold,0):Math.round(C.capacity*.5);
- CNT.SHOP.forEach(p=>{const s=$('ts_'+p.id),pp=$('tp_'+p.id);if(s)s.textContent=p.ozel?(S.cig||0)+' adet':q.st[p.id].toLocaleString('tr-TR');if(pp)pp.textContent=p.ozel?p.alis+' Draz':fp(q.pr[p.id])+' Draz'});
- if(sel.ozel){$('sc_s').textContent=(S.cig||0)+' adet';$('sc_i').innerHTML=`Elinde <b>${S.cig||0}</b> sigara var. Gerginlik <b>%${Math.round(S.stress||0)}</b>.`}
- else{const pr=q.pr[sel.id],r=pr/sel.adil,tn=priceTone(r),dem=shDemand(sel,sey,pr),sold=Math.min(q.st[sel.id],dem),mg=pr-sel.alis,lot=shLot(sel);
+ CNT.SHOP.forEach(p=>{const s=$('ts_'+p.id),pp=$('tp_'+p.id),pv=fp(q.pr[p.id]);if(s)s.textContent=q.st[p.id].toLocaleString('tr-TR');if(pp){if(pp.textContent&&pp.textContent!==pv){pp.classList.remove('fl');void pp.offsetWidth;pp.classList.add('fl')}pp.textContent=pv}});
+ if(shOpen&&$('sc_p')){const pr=q.pr[sel.id],r=pr/sel.adil,tn=priceTone(r),dem=shDemand(sel,sey,pr),sold=Math.min(q.st[sel.id],dem),mg=pr-sel.alis,lot=shLot(sel);
   odoSet('sc_p',fp(pr),'DRAZ');const t=$('sc_t');t.textContent=`${tn[0]}, %${Math.round(r*100)}`;t.style.color=tn[1];$('sc_s').textContent=`Stok ${q.st[sel.id].toLocaleString('tr-TR')}`;
   const pc=Math.min(100,Math.round(q.st[sel.id]/(lot*4)*100)),g=$('sc_g');g.style.width=pc+'%';g.style.background=pc<25?'#a8453a':pc<60?'#c9a24b':'#5f9a4d';
   $('sc_i').innerHTML=`Tahmini talep <b>${dem.toLocaleString('tr-TR')}</b> · satılacak <b>${sold.toLocaleString('tr-TR')}</b> · birim kâr <b style="color:${mg>=0?'#9fd18a':'#f0a090'}">${fp(mg)}</b>`;
@@ -804,13 +819,13 @@ function hud(){const s=S.stats,nx=nextMatch(),wk=Math.min(S.played+1,FX.length);
 const go=k=>{tab=k;hud();render()};
 function render(){hud();const el=$('screen');
  if(tab==='makam'){const nx=nextMatch(),un=S.inbox.filter(x=>x.un).length,tb=table(),pos=tb.findIndex(x=>x.c.id===S.club)+1,matchToday=nx&&S.day===nx.day;
-  const ag=[S.played?`Lig sırası: ${pos}.`:'Sezon başlıyor, ilk hedef: iyi başlangıç.',`Kasa: ${money(S.money)} Draz`];if(un)ag.push(`${un} yeni telsiz mesajı`);if(S.visitor)ag.push(`Kapıda bekleyen: ${S.visitor.who}`);if(S.goal)ag.push(`Kurul hedefi: ${S.goal.txt}.`);if(S.stress>=70)ag.push('Gerginsin. Küllük yakında, bir sigara iyi gelir.');
+  const ag=[S.played?`Lig sırası: ${pos}.`:'Sezon başlıyor, ilk hedef: iyi başlangıç.',`Kasa: ${money(S.money)} Draz`];if(un)ag.push(`${un} yeni telsiz mesajı`);if(S.visitor)ag.push(`Kapıda bekleyen: ${S.visitor.who}`);if(S.goal)ag.push(`Kurul hedefi: ${S.goal.txt}.`);if(S.stress>=50)ag.push('Gerginsin. Küllüğe git, bir sigara iyi gelir.');
   el.innerHTML=`<div class="makam"><div class="scene" style="--scene:url(${(S.visitor||!EMPTY_OK)?'makam_sahne.jpg':'makam_sahne_bos.jpg'})"><div class="sc">
    <button class="hot ${S.newsDay!==S.day?'alert':''}" style="${hs('news')}" onclick="openNews()"><em class="${S.newsDay!==S.day?'alert':''}">${S.newsDay!==S.day?'Yeni sayı':'Bugünün sayısı'}</em></button>
    <button class="hot" style="${hs('tel')}" onclick="openPhone('call')"><em>Telefon</em></button>
    <button class="hot ${un?'alert':''}" style="${hs('ts')}" onclick="openPhone('msg')"><em class="${un?'alert':''}">${un?un+' yeni mesaj':'Telsiz'}</em>${un?`<i class="led" style="left:${HOTS[hotV()].led[0]}%;top:${HOTS[hotV()].led[1]}%"></i>`:''}</button>
    <button class="hot ${S.visitor?'alert':''}" style="${hs('kap')}" onclick="openVisitor()"><em class="${S.visitor?'alert':''}">${S.visitor?'Ziyaretçi bekliyor':'Kapı'}</em></button>
-    <button class="hot ${S.stress>=60?'alert':''}" style="${hs('kul')}" onclick="smoke()"><em class="${S.stress>=60?'alert':''}">${S.stress>=60?'Sigara iç':'Küllük'}</em></button></div>
+    <button class="hot ${S.stress>=50?'alert':''}" style="${hs('kul')}" onclick="smoke()"><em class="${S.stress>=50?'alert':''}">${S.stress>=50?'Sigara iç':'Küllük'}</em></button></div>
     <div class="vig" style="--s:${(S.stress||0)/100}"></div><div class="strs"><span>GERGİNLİK</span><div class="bar ${S.stress>=70?'hi':''}"><i style="width:${S.stress||0}%"></i></div><small>Sigara: ${S.cig||0}</small><button class="sgq" onclick="smoke()">SİGARA İÇ</button></div>
    <div class="dbgbar"><button onclick="S.money+=500000;save();hud()">+500k</button><button onclick="for(let i=0;i<7;i++)if(!checkEnd())endDay2()">+7 gün</button></div>
    <button class="next ${matchToday?'match':''}" onclick="endDay()">${matchToday?'MAÇ GÜNÜ: MAÇA ÇIK':'GÜNÜ BİTİR'}</button></div>
