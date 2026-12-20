@@ -496,3 +496,4 @@ CNT.REACT.push(
  {id:'r_sampiyon',need:'sampiyon',gap:[0,3],cat:'mag',prio:5,h:'ŞAMPİYON! Şehir sokağa döküldü',b:'Sezon bitti, kupa şehrin. Başkan balkona çıktı, tribün ayağa kalktı. Kutlamanın faturasını kimin ödeyeceği henüz belli değil.',fx:{taraftar:2}},
  {id:'r_kume',need:'kume',gap:[0,3],cat:'sinir',prio:5,h:'Küme düştük: tribünde sessizlik, kapıda kalabalık',b:'Sezonun son haftasında umutlar da bitti. Taraftar kulüp binasının önünde toplandı. Yönetim kurulu “olağanüstü toplantı” duyurdu.',fx:{yonetim:-2}}
 );
+//#END icerik.js
